@@ -192,9 +192,9 @@ export const TopBar: React.FC<TopBarProps> = ({
 
   return (
     <header className="pointer-events-none shrink-0 w-full flex flex-wrap sm:flex-nowrap items-start justify-between gap-1.5 sm:gap-2">
-      <div className="pointer-events-auto lf-panel-outer w-full sm:flex-1 sm:min-w-0 max-w-[1140px] px-2.5 sm:px-3 py-1.5 sm:py-2 flex flex-wrap lg:flex-nowrap items-center justify-between gap-1.5 sm:gap-2">
+      <div className="pointer-events-auto lf-panel-outer w-full sm:flex-1 sm:min-w-0 max-w-[1280px] px-2.5 sm:px-3 py-1.5 sm:py-2 flex flex-wrap xl:flex-nowrap items-center justify-between gap-1.5 sm:gap-2">
         {/* 左侧：生命线品牌与统一全球检索栏 */}
-        <div className="basis-full sm:basis-auto flex items-center gap-2 min-w-0 sm:flex-1">
+        <div className="basis-full xl:basis-auto flex items-center gap-2 min-w-0 sm:min-w-[300px] xl:flex-1">
           <div className="flex h-8 w-8 shrink-0 items-center justify-center lf-ctrl bg-emerald-950/60 border border-emerald-500/30 text-emerald-300">
             <Radio className="h-4 w-4" />
           </div>
@@ -319,7 +319,7 @@ export const TopBar: React.FC<TopBarProps> = ({
             </div>
 
             {appMode === 'pro' && (
-              <div className="hidden xl:flex lf-ctrl bg-white/[0.04] border border-white/[0.07] px-2.5 py-1 items-center gap-1.5">
+              <div className="hidden 2xl:flex lf-ctrl bg-white/[0.04] border border-white/[0.07] px-2.5 py-1 items-center gap-1.5">
                 <Globe2 className="h-3 w-3 text-amber-400 shrink-0" />
                 <div className="font-mono">
                   <div className="text-[9px] text-slate-400 leading-none">{copy.stats.displaced}</div>

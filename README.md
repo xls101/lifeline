@@ -1,119 +1,159 @@
-# 生命线 · Lifeline
+# Lifeline · 生命线
 
-**全球战争平民见证与离线避险生命线**  
-*Global Civilian Witness, 1:1 Spatial Casualty Documentation & Zero-Upload Humanitarian Survival Lifeline*
+**Global Civilian Humanitarian Observatory — 1:1 WebGL2 Casualty Point Cloud, 3D Urban Relief & Local-First Aid Routing.**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](./LICENSE)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.7-blue.svg)](./package.json)
-[![React](https://img.shields.io/badge/React-18-61dafb.svg)](./package.json)
-[![MapLibre GL](https://img.shields.io/badge/WebGL2-MapLibre%20GL-orange.svg)](./package.json)
-[![FastAPI](https://img.shields.io/badge/Backend-FastAPI%20%2B%20PostgreSQL%2017-009688.svg)](./pipeline/evidence_api.py)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-xls101.github.io%2Flifeline-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xls101.github.io/lifeline/)
+[![CI](https://img.shields.io/github/actions/workflow/status/xls101/lifeline/ci.yml?branch=main&label=CI&style=flat-square)](https://github.com/xls101/lifeline/actions/workflows/ci.yml)
+[![Pages Deploy](https://img.shields.io/github/actions/workflow/status/xls101/lifeline/pages.yml?branch=main&label=Pages&style=flat-square)](https://github.com/xls101/lifeline/actions/workflows/pages.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](./LICENSE)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178c6?style=flat-square&logo=typescript&logoColor=white)](./package.json)
+[![WebGL2 + MapLibre](https://img.shields.io/badge/WebGL2-MapLibre%20GL-orange?style=flat-square)](./package.json)
 
-> **伦理与克制声明**：本项目并非“军事沙盘”或实时交火推送工具，而是一座以**同理心尺度映射 × 人道红线守护 × 平民避险实用工具**为核心的公共数字纪念馆与应急指南平台。所有坐标与数字均来自公开人道机构与卫星评估档案，并对在用平民庇护所执行 ≥ 550m OPSEC 坐标脱敏保护；浏览器端定位与避险计算坚持**零第三方位置上报**策略。
+🌐 **[Launch Live Demo (Static Zero-Backend Edition)](https://xls101.github.io/lifeline/)** · [Engineering Highlights](#-core-engineering-highlights) · [Quick Start](#-quick-start) · [简体中文说明](#-中文简介)
 
----
-
-## 核心特性 / Key Features
-
-- **1:1 真实建筑/路网约束 WebGL2 生命点云（[pointCloudLayer.ts](./src/utils/pointCloudLayer.ts)）**
-  - 按 `12B/点` 紧缩二进制流渲染数十万级核验遇难与受伤个体点阵；基于 OpenFreeMap 真实建筑多边形、住宅聚落与道路走廊权重采样，而非粗放高斯圆形。
-  - 双 VBO 分离（遇难 / 受伤按需独立上传）+ 基于屏幕边界框的事件区间 `gl.drawArrays` 裁剪 + 350m 邻域纯本地点击溯源分解统计（成人 / 儿童 / 老人 / 失联 / 伤者）。
-- **Apple Maps 级矢量与 3D 精密制图（[mapAppleStyle.ts](./src/utils/mapAppleStyle.ts)）**
-  - 支持 **3D 地球全览 / 3D 精细街区建筑 / 2D 正射测绘** 与 **精密暗夜 / Apple 日光写实 / 高分卫星 3D 路网** 三态切换；`lowPowerMode` 自动降档 DPR 并隐藏 3D 阴影/挤出建筑以保障低配设备流畅度。
-- **全时空现场实拍档案 & 双语字幕流媒体（[evidence_api.py](./pipeline/evidence_api.py)）**
-  - 支持照片、360° 等距柱状球面全景图（WebGL2 逆映射交互视角）与带双语 `.vtt` 字幕的视频；默认启用高危创伤画面模糊保护（Graphic Impact Guard）。
-  - 视频代理原生支持 **HTTP `206 Partial Content` 分片拖动** 与 Nginx `X-Accel-Redirect` 内核零拷贝。
-- **零上报街区避险路由 & 全离线生存套件（[osm_router.py](./pipeline/osm_router.py)、[offlineTiles.ts](./src/utils/offlineTiles.ts)、[offlineCache.ts](./src/utils/offlineCache.ts)）**
-  - 基于本地缓存 OpenFreeMap z14 矢量路网执行避开毁伤红线与信息黑洞区的 A* 步行/车行撤离规划，支持进程级路网图与结果 LRU 缓存。
-  - 集成极轻量 `/#/sos` 紧急纯静态应急频道、一键伪装切换（`Esc` 优先关闭已开弹窗，无弹窗时无痕切入本地笔记屏且零重载恢复）、单文件 HTML 手册导出与 `spofm://` 离线街区矢量瓦片缓存包。
-- **9 国语言（含阿拉伯语 RTL）与实时开源遥测联动**
-  - 自动整合 **Georgia Tech IODA**（断网/BGP 异常实时映射至地图黑洞圈）、**UN HDX** 与 **OCHA FTS** 数据集；基于 `meta.json` 版本戳直读 IndexedDB 缓存。
+<div align="center">
+  <img src="./docs/screenshots/hero-globe.png" alt="Lifeline 3D Planetary Humanitarian Observatory" width="900" />
+  <br />
+  <sub>Interactive 3D Globe overview with synchronized WebGL2 humanitarian clusters, timeline evolution, and live blackout telemetry.</sub>
+</div>
 
 ---
 
-## 目录结构 / Architecture
+## Visual Showcase
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="./docs/screenshots/gaza-street-3d.png" alt="Lifeline Dark 3D Urban Relief and 1:1 Point Cloud" />
+      <br />
+      <sub><b>Obsidian 3D Urban Relief</b> — Building-weighted 1:1 WebGL2 casualty point cloud & geocoded evidence pins.</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="./docs/screenshots/apple-day-theme.png" alt="Lifeline Apple Daylight Map Theme" />
+      <br />
+      <sub><b>Apple Daylight Cartography</b> — High-contrast daylight vector relief with 3D buildings, clinics & transit corridors.</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Why Lifeline?
+
+> **Ethical & Humanitarian Guardrail**: Lifeline is **not** a tactical warfare simulator or combat tracker. It is a public digital memorial and civilian survival toolkit built around **human-scale empathy**, **red-line visibility**, and **zero-telemetry emergency utility**. All figures come from public humanitarian reports and satellite assessments; shelter coordinates undergo ≥ 550m OPSEC fuzzing, and client location / evacuation routing run strictly on-device with zero third-party location uploads.
+
+---
+
+## Core Engineering Highlights
+
+- **1:1 Building & Road-Weighted WebGL2 Casualty Point Cloud** ([`pointCloudLayer.ts`](./src/utils/pointCloudLayer.ts))
+  - Packs verified fatalities and injuries into compact **12-byte/vertex** binary buffers mapped onto real OpenFreeMap building footprints, settlements, and road corridors rather than coarse Gaussian blobs.
+  - Dual VBO architecture + viewport bounding-box `gl.drawArrays` culling + instant **350m local neighborhood causal breakdown** (adults / children / missing / injured) computed completely locally on click.
+- **High-Precision 3D Vector Cartography** ([`mapAppleStyle.ts`](./src/utils/mapAppleStyle.ts))
+  - Seamless switching across **3D Globe**, **3D Street Relief**, and **2D Orthographic** projections paired with **Obsidian Apple-Detail**, **Apple Daylight**, and **Satellite 3D Roadway** styles. Adaptive `lowPowerMode` scales DPR and hides expensive 3D shadows on constrained devices.
+- **Bilingual Field Media Archive & 360° WebGL2 Panorama Viewer** ([`FieldEvidenceModal.tsx`](./src/components/FieldEvidenceModal.tsx), [`evidence_api.py`](./pipeline/evidence_api.py))
+  - Supports grounded photography, equirectangular 360° panoramas with GPU inverse projection, and dual-language `.vtt` subtitled video (`HTTP 206` byte-range seeking + `X-Accel-Redirect`), protected by default Graphic Impact blur guards.
+- **Zero-Upload Safe Routing & Full-Offline Survival Kit** ([`osm_router.py`](./pipeline/osm_router.py), [`offlineTiles.ts`](./src/utils/offlineTiles.ts), [`offlineHandbook.ts`](./src/utils/offlineHandbook.ts))
+  - Local A* street-graph routing over cached OSM z14 networks avoiding redlines and IODA blackout circles, alongside an ultra-light `/#/sos` route, single-file offline HTML emergency handbook generator, `spofm://` tile packager, and instant **Study-Notes Disguise Screen** (`Esc` closes open modals first; `Shift + Esc` switches immediately without reload).
+- **9 Languages Including Arabic RTL + Auto-Detection** ([`settingsStore.ts`](./src/utils/settingsStore.ts), [`multilingualPack.ts`](./src/i18n/multilingualPack.ts))
+  - Automatically detects visitor browser language (or `?lang=en|zh|zh-TW|ar|uk|ru|fr|es|my`) and integrates open telemetry from **Georgia Tech IODA**, **UN HDX**, and **UN OCHA FTS**.
+
+---
+
+## Architecture
 
 ```text
 .
 ├── src/
-│   ├── App.tsx                       # 路由分流 (#/sos 轻量通道) + 弹窗感知伪装屏护栏
+│   ├── App.tsx                       # Route splitter (#/sos survival channel) & Esc panic-screen guard
 │   ├── components/
-│   │   ├── MainObservatory.tsx       # 主观测台状态编排 + ResizeObserver 安全区测量 + IODA 联动
-│   │   ├── MapLibreObservatory.tsx   # WebGL2 MapLibre 引擎 + spofm:// 离线协议 + 图钉加载
-│   │   ├── ControlHub.tsx            # 左侧 4 组收纳式控制抽屉
-│   │   ├── ConflictDrawer.tsx        # 右侧战区案卷详情、比例尺对照、夜间灯光对比
-│   │   ├── TimelineSparklineDock.tsx # 底部时间轴波形与防抖回放器
-│   │   ├── AidCenterModal.tsx        # 避险路由、多语求救闪卡、离线瓦片/手册打包
-│   │   ├── FieldEvidenceModal.tsx    # 实拍图片/双语视频/WebGL2 360° 全景查看器
-│   │   ├── SettingsModal.tsx         # 简约/专业模式、9 国语言、底图与安全设置
-│   │   ├── SosChannel.tsx            # 零重依赖纯离线 /#/sos 生存指南通道
-│   │   └── PanicScreen.tsx           # 本地学习笔记伪装屏
+│   │   ├── MainObservatory.tsx       # Main observatory state, responsive safe-area layout & IODA sync
+│   │   ├── MapLibreObservatory.tsx   # WebGL2 MapLibre engine, spofm:// cache & cluster pins
+│   │   ├── ControlHub.tsx            # Left 4-group collapsible navigation drawer
+│   │   ├── ConflictDrawer.tsx        # Theater dossier, scale analogies & nightlight comparisons
+│   │   ├── TimelineSparklineDock.tsx # Cumulative timeline scrubber & debounced playback
+│   │   ├── AidCenterModal.tsx        # Safe routing, bilingual SOS flashcard & offline exports
+│   │   ├── FieldEvidenceModal.tsx    # Photo, VTT video & WebGL2 360° panorama viewer
+│   │   ├── SettingsModal.tsx         # Lite/Pro modes, 9 languages, base themes & privacy controls
+│   │   ├── SosChannel.tsx            # Zero-dependency /#/sos offline survival guide
+│   │   └── PanicScreen.tsx           # Instant local study-notes disguise view
 │   └── utils/
-│       ├── pointCloudLayer.ts        # 12B/点 WebGL2 双缓冲与视口裁剪 CustomLayer
-│       ├── mapAppleStyle.ts          # 暗夜 / 日光 / 卫星 3D 矢量制图样式系统
-│       ├── offlineCache.ts           # 基于版本戳秒读的 IndexedDB + Workbox SW 管理器
-│       ├── offlineTiles.ts           # spofm:// 矢量瓦片同源缓存与离线下载器
-│       ├── dataService.ts            # 静态主包/点云/地理搜索/安全路线数据接口
-│       └── offlineHandbook.ts        # 零外链单文件 HTML 生存手册生成器
-├── public/data/                      # 默认离线可用的精简/完整静态快照与 1:1 .bin 点云流
+│       ├── pointCloudLayer.ts        # 12B/vertex WebGL2 dual-VBO custom layer with spatial culling
+│       ├── mapAppleStyle.ts          # Obsidian / Daylight / Satellite 3D vector theme system
+│       ├── offlineCache.ts           # Version-stamped IndexedDB + Workbox SW cache manager
+│       ├── offlineTiles.ts           # spofm:// local tile cache & GitHub Pages static fallback
+│       ├── dataService.ts            # Static bundle / pointcloud / geocoding / route clients
+│       └── offlineHandbook.ts        # Zero-dependency single-file HTML emergency manual exporter
+├── public/data/                      # Self-contained snapshot & 1:1 .bin point cloud datasets
 ├── pipeline/
-│   ├── evidence_api.py               # FastAPI 空间与多媒体服务（连接池 / LRU / 206 视频流）
-│   ├── osm_router.py                 # OSM z14 街道路网 A* 路由引擎（含进程级图缓存）
-│   ├── build_v4_pointcloud.py        # 基于真实建筑与 UNOSAT 权重的 1:1 点云生成器
-│   ├── sync_live_sources.py          # IODA / HDX / OCHA FTS 免 Key 实时同步管道
-│   ├── sync_evidence_sources.py      # Wikimedia / Archive / UNOSAT 现场影像增量同步与 pHash 去重
-│   ├── video_transcribe_translate.py # faster-whisper 真实口语识别与多语 VTT 字幕生成
-│   ├── precompress_dist.py           # 构建期一键预生成 .gz 伴随文件供 Nginx 零 CPU 直出
-│   ├── sync_all_cron.sh              # 增量同步 + 字幕生成 + 预压缩总控脚本
-│   ├── schema.sql                    # PostgreSQL 17 幂等建表脚本
-│   └── mvt_decode.py                 # 零第三方依赖纯 Python Protobuf MVT (.pbf) 解码器
+│   ├── evidence_api.py               # FastAPI spatial & HTTP 206 media server (PG pool + LRU)
+│   ├── osm_router.py                 # OSM z14 road-graph A* evacuation router
+│   ├── build_v4_pointcloud.py        # Building/UNOSAT-weighted 1:1 point cloud compiler
+│   ├── sync_live_sources.py          # Keyless Georgia Tech IODA / HDX / OCHA FTS ingester
+│   ├── sync_evidence_sources.py      # Wikimedia / Internet Archive / UNOSAT sync + pHash dedup
+│   ├── video_transcribe_translate.py # faster-whisper speech-to-VTT subtitle pipeline
+│   ├── precompress_dist.py           # Pre-generates .gz sidecars for Nginx zero-CPU serving
+│   ├── schema.sql                    # PostgreSQL 17 idempotent schema
+│   └── mvt_decode.py                 # Pure-Python Protobuf Mapbox Vector Tile (.pbf) decoder
+├── .github/workflows/
+│   ├── ci.yml                        # TypeScript check, Vite production build & Python compile CI
+│   └── pages.yml                     # Zero-backend static demo deployment to GitHub Pages
 └── deploy/
-    └── silent-pulse.nginx.conf       # 生产 Nginx 配置模板 (gzip_static / X-Accel / HTTPS)
+    └── silent-pulse.nginx.conf       # Production Nginx config (gzip_static / X-Accel / HTTPS)
 ```
 
 ---
 
-## 快速开始 / Quick Start
+## Quick Start
 
-### 1. 前端本地运行与构建（开箱即用，自带 `public/data/` 完整快照）
+### 1. Frontend Only (Zero Backend Required — Runs Directly with Bundled Snapshots)
 
 ```bash
 npm install
 npm run dev
 ```
 
-生产构建（含 TypeScript 校验、Vite 打包及自动 `.gz` 预压缩）：
+Production build (includes TypeScript typecheck, Vite bundling, PWA precache & `.gz` precompression):
 
 ```bash
 npm run typecheck
 npm run build
 ```
 
-### 2. 后端空间接口与数据管道部署（可选，解锁全量 1,200+ 实拍媒体库与实时路网路由）
+### 2. Full Backend Spatial API & Data Pipeline (Optional — Unlocks 1,200+ Live Media & Full Street A* Routing)
 
 ```bash
 cp .env.example .env
-# 编辑 .env 填入 PostgreSQL 连接信息 PGHOST / PGDATABASE / PGUSER / PGPASSWORD
+# Edit .env with your PostgreSQL credentials: PGHOST / PGDATABASE / PGUSER / PGPASSWORD
 
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r pipeline/requirements.txt
 
-# 初始化 PostgreSQL 表结构并导出静态数据
 set -a && source .env && set +a
 psql -h "$PGHOST" -U "$PGUSER" -d "$PGDATABASE" -f pipeline/schema.sql
 
-# 启动核心空间 API (默认监听 127.0.0.1:8090)
 uvicorn evidence_api:app --app-dir pipeline --host 127.0.0.1 --port 8090 --workers 2
 ```
 
-推荐配合 [deploy/silent-pulse.nginx.conf](./deploy/silent-pulse.nginx.conf) 配置生产反向代理（推荐启用域名 HTTPS + HTTP/2，可完整激活 Workbox Service Worker 离线接管与浏览器原生高精度 GPS 定位）。
+For production deployments behind HTTPS (enabling Workbox full-offline takeover and native browser geolocation), see [`deploy/silent-pulse.nginx.conf`](./deploy/silent-pulse.nginx.conf).
 
 ---
 
-## 数据来源与许可证 / Data Sources & License
+## 中文简介
 
-- 地图矢量与路网：`OpenFreeMap` / `OpenStreetMap contributors`
-- 影像与损伤评估：`Esri World Imagery`、`UNOSAT`、`Wikimedia Commons`、`Internet Archive`
-- 实时遥测与统计口径：`Georgia Tech IODA`、`UN OCHA` / `HDX` / `FTS`
-- 代码许可证：[MIT License](./LICENSE)
+**生命线 · Lifeline** 是一座聚焦于**全球平民战争代价纪念、人道红线守护与零上报离线避险**的开源 WebGL2 空间数字观测站：
+
+- **1:1 建筑与路网约束点云**（[`pointCloudLayer.ts`](./src/utils/pointCloudLayer.ts)）：按 `12B/点` 紧凑二进制流渲染，基于 OpenFreeMap 真实建筑轮廓与道路权重采样，支持 350m 邻域纯本地点击溯源分析。
+- **精细 3D 矢量与日光/暗夜三态底图**（[`mapAppleStyle.ts`](./src/utils/mapAppleStyle.ts)）：支持 3D 地球全览、3D 建筑街区与 2D 正射自由切换，低功耗模式自动降档保护帧率。
+- **零上报街区避险与离线生存包**：支持本地 A* 绕行路网规划、`spofm://` 街区离线瓦片打包、纯静态 `/#/sos` 求生频道、单文件 HTML 手册导出与 `Shift + Esc` 无痕学习笔记伪装屏。
+- **在线体验**：直接访问零后端静态演示版 **[xls101.github.io/lifeline](https://xls101.github.io/lifeline/)**（支持通过浏览器语言或 `?lang=zh` / `?lang=en` 切换 9 国语言）。
+
+---
+
+## Data Sources & License
+
+- **Base Vector Maps & Road Networks**: OpenFreeMap / OpenStreetMap contributors
+- **Satellite Imagery & Damage Assessments**: Esri World Imagery, UNOSAT, Wikimedia Commons, Internet Archive
+- **Outage & Humanitarian Telemetry**: Georgia Tech IODA, UN OCHA / HDX / FTS
+- **Code License**: [MIT License](./LICENSE)

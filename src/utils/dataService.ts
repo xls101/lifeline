@@ -15,6 +15,7 @@ import type {
   PointCloudMeta,
   TimeWindow,
 } from '../types/schema';
+import { isStaticShowcaseHost } from './offlineTiles';
 import {
   fetchBinaryWithOfflineFallback,
   fetchWithOfflineFallback,
@@ -719,6 +720,17 @@ export async function locateClientResilient(): Promise<ResilientLocationFix> {
     }
   }
 
+  if (isStaticShowcaseHost()) {
+    return {
+      ok: true,
+      lat: 31.5017,
+      lng: 34.4668,
+      accuracyKm: 25,
+      method: 'loopback_fallback',
+      city: 'Gaza',
+      countryCode: 'PSE',
+    };
+  }
   try {
     const res = await fetch('./api/v1/locate/ip', {
       cache: 'no-store',
@@ -758,6 +770,9 @@ export async function locateClientResilient(): Promise<ResilientLocationFix> {
 export async function geocodeGlobalPlaces(query: string, lang: Language): Promise<GeocodePlaceHit[]> {
   const q = query.trim();
   if (!q) return [];
+  if (isStaticShowcaseHost()) {
+    return [];
+  }
   try {
     const qs = new URLSearchParams({ q, lang, limit: '8' });
     const res = await fetch(`./api/v1/geocode?${qs.toString()}`, {
@@ -779,6 +794,9 @@ export async function fetchNearbyAidPois(
   lng: number,
   radiusKm = 12,
 ): Promise<import('../types/schema').NearbyOsmAidPoi[]> {
+  if (isStaticShowcaseHost()) {
+    return [];
+  }
   try {
     const qs = new URLSearchParams({
       lat: lat.toFixed(5),
@@ -813,6 +831,9 @@ export async function fetchPointCloudContext(
     lng: number;
   }>;
 }> {
+  if (isStaticShowcaseHost()) {
+    return { nearbyMedia: [] };
+  }
   try {
     const qs = new URLSearchParams({ lat: lat.toFixed(5), lng: lng.toFixed(5) });
     const res = await fetch(`./api/v1/pointcloud/lookup?${qs.toString()}`, {
@@ -842,6 +863,9 @@ export async function fetchSafeStreetRoute(params: {
   avoidedHazards: number;
   waypoints: [number, number][];
 } | null> {
+  if (isStaticShowcaseHost()) {
+    return null;
+  }
   try {
     const res = await fetch('./api/v1/route/safe', {
       method: 'POST',
@@ -943,6 +967,15 @@ export async function fetchEvidenceViewport(params: {
   lang?: Language;
   signal?: AbortSignal;
 }): Promise<MediaViewportResponse> {
+  if (isStaticShowcaseHost()) {
+    return {
+      mode: 'points',
+      totalInViewport: 0,
+      totalCatalogCount: 0,
+      clusters: [],
+      items: [],
+    };
+  }
   const qs = new URLSearchParams({
     west: params.west.toFixed(4),
     south: params.south.toFixed(4),

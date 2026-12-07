@@ -28,6 +28,7 @@ import {
   type SearchHit,
 } from '../utils/dataService';
 import { pickText, SHELL_COPY } from '../i18n/multilingualPack';
+import { isStaticShowcaseHost } from '../utils/offlineTiles';
 import { MapLibreObservatory, type ScaleOverlayConfig } from './MapLibreObservatory';
 import { TopBar } from './TopBar';
 import { ControlHub } from './ControlHub';
@@ -177,18 +178,20 @@ export const MainObservatory: React.FC<MainObservatoryProps> = ({
       })
       .catch(() => {});
 
-    fetch('./api/v1/media/stats')
-      .then((r) => (r.ok ? r.json() : null))
-      .then((s) => {
-        if (active && s?.totalCatalogCount) {
-          setEvidenceStats((prev) => ({
-            ...prev,
-            catalogTotal: Number(s.totalCatalogCount),
-            byType: (s.byType ?? {}) as Record<string, number>,
-          }));
-        }
-      })
-      .catch(() => {});
+    if (!isStaticShowcaseHost()) {
+      fetch('./api/v1/media/stats')
+        .then((r) => (r.ok ? r.json() : null))
+        .then((s) => {
+          if (active && s?.totalCatalogCount) {
+            setEvidenceStats((prev) => ({
+              ...prev,
+              catalogTotal: Number(s.totalCatalogCount),
+              byType: (s.byType ?? {}) as Record<string, number>,
+            }));
+          }
+        })
+        .catch(() => {});
+    }
 
     return () => {
       active = false;

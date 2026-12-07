@@ -6,8 +6,19 @@ const TILE_STORE = 'tiles';
 const TEMPLATE_STORAGE_KEY = 'sp_ofm_tile_template_v5';
 const UPSTREAM_OFM_ORIGIN = 'https://tiles.openfreemap.org';
 
+export function isStaticShowcaseHost(): boolean {
+  if (typeof window === 'undefined') return false;
+  const h = window.location.hostname.toLowerCase();
+  return (
+    h.endsWith('.github.io') ||
+    h.endsWith('.pages.dev') ||
+    h.endsWith('.netlify.app') ||
+    h.endsWith('.vercel.app')
+  );
+}
+
 function resolveTileProxyOrigin(): string {
-  if (typeof window !== 'undefined' && window.location.port !== '5173') {
+  if (typeof window !== 'undefined' && window.location.port !== '5173' && !isStaticShowcaseHost()) {
     return `${window.location.origin}/ofm-tiles`;
   }
   return UPSTREAM_OFM_ORIGIN;

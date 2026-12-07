@@ -43,7 +43,7 @@ import {
 } from '../utils/mapAppleStyle';
 import { fetchEvidenceViewport, fetchPointCloudContext } from '../utils/dataService';
 import { detectWebGLSupport } from '../utils/offlineCache';
-import { registerOfflineTileProtocol } from '../utils/offlineTiles';
+import { isStaticShowcaseHost, registerOfflineTileProtocol } from '../utils/offlineTiles';
 import { CasualtyPointCloudLayer } from '../utils/pointCloudLayer';
 import { buildGeodesicCircleFeature, haversineDistanceKm } from '../utils/spatialUtils';
 import { ErrorBoundary } from './ErrorBoundary';
@@ -468,7 +468,11 @@ function buildObservatoryStyle(
       },
       'esri-satellite': {
         type: 'raster',
-        tiles: ['./esri-sat/{z}/{y}/{x}'],
+        tiles: [
+          isStaticShowcaseHost()
+            ? 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}'
+            : './esri-sat/{z}/{y}/{x}',
+        ],
         tileSize: 256,
         maxzoom: 18,
         attribution: 'Imagery © Esri World Imagery',

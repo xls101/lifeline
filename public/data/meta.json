@@ -1,0 +1,69 @@
+{
+  "dataMode": "verified_live",
+  "syncStatus": "live_partial",
+  "lastSyncedAt": "2026-12-06T14:39:45Z",
+  "cumulativeReferencePeriod": {
+    "zh": "2011–2026 多战区历史累计核验（叙利亚 2011 / 乌东 2014–2022 / 也门 2015 / 加沙与苏丹 2023 起）+ 近 365 日滚动实时监测",
+    "en": "Multi-year Cumulative Baseline (Syria 2011 / Ukraine 2014–2022 / Yemen 2015 / Gaza & Sudan 2023–Present) + Rolling 365-Day Feed"
+  },
+  "methodologyNote": {
+    "zh": "数据严格区分“省州级（Admin-1）官方核验累计量级”与“精确经纬度的真实医院/水电设施/通信黑洞坐标”。拒绝采用几何螺旋在圈内伪造逐人街区位置；断网区域同步触发低估预警。",
+    "en": "Strictly separates verified Admin-1 provincial cumulative UN/NGO baselines from real-coordinate medical/infrastructure facilities and outage sensors. Zero synthetic spiral victim dots."
+  },
+  "disclaimer": {
+    "zh": "混合核验口径（UN 公开报告基线 + 服务器直连 HDX CKAN / IODA 遥测）：所有数值均附可点击原始机构外链，供人道观察与援助路由参考。",
+    "en": "Verified Hybrid Feed (UN/NGO Public Baselines + Live HDX CKAN & IODA Server Sync): Click any source link inside dossiers to inspect primary agency reports."
+  },
+  "sourceFeeds": [
+    {
+      "id": "ioda",
+      "name": "Georgia Tech IODA",
+      "status": "live",
+      "lastUpdatedAt": "2026-12-06T14:39:45Z",
+      "note": {
+        "zh": "免 Key 直连实时断网遥测（扫描 162 条，入库 35 条，冲突国匹配 2 条）",
+        "en": "Live keyless outage feed (162 alerts scanned, 35 staged, 2 target-country matches)"
+      }
+    },
+    {
+      "id": "hdx_ckan",
+      "name": "UN HDX CKAN",
+      "status": "live",
+      "lastUpdatedAt": "2026-12-06T14:39:50Z",
+      "note": {
+        "zh": "免 Key 直连联合国数据目录活跃（索引 12 份数据集，入库 12 条）",
+        "en": "Live keyless UN HDX catalog active (12 packages indexed, 12 staged)"
+      }
+    },
+    {
+      "id": "ocha_fts",
+      "name": "UN OCHA FTS 2026",
+      "status": "live",
+      "lastUpdatedAt": "2026-12-06T14:39:52Z",
+      "note": {
+        "zh": "免 Key 直连联合国人道资金追踪系统（8 个活跃战区资金缺口实时核对）",
+        "en": "Live keyless UN OCHA FTS active (8 2026 appeal funding gaps tracked)"
+      }
+    },
+    {
+      "id": "reliefweb",
+      "name": "ReliefWeb v2",
+      "status": "pending_key",
+      "lastUpdatedAt": "2026-12-06T14:39:52Z",
+      "note": {
+        "zh": "在 .env 配置已批准的 RELIEFWEB_APPNAME 后启用实时公报拉取",
+        "en": "Set approved RELIEFWEB_APPNAME in .env to stream official bulletins"
+      }
+    },
+    {
+      "id": "firms",
+      "name": "NASA FIRMS",
+      "status": "pending_key",
+      "lastUpdatedAt": "2026-12-06T14:39:52Z",
+      "note": {
+        "zh": "配置免费 FIRMS_MAP_KEY 后自动叠加 375m 卫星火点",
+        "en": "Set free FIRMS_MAP_KEY to stream 375m thermal anomalies"
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+name: Lifeline CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install frontend dependencies
+        run: npm ci
+
+      - name: TypeScript typecheck
+        run: npm run typecheck
+
+      - name: Build production bundle & precompress .gz
+        run: npm run build
+
+      - name: Python syntax verification
+        run: |
+          python3 -m py_compile pipeline/evidence_api.py pipeline/osm_router.py pipeline/build_v4_pointcloud.py pipeline/precompress_dist.py pipeline/sync_live_sources.py pipeline/sync_evidence_sources.py pipeline/mvt_decode.py

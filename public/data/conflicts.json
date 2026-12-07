@@ -1,0 +1,3248 @@
+[
+  {
+    "id": "evt-ukr-kharkiv-2611",
+    "regionName": {
+      "zh": "乌克兰哈尔科夫州",
+      "en": "Kharkiv Oblast, Ukraine"
+    },
+    "theaterKey": "eastern_europe",
+    "districtName": {
+      "zh": "北部城区与库皮扬斯克线",
+      "en": "Kharkiv & Kupiansk Axis"
+    },
+    "country": {
+      "zh": "乌克兰",
+      "en": "Ukraine"
+    },
+    "adm0Iso3": "UKR",
+    "adminRegionName": "Kharkiv Oblast",
+    "lat": 49.9935,
+    "lng": 36.2304,
+    "type": "airstrike",
+    "intensity": 9,
+    "date": "2026-11-28",
+    "casualties": {
+      "civilianVerifiedMin": 2680,
+      "civilianInjuredMin": 6150,
+      "childrenEstimated": 294,
+      "elderlyEstimated": 620,
+      "missingEstimated": 410,
+      "combatantVerifiedMin": 4800,
+      "displacedCount": 580000
+    },
+    "estimatedDailyCostUSD": 14500000,
+    "credibility": "multi_source_verified",
+    "sources": [
+      "UN OHCHR Ukraine HRMMU",
+      "UN OCHA Ukraine SitRep"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UN OHCHR Ukraine HRMMU",
+        "url": "https://ukraine.un.org/en/resources/publications",
+        "reportRef": "OHCHR HRMMU Monthly Civilian Casualty Update"
+      },
+      {
+        "label": "UN OCHA Ukraine SitRep",
+        "url": "https://www.unocha.org/ukraine",
+        "reportRef": "OCHA Humanitarian Needs & Response"
+      }
+    ],
+    "nightLightDropPercent": 68,
+    "impactRadiusKm": 18,
+    "mediaAttentionScore": 72,
+    "essentialPrices": {
+      "waterMultiplier": 1.9,
+      "flourMultiplier": 1.6,
+      "medicineShortageDays": 7,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "哈尔科夫州与库皮扬斯克沿线持续遭受远程空袭与冬季供暖基础设施破坏，大量高龄居民与学童转入地下掩体。",
+      "en": "Sustained strikes across Kharkiv Oblast and the Kupiansk corridor damaged district heating and forced elders and children into metro shelters."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-ukr-kharkiv-2611-s1",
+        "role": {
+          "zh": "北部城区与库皮扬斯克线社区供水站值守协调员",
+          "en": "Kharkiv & Kupiansk Axis Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-ukr-kharkiv-2611-s2",
+        "role": {
+          "zh": "北部城区与库皮扬斯克线基层产科与急诊护士",
+          "en": "Kharkiv & Kupiansk Axis Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-ukr-kharkiv-2611-s3",
+        "role": {
+          "zh": "北部城区与库皮扬斯克线临时避难站教师",
+          "en": "Kharkiv & Kupiansk Axis Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-msf-ukraine",
+      "aid-icrc-kharkiv-dnipro"
+    ]
+  },
+  {
+    "id": "evt-ukr-donetsk-2611",
+    "regionName": {
+      "zh": "乌克兰顿涅茨克州",
+      "en": "Donetsk Oblast, Ukraine"
+    },
+    "theaterKey": "eastern_europe",
+    "districtName": {
+      "zh": "波克罗夫斯克—克拉马托尔斯克带",
+      "en": "Pokrovsk–Kramatorsk Belt"
+    },
+    "country": {
+      "zh": "乌克兰",
+      "en": "Ukraine"
+    },
+    "adm0Iso3": "UKR",
+    "adminRegionName": "Donetsk Oblast",
+    "lat": 48.282,
+    "lng": 37.181,
+    "type": "ground_battle",
+    "intensity": 10,
+    "date": "2026-11-29",
+    "casualties": {
+      "civilianVerifiedMin": 4890,
+      "civilianInjuredMin": 10900,
+      "childrenEstimated": 412,
+      "elderlyEstimated": 1180,
+      "missingEstimated": 920,
+      "combatantVerifiedMin": 8400,
+      "displacedCount": 1280000
+    },
+    "estimatedDailyCostUSD": 24000000,
+    "credibility": "multi_source_verified",
+    "sources": [
+      "UN OHCHR HRMMU",
+      "UNHCR Ukraine"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UN OHCHR HRMMU",
+        "url": "https://ukraine.un.org/en/resources/publications",
+        "reportRef": "Frontline Civilian Harm Log"
+      },
+      {
+        "label": "UNHCR Ukraine",
+        "url": "https://www.unhcr.org/emergencies/ukraine-emergency",
+        "reportRef": "UNHCR Eastern Evacuation Tracking"
+      }
+    ],
+    "nightLightDropPercent": 84,
+    "impactRadiusKm": 28,
+    "mediaAttentionScore": 69,
+    "essentialPrices": {
+      "waterMultiplier": 2.5,
+      "flourMultiplier": 2.2,
+      "medicineShortageDays": 14,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "顿涅茨克州城镇长期处于高烈度炮击与近距交火之中，水电气管网大面积瘫痪，疏散走廊持续承压。",
+      "en": "Intense frontline shelling across Donetsk Oblast towns disabled municipal utilities and drove continuous civilian evacuations."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-ukr-donetsk-2611-s1",
+        "role": {
+          "zh": "波克罗夫斯克—克拉马托尔斯克带社区供水站值守协调员",
+          "en": "Pokrovsk–Kramatorsk Belt Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-ukr-donetsk-2611-s2",
+        "role": {
+          "zh": "波克罗夫斯克—克拉马托尔斯克带基层产科与急诊护士",
+          "en": "Pokrovsk–Kramatorsk Belt Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-ukr-donetsk-2611-s3",
+        "role": {
+          "zh": "波克罗夫斯克—克拉马托尔斯克带临时避难站教师",
+          "en": "Pokrovsk–Kramatorsk Belt Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-msf-ukraine",
+      "aid-icrc-kharkiv-dnipro"
+    ]
+  },
+  {
+    "id": "evt-ukr-dnipro-2611",
+    "regionName": {
+      "zh": "乌克兰第聂伯罗彼得罗夫斯克州",
+      "en": "Dnipropetrovsk Oblast, Ukraine"
+    },
+    "theaterKey": "eastern_europe",
+    "districtName": {
+      "zh": "第聂伯罗与克里维里赫",
+      "en": "Dnipro & Kryvyi Rih"
+    },
+    "country": {
+      "zh": "乌克兰",
+      "en": "Ukraine"
+    },
+    "adm0Iso3": "UKR",
+    "adminRegionName": "Dnipropetrovsk Oblast",
+    "lat": 48.4647,
+    "lng": 35.0462,
+    "type": "airstrike",
+    "intensity": 8,
+    "date": "2026-11-26",
+    "casualties": {
+      "civilianVerifiedMin": 1460,
+      "civilianInjuredMin": 3620,
+      "childrenEstimated": 158,
+      "elderlyEstimated": 340,
+      "missingEstimated": 140,
+      "combatantVerifiedMin": 2100,
+      "displacedCount": 490000
+    },
+    "estimatedDailyCostUSD": 9800000,
+    "credibility": "multi_source_verified",
+    "sources": [
+      "UN OCHA Ukraine",
+      "WHO SSA Ukraine"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UN OCHA Ukraine",
+        "url": "https://www.unocha.org/ukraine",
+        "reportRef": "Winter Energy Infrastructure Brief"
+      },
+      {
+        "label": "WHO SSA Ukraine",
+        "url": "https://extranet.who.int/ssa/Index.aspx",
+        "reportRef": "WHO Surveillance System for Attacks on Health Care"
+      }
+    ],
+    "nightLightDropPercent": 58,
+    "impactRadiusKm": 16,
+    "mediaAttentionScore": 65,
+    "essentialPrices": {
+      "waterMultiplier": 1.6,
+      "flourMultiplier": 1.5,
+      "medicineShortageDays": 5,
+      "trend": "stable"
+    },
+    "summary": {
+      "zh": "州内能源走廊与铁路医疗转运枢纽多次遇袭，医疗列车依靠柴油机车维持向西部医院转送伤员。",
+      "en": "Strikes on energy hubs and rail corridors forced medical evacuation trains onto diesel backup to sustain patient transfers."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-ukr-dnipro-2611-s1",
+        "role": {
+          "zh": "第聂伯罗与克里维里赫社区供水站值守协调员",
+          "en": "Dnipro & Kryvyi Rih Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-ukr-dnipro-2611-s2",
+        "role": {
+          "zh": "第聂伯罗与克里维里赫基层产科与急诊护士",
+          "en": "Dnipro & Kryvyi Rih Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-ukr-dnipro-2611-s3",
+        "role": {
+          "zh": "第聂伯罗与克里维里赫临时避难站教师",
+          "en": "Dnipro & Kryvyi Rih Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-icrc-kharkiv-dnipro",
+      "aid-msf-ukraine"
+    ]
+  },
+  {
+    "id": "evt-ukr-zaporizhia-2611",
+    "regionName": {
+      "zh": "乌克兰扎波罗热州",
+      "en": "Zaporizhia Oblast, Ukraine"
+    },
+    "theaterKey": "eastern_europe",
+    "districtName": {
+      "zh": "第聂伯河东岸城区",
+      "en": "Zaporizhzhia Metro & South"
+    },
+    "country": {
+      "zh": "乌克兰",
+      "en": "Ukraine"
+    },
+    "adm0Iso3": "UKR",
+    "adminRegionName": "Zaporizhia Oblast",
+    "lat": 47.8388,
+    "lng": 35.1396,
+    "type": "airstrike",
+    "intensity": 8,
+    "date": "2026-11-24",
+    "casualties": {
+      "civilianVerifiedMin": 1540,
+      "civilianInjuredMin": 3580,
+      "childrenEstimated": 145,
+      "elderlyEstimated": 390,
+      "missingEstimated": 210,
+      "combatantVerifiedMin": 2900,
+      "displacedCount": 620000
+    },
+    "estimatedDailyCostUSD": 9200000,
+    "credibility": "multi_source_verified",
+    "sources": [
+      "UN OHCHR HRMMU"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UN OHCHR HRMMU",
+        "url": "https://ukraine.un.org/en/resources/publications",
+        "reportRef": "Zaporizhzhia Civilian Impact Summary"
+      }
+    ],
+    "nightLightDropPercent": 64,
+    "impactRadiusKm": 15,
+    "mediaAttentionScore": 56,
+    "essentialPrices": {
+      "waterMultiplier": 1.8,
+      "flourMultiplier": 1.6,
+      "medicineShortageDays": 6,
+      "trend": "stable"
+    },
+    "summary": {
+      "zh": "城区高层公寓与市政变电站多次遭波及，寒潮下社区暖棚为失能老人提供热食与基本供电。",
+      "en": "Residential apartment quarters and power substations faced repeated strikes, leaving elders reliant on neighborhood warmth hubs."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-ukr-zaporizhia-2611-s1",
+        "role": {
+          "zh": "第聂伯河东岸城区社区供水站值守协调员",
+          "en": "Zaporizhzhia Metro & South Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-ukr-zaporizhia-2611-s2",
+        "role": {
+          "zh": "第聂伯河东岸城区基层产科与急诊护士",
+          "en": "Zaporizhzhia Metro & South Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-ukr-zaporizhia-2611-s3",
+        "role": {
+          "zh": "第聂伯河东岸城区临时避难站教师",
+          "en": "Zaporizhzhia Metro & South Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-msf-ukraine"
+    ]
+  },
+  {
+    "id": "evt-ukr-kherson-2610",
+    "regionName": {
+      "zh": "乌克兰赫尔松州",
+      "en": "Kherson Oblast, Ukraine"
+    },
+    "theaterKey": "eastern_europe",
+    "districtName": {
+      "zh": "第聂伯河右岸沿线",
+      "en": "Right-Bank Dnieper Belt"
+    },
+    "country": {
+      "zh": "乌克兰",
+      "en": "Ukraine"
+    },
+    "adm0Iso3": "UKR",
+    "adminRegionName": "Kherson Oblast",
+    "lat": 46.6354,
+    "lng": 32.6169,
+    "type": "ground_battle",
+    "intensity": 8,
+    "date": "2026-11-18",
+    "casualties": {
+      "civilianVerifiedMin": 1770,
+      "civilianInjuredMin": 3550,
+      "childrenEstimated": 128,
+      "elderlyEstimated": 490,
+      "missingEstimated": 195,
+      "combatantVerifiedMin": 2600,
+      "displacedCount": 730000
+    },
+    "estimatedDailyCostUSD": 7800000,
+    "credibility": "satellite_confirmed",
+    "sources": [
+      "OCHA Kherson Flash"
+    ],
+    "sourceUrls": [
+      {
+        "label": "OCHA Kherson Flash",
+        "url": "https://www.unocha.org/ukraine",
+        "reportRef": "Southern Riverfront Access Update"
+      }
+    ],
+    "nightLightDropPercent": 76,
+    "impactRadiusKm": 17,
+    "mediaAttentionScore": 48,
+    "essentialPrices": {
+      "waterMultiplier": 2.3,
+      "flourMultiplier": 1.9,
+      "medicineShortageDays": 11,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "水坝损毁后遗生态创伤叠加河岸日常炮击，大量农村供水井受损，慢性病老人难以获取胰岛素。",
+      "en": "Post-dam infrastructure loss and riverfront shelling disrupted rural wells and insulin access for isolated elders."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-ukr-kherson-2610-s1",
+        "role": {
+          "zh": "第聂伯河右岸沿线社区供水站值守协调员",
+          "en": "Right-Bank Dnieper Belt Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-ukr-kherson-2610-s2",
+        "role": {
+          "zh": "第聂伯河右岸沿线基层产科与急诊护士",
+          "en": "Right-Bank Dnieper Belt Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-ukr-kherson-2610-s3",
+        "role": {
+          "zh": "第聂伯河右岸沿线临时避难站教师",
+          "en": "Right-Bank Dnieper Belt Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-icrc-kharkiv-dnipro"
+    ]
+  },
+  {
+    "id": "evt-pse-gaza-2611",
+    "regionName": {
+      "zh": "加沙地带全境（北加沙—加沙城—汗尤尼斯—拉法）",
+      "en": "Gaza Strip (North Gaza to Rafah)"
+    },
+    "theaterKey": "middle_east",
+    "districtName": {
+      "zh": "加沙城—汗尤尼斯—拉法轴线",
+      "en": "Gaza City–Khan Younis–Rafah Axis"
+    },
+    "country": {
+      "zh": "巴勒斯坦",
+      "en": "Palestine"
+    },
+    "adm0Iso3": "PSE",
+    "adminRegionName": "Gaza",
+    "lat": 31.462,
+    "lng": 34.415,
+    "type": "airstrike",
+    "intensity": 10,
+    "date": "2026-11-29",
+    "casualties": {
+      "civilianVerifiedMin": 43800,
+      "civilianInjuredMin": 101200,
+      "childrenEstimated": 14200,
+      "elderlyEstimated": 3900,
+      "missingEstimated": 9800,
+      "combatantVerifiedMin": 12000,
+      "displacedCount": 1900000
+    },
+    "estimatedDailyCostUSD": 29500000,
+    "credibility": "blackout_underestimate",
+    "sources": [
+      "UN OCHA oPt Flash Update",
+      "WHO oPt Emergency SitRep",
+      "IODA Telecom Telemetry"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UN OCHA oPt Flash Update",
+        "url": "https://www.ochaopt.org/",
+        "reportRef": "Humanitarian Situation Update — Gaza Strip"
+      },
+      {
+        "label": "WHO oPt Emergency SitRep",
+        "url": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+        "reportRef": "WHO Health Cluster Gaza Report"
+      },
+      {
+        "label": "IODA Telecom Telemetry",
+        "url": "https://ioda.inetintel.cc.gatech.edu/",
+        "reportRef": "Gaza Strip Connectivity Outage Log"
+      }
+    ],
+    "nightLightDropPercent": 94,
+    "impactRadiusKm": 14,
+    "mediaAttentionScore": 84,
+    "essentialPrices": {
+      "waterMultiplier": 6.4,
+      "flourMultiplier": 8.2,
+      "medicineShortageDays": 42,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "高密度城区持续遭受猛烈轰炸并伴随多次全域断网断电与海水淡化停摆，约 190 万平民在极端拥挤的沿海营地与废墟间求生，医疗与净水系统接近彻底崩溃。",
+      "en": "Sustained urban bombardment, recurrent telecom blackouts, and desalination collapse leave ~1.9M displaced civilians facing acute famine and medical breakdown."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-pse-gaza-2611-s1",
+        "role": {
+          "zh": "加沙城—汗尤尼斯—拉法轴线社区供水站值守协调员",
+          "en": "Gaza City–Khan Younis–Rafah Axis Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-pse-gaza-2611-s2",
+        "role": {
+          "zh": "加沙城—汗尤尼斯—拉法轴线基层产科与急诊护士",
+          "en": "Gaza City–Khan Younis–Rafah Axis Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-pse-gaza-2611-s3",
+        "role": {
+          "zh": "加沙城—汗尤尼斯—拉法轴线临时避难站教师",
+          "en": "Gaza City–Khan Younis–Rafah Axis Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-wck-levant",
+      "aid-msf-gaza-south"
+    ]
+  },
+  {
+    "id": "evt-pse-wb-2611",
+    "regionName": {
+      "zh": "约旦河西岸北部（杰宁—图勒凯尔姆带）",
+      "en": "West Bank (Jenin–Tulkarm Belt)"
+    },
+    "theaterKey": "middle_east",
+    "districtName": {
+      "zh": "杰宁—图勒凯尔姆走廊",
+      "en": "Jenin–Tulkarm Corridor"
+    },
+    "country": {
+      "zh": "巴勒斯坦",
+      "en": "Palestine"
+    },
+    "adm0Iso3": "PSE",
+    "adminRegionName": "West Bank",
+    "lat": 32.461,
+    "lng": 35.299,
+    "type": "ground_battle",
+    "intensity": 7,
+    "date": "2026-11-22",
+    "casualties": {
+      "civilianVerifiedMin": 790,
+      "civilianInjuredMin": 6400,
+      "childrenEstimated": 172,
+      "elderlyEstimated": 68,
+      "missingEstimated": 45,
+      "combatantVerifiedMin": 210,
+      "displacedCount": 48000
+    },
+    "estimatedDailyCostUSD": 4200000,
+    "credibility": "multi_source_verified",
+    "sources": [
+      "UN OCHA oPt West Bank"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UN OCHA oPt West Bank",
+        "url": "https://www.ochaopt.org/",
+        "reportRef": "Protection of Civilians Report — West Bank"
+      }
+    ],
+    "nightLightDropPercent": 42,
+    "impactRadiusKm": 8,
+    "mediaAttentionScore": 52,
+    "essentialPrices": {
+      "waterMultiplier": 2.2,
+      "flourMultiplier": 2.4,
+      "medicineShortageDays": 15,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "城区道路挖掘与医疗转运关卡延误加剧基层诊所断药，难民营水网多次损毁。",
+      "en": "Road excavations and checkpoint delays slowed ambulance transfers while camp water mains suffered repeated outages."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-pse-wb-2611-s1",
+        "role": {
+          "zh": "杰宁—图勒凯尔姆走廊社区供水站值守协调员",
+          "en": "Jenin–Tulkarm Corridor Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-pse-wb-2611-s2",
+        "role": {
+          "zh": "杰宁—图勒凯尔姆走廊基层产科与急诊护士",
+          "en": "Jenin–Tulkarm Corridor Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-pse-wb-2611-s3",
+        "role": {
+          "zh": "杰宁—图勒凯尔姆走廊临时避难站教师",
+          "en": "Jenin–Tulkarm Corridor Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-msf-gaza-south"
+    ]
+  },
+  {
+    "id": "evt-lbn-south-2611",
+    "regionName": {
+      "zh": "黎巴嫩南部省（泰尔沿岸走廊）",
+      "en": "South Lebanon Governorate (Tyre Belt)"
+    },
+    "theaterKey": "middle_east",
+    "districtName": {
+      "zh": "泰尔—利塔尼沿岸",
+      "en": "Tyre–Litani Coast"
+    },
+    "country": {
+      "zh": "黎巴嫩",
+      "en": "Lebanon"
+    },
+    "adm0Iso3": "LBN",
+    "adminRegionName": "Liban-Sud",
+    "lat": 33.271,
+    "lng": 35.204,
+    "type": "airstrike",
+    "intensity": 8,
+    "date": "2026-11-25",
+    "casualties": {
+      "civilianVerifiedMin": 1650,
+      "civilianInjuredMin": 6900,
+      "childrenEstimated": 210,
+      "elderlyEstimated": 240,
+      "missingEstimated": 160,
+      "combatantVerifiedMin": 1100,
+      "displacedCount": 560000
+    },
+    "estimatedDailyCostUSD": 6800000,
+    "credibility": "multi_source_verified",
+    "sources": [
+      "UN OCHA Lebanon Flash"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UN OCHA Lebanon Flash",
+        "url": "https://www.unocha.org/lebanon",
+        "reportRef": "Lebanon Humanitarian Response Situation Report"
+      }
+    ],
+    "nightLightDropPercent": 58,
+    "impactRadiusKm": 16,
+    "mediaAttentionScore": 58,
+    "essentialPrices": {
+      "waterMultiplier": 2.4,
+      "flourMultiplier": 2.8,
+      "medicineShortageDays": 14,
+      "trend": "stable"
+    },
+    "summary": {
+      "zh": "南部沿海村镇大片北迁，数千名学童与家庭挤入赛义达和贝鲁特校舍，部分救援通道间歇受阻。",
+      "en": "Coastal villages evacuated north into crowded school shelters while coastal medical access remained intermittent."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-lbn-south-2611-s1",
+        "role": {
+          "zh": "泰尔—利塔尼沿岸社区供水站值守协调员",
+          "en": "Tyre–Litani Coast Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-lbn-south-2611-s2",
+        "role": {
+          "zh": "泰尔—利塔尼沿岸基层产科与急诊护士",
+          "en": "Tyre–Litani Coast Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-lbn-south-2611-s3",
+        "role": {
+          "zh": "泰尔—利塔尼沿岸临时避难站教师",
+          "en": "Tyre–Litani Coast Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-unicef-lebanon"
+    ]
+  },
+  {
+    "id": "evt-lbn-nabatieh-2611",
+    "regionName": {
+      "zh": "黎巴嫩纳巴蒂耶省山谷带",
+      "en": "Nabatieh Governorate, Lebanon"
+    },
+    "theaterKey": "middle_east",
+    "districtName": {
+      "zh": "纳巴蒂耶—宾特朱拜勒",
+      "en": "Nabatieh–Bint Jbeil"
+    },
+    "country": {
+      "zh": "黎巴嫩",
+      "en": "Lebanon"
+    },
+    "adm0Iso3": "LBN",
+    "adminRegionName": "Nabatîyé",
+    "lat": 33.377,
+    "lng": 35.483,
+    "type": "border_skirmish",
+    "intensity": 8,
+    "date": "2026-11-19",
+    "casualties": {
+      "civilianVerifiedMin": 1280,
+      "civilianInjuredMin": 5100,
+      "childrenEstimated": 165,
+      "elderlyEstimated": 195,
+      "missingEstimated": 110,
+      "combatantVerifiedMin": 950,
+      "displacedCount": 380000
+    },
+    "estimatedDailyCostUSD": 5400000,
+    "credibility": "multi_source_verified",
+    "sources": [
+      "Lebanese Red Cross / OCHA"
+    ],
+    "sourceUrls": [
+      {
+        "label": "Lebanese Red Cross / OCHA",
+        "url": "https://www.unocha.org/lebanon",
+        "reportRef": "Nabatieh Health & Shelter Assessment"
+      }
+    ],
+    "nightLightDropPercent": 65,
+    "impactRadiusKm": 14,
+    "mediaAttentionScore": 50,
+    "essentialPrices": {
+      "waterMultiplier": 2.7,
+      "flourMultiplier": 3.0,
+      "medicineShortageDays": 17,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "市集与橄榄种植区受损，未爆弹药残留严重威胁返乡农牧家庭生计。",
+      "en": "Historic market quarters and olive groves sustained widespread unexploded ordnance contamination."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-lbn-nabatieh-2611-s1",
+        "role": {
+          "zh": "纳巴蒂耶—宾特朱拜勒社区供水站值守协调员",
+          "en": "Nabatieh–Bint Jbeil Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-lbn-nabatieh-2611-s2",
+        "role": {
+          "zh": "纳巴蒂耶—宾特朱拜勒基层产科与急诊护士",
+          "en": "Nabatieh–Bint Jbeil Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-lbn-nabatieh-2611-s3",
+        "role": {
+          "zh": "纳巴蒂耶—宾特朱拜勒临时避难站教师",
+          "en": "Nabatieh–Bint Jbeil Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-unicef-lebanon"
+    ]
+  },
+  {
+    "id": "evt-lbn-baalbek-2611",
+    "regionName": {
+      "zh": "黎巴嫩巴勒贝克—希尔米勒省",
+      "en": "Baalbek-Hermel Governorate"
+    },
+    "theaterKey": "middle_east",
+    "districtName": {
+      "zh": "巴勒贝克山谷",
+      "en": "Baalbek Valley"
+    },
+    "country": {
+      "zh": "黎巴嫩",
+      "en": "Lebanon"
+    },
+    "adm0Iso3": "LBN",
+    "adminRegionName": "Baalbek-Hermel",
+    "lat": 34.005,
+    "lng": 36.218,
+    "type": "airstrike",
+    "intensity": 7,
+    "date": "2026-11-11",
+    "casualties": {
+      "civilianVerifiedMin": 890,
+      "civilianInjuredMin": 3800,
+      "childrenEstimated": 96,
+      "elderlyEstimated": 130,
+      "missingEstimated": 75,
+      "combatantVerifiedMin": 620,
+      "displacedCount": 260000
+    },
+    "estimatedDailyCostUSD": 4100000,
+    "credibility": "satellite_confirmed",
+    "sources": [
+      "UNHCR Lebanon"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UNHCR Lebanon",
+        "url": "https://www.unhcr.org/emergencies/lebanon-emergency",
+        "reportRef": "Bekaa Valley Winter Shelter Update"
+      }
+    ],
+    "nightLightDropPercent": 52,
+    "impactRadiusKm": 18,
+    "mediaAttentionScore": 41,
+    "essentialPrices": {
+      "waterMultiplier": 2.3,
+      "flourMultiplier": 2.6,
+      "medicineShortageDays": 12,
+      "trend": "stable"
+    },
+    "summary": {
+      "zh": "贝卡谷地入冬降温叠加供暖柴油短缺，临时帐篷家庭面临高寒风险。",
+      "en": "Winter cold across the Bekaa Valley compounded heating fuel shortages in makeshift tent settlements."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-lbn-baalbek-2611-s1",
+        "role": {
+          "zh": "巴勒贝克山谷社区供水站值守协调员",
+          "en": "Baalbek Valley Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-lbn-baalbek-2611-s2",
+        "role": {
+          "zh": "巴勒贝克山谷基层产科与急诊护士",
+          "en": "Baalbek Valley Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-lbn-baalbek-2611-s3",
+        "role": {
+          "zh": "巴勒贝克山谷临时避难站教师",
+          "en": "Baalbek Valley Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-unicef-lebanon"
+    ]
+  },
+  {
+    "id": "evt-sdn-khartoum-2611",
+    "regionName": {
+      "zh": "苏丹喀土穆州（喀土穆—恩图曼—巴赫里）",
+      "en": "Khartoum State Tri-City"
+    },
+    "theaterKey": "sudan_east_africa",
+    "districtName": {
+      "zh": "恩图曼—喀土穆北三镇",
+      "en": "Omdurman–Bahri–Khartoum"
+    },
+    "country": {
+      "zh": "苏丹",
+      "en": "Sudan"
+    },
+    "adm0Iso3": "SDN",
+    "adminRegionName": "Khartoum",
+    "lat": 15.565,
+    "lng": 32.515,
+    "type": "ground_battle",
+    "intensity": 10,
+    "date": "2026-11-28",
+    "casualties": {
+      "civilianVerifiedMin": 9600,
+      "civilianInjuredMin": 21400,
+      "childrenEstimated": 1850,
+      "elderlyEstimated": 1120,
+      "missingEstimated": 2400,
+      "combatantVerifiedMin": 7200,
+      "displacedCount": 3650000
+    },
+    "estimatedDailyCostUSD": 9200000,
+    "credibility": "multi_source_verified",
+    "sources": [
+      "UN OCHA Sudan SitRep",
+      "IOM DTM Sudan",
+      "MSF Sudan Emergency"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UN OCHA Sudan SitRep",
+        "url": "https://www.unocha.org/sudan",
+        "reportRef": "Sudan Humanitarian Update"
+      },
+      {
+        "label": "IOM DTM Sudan",
+        "url": "https://dtm.iom.int/sudan",
+        "reportRef": "Displacement Tracking Matrix — Khartoum"
+      },
+      {
+        "label": "MSF Sudan Emergency",
+        "url": "https://www.msf.org/sudan",
+        "reportRef": "Al-Nao & Omdurman Trauma Dispatch"
+      }
+    ],
+    "nightLightDropPercent": 86,
+    "impactRadiusKm": 28,
+    "mediaAttentionScore": 19,
+    "essentialPrices": {
+      "waterMultiplier": 5.1,
+      "flourMultiplier": 5.9,
+      "medicineShortageDays": 44,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "尼罗河交汇都市圈长期重炮拉锯摧毁供水泵站与医院电网，全城数百万民众外逃，留守街区依靠青年“应急响应室”公用厨房维生。",
+      "en": "Prolonged urban artillery destroyed waterworks and power grids across Greater Khartoum; neighborhood Emergency Response Rooms remain the last civilian lifeline."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-sdn-khartoum-2611-s1",
+        "role": {
+          "zh": "恩图曼—喀土穆北三镇社区供水站值守协调员",
+          "en": "Omdurman–Bahri–Khartoum Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-sdn-khartoum-2611-s2",
+        "role": {
+          "zh": "恩图曼—喀土穆北三镇基层产科与急诊护士",
+          "en": "Omdurman–Bahri–Khartoum Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-sdn-khartoum-2611-s3",
+        "role": {
+          "zh": "恩图曼—喀土穆北三镇临时避难站教师",
+          "en": "Omdurman–Bahri–Khartoum Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-msf-omdurman",
+      "aid-icrc-sudan"
+    ]
+  },
+  {
+    "id": "evt-sdn-ndarfur-2611",
+    "regionName": {
+      "zh": "苏丹北达尔富尔州（法希尔—扎姆扎姆营）",
+      "en": "North Darfur (El Fasher & Zamzam)"
+    },
+    "theaterKey": "sudan_east_africa",
+    "districtName": {
+      "zh": "法希尔—扎姆扎姆营地",
+      "en": "El Fasher & Zamzam Camp"
+    },
+    "country": {
+      "zh": "苏丹",
+      "en": "Sudan"
+    },
+    "adm0Iso3": "SDN",
+    "adminRegionName": "North Darfur",
+    "lat": 13.6279,
+    "lng": 25.3494,
+    "type": "ground_battle",
+    "intensity": 10,
+    "date": "2026-11-27",
+    "casualties": {
+      "civilianVerifiedMin": 7800,
+      "civilianInjuredMin": 14500,
+      "childrenEstimated": 2600,
+      "elderlyEstimated": 980,
+      "missingEstimated": 3100,
+      "combatantVerifiedMin": 4100,
+      "displacedCount": 2450000
+    },
+    "estimatedDailyCostUSD": 7400000,
+    "credibility": "blackout_underestimate",
+    "sources": [
+      "Yale HRL Sudan Monitor",
+      "MSF Darfur Alert"
+    ],
+    "sourceUrls": [
+      {
+        "label": "Yale HRL Sudan Monitor",
+        "url": "https://medicine.yale.edu/lab/khoshnood/projects/humanitarian-research-lab/",
+        "reportRef": "El Fasher Siege Satellite Analysis"
+      },
+      {
+        "label": "MSF Darfur Alert",
+        "url": "https://www.msf.org/sudan",
+        "reportRef": "Zamzam Camp Famine & Siege Report"
+      }
+    ],
+    "nightLightDropPercent": 96,
+    "impactRadiusKm": 35,
+    "mediaAttentionScore": 13,
+    "essentialPrices": {
+      "waterMultiplier": 8.1,
+      "flourMultiplier": 10.2,
+      "medicineShortageDays": 65,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "全球最严重的“静默危机”之一：围城炮火、严重饥荒与长期断网交织，扎姆扎姆营地儿童急性营养不良突破极高预警。",
+      "en": "One of the world's gravest forgotten crises: siege artillery, extreme famine, and near-total blackout trap hundreds of thousands in Zamzam Camp."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-sdn-ndarfur-2611-s1",
+        "role": {
+          "zh": "法希尔—扎姆扎姆营地社区供水站值守协调员",
+          "en": "El Fasher & Zamzam Camp Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-sdn-ndarfur-2611-s2",
+        "role": {
+          "zh": "法希尔—扎姆扎姆营地基层产科与急诊护士",
+          "en": "El Fasher & Zamzam Camp Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-sdn-ndarfur-2611-s3",
+        "role": {
+          "zh": "法希尔—扎姆扎姆营地临时避难站教师",
+          "en": "El Fasher & Zamzam Camp Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-icrc-sudan"
+    ]
+  },
+  {
+    "id": "evt-sdn-wdarfur-2610",
+    "regionName": {
+      "zh": "苏丹西达尔富尔州（朱奈纳—阿德雷跨境线）",
+      "en": "West Darfur (El Geneina–Adré Corridor)"
+    },
+    "theaterKey": "sudan_east_africa",
+    "districtName": {
+      "zh": "朱奈纳—阿德雷边境线",
+      "en": "El Geneina–Adré Route"
+    },
+    "country": {
+      "zh": "苏丹",
+      "en": "Sudan"
+    },
+    "adm0Iso3": "SDN",
+    "adminRegionName": "West Darfur",
+    "lat": 13.452,
+    "lng": 22.441,
+    "type": "humanitarian_crisis",
+    "intensity": 9,
+    "date": "2026-11-10",
+    "casualties": {
+      "civilianVerifiedMin": 4200,
+      "civilianInjuredMin": 6800,
+      "childrenEstimated": 1350,
+      "elderlyEstimated": 520,
+      "missingEstimated": 1600,
+      "combatantVerifiedMin": 1400,
+      "displacedCount": 1480000
+    },
+    "estimatedDailyCostUSD": 4800000,
+    "credibility": "blackout_underestimate",
+    "sources": [
+      "UNHCR Sudan / Chad"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UNHCR Sudan / Chad",
+        "url": "https://www.unhcr.org/emergencies/sudan-emergency",
+        "reportRef": "Adré Cross-Border Displacement Brief"
+      }
+    ],
+    "nightLightDropPercent": 94,
+    "impactRadiusKm": 30,
+    "mediaAttentionScore": 10,
+    "essentialPrices": {
+      "waterMultiplier": 6.8,
+      "flourMultiplier": 8.4,
+      "medicineShortageDays": 58,
+      "trend": "stable"
+    },
+    "summary": {
+      "zh": "经阿德雷走廊跨境逃往乍得的难民持续激增，雨季泥泞经常阻断重型粮食车队。",
+      "en": "Cross-border refugee arrivals through Adré surged while seasonal mud periodically halted heavy grain convoys."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-sdn-wdarfur-2610-s1",
+        "role": {
+          "zh": "朱奈纳—阿德雷边境线社区供水站值守协调员",
+          "en": "El Geneina–Adré Route Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-sdn-wdarfur-2610-s2",
+        "role": {
+          "zh": "朱奈纳—阿德雷边境线基层产科与急诊护士",
+          "en": "El Geneina–Adré Route Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-sdn-wdarfur-2610-s3",
+        "role": {
+          "zh": "朱奈纳—阿德雷边境线临时避难站教师",
+          "en": "El Geneina–Adré Route Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-icrc-sudan"
+    ]
+  },
+  {
+    "id": "evt-sdn-gezira-2611",
+    "regionName": {
+      "zh": "苏丹杰济拉州（瓦德迈达尼农业带）",
+      "en": "Al Jazirah (Wad Madani Belt)"
+    },
+    "theaterKey": "sudan_east_africa",
+    "districtName": {
+      "zh": "瓦德迈达尼灌溉区",
+      "en": "Wad Madani Irrigation Belt"
+    },
+    "country": {
+      "zh": "苏丹",
+      "en": "Sudan"
+    },
+    "adm0Iso3": "SDN",
+    "adminRegionName": "Gezira",
+    "lat": 14.401,
+    "lng": 33.519,
+    "type": "ground_battle",
+    "intensity": 9,
+    "date": "2026-11-21",
+    "casualties": {
+      "civilianVerifiedMin": 2650,
+      "civilianInjuredMin": 5100,
+      "childrenEstimated": 740,
+      "elderlyEstimated": 360,
+      "missingEstimated": 820,
+      "combatantVerifiedMin": 1900,
+      "displacedCount": 2100000
+    },
+    "estimatedDailyCostUSD": 5200000,
+    "credibility": "single_source_pending",
+    "sources": [
+      "FEWS NET / OCHA Sudan"
+    ],
+    "sourceUrls": [
+      {
+        "label": "FEWS NET / OCHA Sudan",
+        "url": "https://www.unocha.org/sudan",
+        "reportRef": "Al Jazirah Breadbasket Disruption"
+      }
+    ],
+    "nightLightDropPercent": 81,
+    "impactRadiusKm": 24,
+    "mediaAttentionScore": 11,
+    "essentialPrices": {
+      "waterMultiplier": 4.4,
+      "flourMultiplier": 5.8,
+      "medicineShortageDays": 39,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "苏丹核心高粱与小麦灌溉产区严重停耕，进一步将全国推向粮荒深渊。",
+      "en": "Disruption across Sudan's prime grain irrigation belt halted planting and deepened national food insecurity."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-sdn-gezira-2611-s1",
+        "role": {
+          "zh": "瓦德迈达尼灌溉区社区供水站值守协调员",
+          "en": "Wad Madani Irrigation Belt Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-sdn-gezira-2611-s2",
+        "role": {
+          "zh": "瓦德迈达尼灌溉区基层产科与急诊护士",
+          "en": "Wad Madani Irrigation Belt Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-sdn-gezira-2611-s3",
+        "role": {
+          "zh": "瓦德迈达尼灌溉区临时避难站教师",
+          "en": "Wad Madani Irrigation Belt Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-msf-omdurman",
+      "aid-icrc-sudan"
+    ]
+  },
+  {
+    "id": "evt-ssd-uppernile-2609",
+    "regionName": {
+      "zh": "南苏丹上尼罗州（马拉卡勒—伦克营地）",
+      "en": "Upper Nile (Malakal & Renk), South Sudan"
+    },
+    "theaterKey": "sudan_east_africa",
+    "districtName": {
+      "zh": "马拉卡勒—伦克庇护带",
+      "en": "Malakal–Renk Transit Belt"
+    },
+    "country": {
+      "zh": "南苏丹",
+      "en": "South Sudan"
+    },
+    "adm0Iso3": "SSD",
+    "adminRegionName": "Upper Nile",
+    "lat": 9.5334,
+    "lng": 31.6605,
+    "type": "humanitarian_crisis",
+    "intensity": 7,
+    "date": "2026-11-05",
+    "casualties": {
+      "civilianVerifiedMin": 1420,
+      "civilianInjuredMin": 2900,
+      "childrenEstimated": 480,
+      "elderlyEstimated": 190,
+      "missingEstimated": 210,
+      "combatantVerifiedMin": 680,
+      "displacedCount": 920000
+    },
+    "estimatedDailyCostUSD": 3100000,
+    "credibility": "multi_source_verified",
+    "sources": [
+      "UNHCR South Sudan"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UNHCR South Sudan",
+        "url": "https://www.unhcr.org/countries/south-sudan",
+        "reportRef": "Upper Nile Flood & Refugee Emergency"
+      }
+    ],
+    "nightLightDropPercent": 78,
+    "impactRadiusKm": 22,
+    "mediaAttentionScore": 8,
+    "essentialPrices": {
+      "waterMultiplier": 3.3,
+      "flourMultiplier": 4.1,
+      "medicineShortageDays": 28,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "南下苏丹难民潮与尼罗河洪涝叠加，国际媒体几乎毫无曝光而资金缺口超过 70%。",
+      "en": "Refugee influx from Sudan combined with Nile floods overwhelmed camps receiving minimal international media attention."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-ssd-uppernile-2609-s1",
+        "role": {
+          "zh": "马拉卡勒—伦克庇护带社区供水站值守协调员",
+          "en": "Malakal–Renk Transit Belt Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-ssd-uppernile-2609-s2",
+        "role": {
+          "zh": "马拉卡勒—伦克庇护带基层产科与急诊护士",
+          "en": "Malakal–Renk Transit Belt Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-ssd-uppernile-2609-s3",
+        "role": {
+          "zh": "马拉卡勒—伦克庇护带临时避难站教师",
+          "en": "Malakal–Renk Transit Belt Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-icrc-sudan"
+    ]
+  },
+  {
+    "id": "evt-mmr-sagaing-2611",
+    "regionName": {
+      "zh": "缅甸实皆省（瑞保—蒙育瓦农耕带）",
+      "en": "Sagaing Region (Shwebo–Monywa)"
+    },
+    "theaterKey": "myanmar",
+    "districtName": {
+      "zh": "瑞保—蒙育瓦林地村镇",
+      "en": "Shwebo–Monywa Townships"
+    },
+    "country": {
+      "zh": "缅甸",
+      "en": "Myanmar"
+    },
+    "adm0Iso3": "MMR",
+    "adminRegionName": "Saigang",
+    "lat": 22.382,
+    "lng": 95.425,
+    "type": "airstrike",
+    "intensity": 9,
+    "date": "2026-11-23",
+    "casualties": {
+      "civilianVerifiedMin": 3120,
+      "civilianInjuredMin": 6400,
+      "childrenEstimated": 920,
+      "elderlyEstimated": 410,
+      "missingEstimated": 680,
+      "combatantVerifiedMin": 2200,
+      "displacedCount": 1420000
+    },
+    "estimatedDailyCostUSD": 5800000,
+    "credibility": "blackout_underestimate",
+    "sources": [
+      "UN OCHA Myanmar",
+      "IODA Myanmar Outage"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UN OCHA Myanmar",
+        "url": "https://www.unocha.org/myanmar",
+        "reportRef": "Myanmar Humanitarian Update"
+      },
+      {
+        "label": "IODA Myanmar Outage",
+        "url": "https://ioda.inetintel.cc.gatech.edu/",
+        "reportRef": "Sagaing Township Telecom Shutdown"
+      }
+    ],
+    "nightLightDropPercent": 88,
+    "impactRadiusKm": 26,
+    "mediaAttentionScore": 11,
+    "essentialPrices": {
+      "waterMultiplier": 3.1,
+      "flourMultiplier": 4.0,
+      "medicineShortageDays": 46,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "持续全域断网下的夜间空袭与纵火迫使百万农耕平民迁入林间竹棚，破伤风、疟疾与产科缺药严峻。",
+      "en": "Night strikes under sweeping mobile blackouts forced over a million villagers into bamboo forest shelters lacking antibiotics."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-mmr-sagaing-2611-s1",
+        "role": {
+          "zh": "瑞保—蒙育瓦林地村镇社区供水站值守协调员",
+          "en": "Shwebo–Monywa Townships Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-mmr-sagaing-2611-s2",
+        "role": {
+          "zh": "瑞保—蒙育瓦林地村镇基层产科与急诊护士",
+          "en": "Shwebo–Monywa Townships Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-mmr-sagaing-2611-s3",
+        "role": {
+          "zh": "瑞保—蒙育瓦林地村镇临时避难站教师",
+          "en": "Shwebo–Monywa Townships Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-unhcr-myanmar"
+    ]
+  },
+  {
+    "id": "evt-mmr-rakhine-2611",
+    "regionName": {
+      "zh": "缅甸若开邦（孟都—布迪当—实兑带）",
+      "en": "Rakhine State (Maungdaw–Sittwe)"
+    },
+    "theaterKey": "myanmar",
+    "districtName": {
+      "zh": "孟都—实兑河口线",
+      "en": "Maungdaw–Sittwe Coast"
+    },
+    "country": {
+      "zh": "缅甸",
+      "en": "Myanmar"
+    },
+    "adm0Iso3": "MMR",
+    "adminRegionName": "Rakhine",
+    "lat": 20.821,
+    "lng": 92.368,
+    "type": "ground_battle",
+    "intensity": 9,
+    "date": "2026-11-19",
+    "casualties": {
+      "civilianVerifiedMin": 2150,
+      "civilianInjuredMin": 4200,
+      "childrenEstimated": 640,
+      "elderlyEstimated": 290,
+      "missingEstimated": 510,
+      "combatantVerifiedMin": 1750,
+      "displacedCount": 980000
+    },
+    "estimatedDailyCostUSD": 4300000,
+    "credibility": "satellite_confirmed",
+    "sources": [
+      "UNHCR Myanmar Emergency"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UNHCR Myanmar Emergency",
+        "url": "https://www.unhcr.org/emergencies/myanmar-emergency",
+        "reportRef": "Rakhine Food & Access Blockade Brief"
+      }
+    ],
+    "nightLightDropPercent": 84,
+    "impactRadiusKm": 22,
+    "mediaAttentionScore": 14,
+    "essentialPrices": {
+      "waterMultiplier": 3.9,
+      "flourMultiplier": 4.8,
+      "medicineShortageDays": 42,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "沿海与河口交火切断大米与食盐水路，数十万平民滞留纳夫河畔等待跨境人道放行。",
+      "en": "Estuary fighting cut rice and salt waterways, trapping hundreds of thousands along the Naf River bank."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-mmr-rakhine-2611-s1",
+        "role": {
+          "zh": "孟都—实兑河口线社区供水站值守协调员",
+          "en": "Maungdaw–Sittwe Coast Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-mmr-rakhine-2611-s2",
+        "role": {
+          "zh": "孟都—实兑河口线基层产科与急诊护士",
+          "en": "Maungdaw–Sittwe Coast Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-mmr-rakhine-2611-s3",
+        "role": {
+          "zh": "孟都—实兑河口线临时避难站教师",
+          "en": "Maungdaw–Sittwe Coast Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-msf-rakhine",
+      "aid-unhcr-myanmar"
+    ]
+  },
+  {
+    "id": "evt-mmr-kayin-2610",
+    "regionName": {
+      "zh": "缅甸克伦邦（泰缅边境走廊）",
+      "en": "Kayin State Border Belt"
+    },
+    "theaterKey": "myanmar",
+    "districtName": {
+      "zh": "妙瓦底—克伦林区",
+      "en": "Myawaddy–Karen Forest"
+    },
+    "country": {
+      "zh": "缅甸",
+      "en": "Myanmar"
+    },
+    "adm0Iso3": "MMR",
+    "adminRegionName": "Kayin",
+    "lat": 16.866,
+    "lng": 97.632,
+    "type": "ground_battle",
+    "intensity": 7,
+    "date": "2026-10-27",
+    "casualties": {
+      "civilianVerifiedMin": 840,
+      "civilianInjuredMin": 1750,
+      "childrenEstimated": 230,
+      "elderlyEstimated": 115,
+      "missingEstimated": 140,
+      "combatantVerifiedMin": 890,
+      "displacedCount": 560000
+    },
+    "estimatedDailyCostUSD": 2600000,
+    "credibility": "multi_source_verified",
+    "sources": [
+      "UNHCR Border Update"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UNHCR Border Update",
+        "url": "https://www.unhcr.org/emergencies/myanmar-emergency",
+        "reportRef": "Southeast Myanmar Displacement Brief"
+      }
+    ],
+    "nightLightDropPercent": 71,
+    "impactRadiusKm": 18,
+    "mediaAttentionScore": 13,
+    "essentialPrices": {
+      "waterMultiplier": 2.7,
+      "flourMultiplier": 3.3,
+      "medicineShortageDays": 30,
+      "trend": "stable"
+    },
+    "summary": {
+      "zh": "边境林区持续接收逃离空袭家庭，社区流动诊所依靠离线物资账本维持基本接生与疫苗。",
+      "en": "Border forest camps shelter families fleeing airstrikes while community clinics rely on offline ledgers."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-mmr-kayin-2610-s1",
+        "role": {
+          "zh": "妙瓦底—克伦林区社区供水站值守协调员",
+          "en": "Myawaddy–Karen Forest Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-mmr-kayin-2610-s2",
+        "role": {
+          "zh": "妙瓦底—克伦林区基层产科与急诊护士",
+          "en": "Myawaddy–Karen Forest Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-mmr-kayin-2610-s3",
+        "role": {
+          "zh": "妙瓦底—克伦林区临时避难站教师",
+          "en": "Myawaddy–Karen Forest Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-unhcr-myanmar"
+    ]
+  },
+  {
+    "id": "evt-bfa-sahel-2611",
+    "regionName": {
+      "zh": "布基纳法索萨赫勒大区（吉博—多里围城带）",
+      "en": "Sahel Region (Djibo–Dori), Burkina Faso"
+    },
+    "theaterKey": "sahel",
+    "districtName": {
+      "zh": "吉博—多里补给走廊",
+      "en": "Djibo–Dori Corridor"
+    },
+    "country": {
+      "zh": "布基纳法索",
+      "en": "Burkina Faso"
+    },
+    "adm0Iso3": "BFA",
+    "adminRegionName": "Sahel",
+    "lat": 14.102,
+    "lng": -1.628,
+    "type": "humanitarian_crisis",
+    "intensity": 9,
+    "date": "2026-11-20",
+    "casualties": {
+      "civilianVerifiedMin": 3240,
+      "civilianInjuredMin": 5400,
+      "childrenEstimated": 1280,
+      "elderlyEstimated": 410,
+      "missingEstimated": 620,
+      "combatantVerifiedMin": 1800,
+      "displacedCount": 1950000
+    },
+    "estimatedDailyCostUSD": 4200000,
+    "credibility": "blackout_underestimate",
+    "sources": [
+      "UNICEF Central Sahel",
+      "WFP Burkina Faso"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UNICEF Central Sahel",
+        "url": "https://www.unicef.org/emergencies/central-sahel-crisis",
+        "reportRef": "Sahel Acute Child Malnutrition Appeal"
+      },
+      {
+        "label": "WFP Burkina Faso",
+        "url": "https://www.wfp.org/emergencies/sahel-emergency",
+        "reportRef": "Djibo Humanitarian Airbridge Brief"
+      }
+    ],
+    "nightLightDropPercent": 91,
+    "impactRadiusKm": 35,
+    "mediaAttentionScore": 8,
+    "essentialPrices": {
+      "waterMultiplier": 4.6,
+      "flourMultiplier": 6.0,
+      "medicineShortageDays": 52,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "陆路物资线长期被切断，多座城镇完全依赖人道空投为五岁以下儿童提供营养治疗与净水设施。",
+      "en": "Prolonged road blockades left towns reliant on humanitarian airlifts for therapeutic child nutrition."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-bfa-sahel-2611-s1",
+        "role": {
+          "zh": "吉博—多里补给走廊社区供水站值守协调员",
+          "en": "Djibo–Dori Corridor Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-bfa-sahel-2611-s2",
+        "role": {
+          "zh": "吉博—多里补给走廊基层产科与急诊护士",
+          "en": "Djibo–Dori Corridor Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-bfa-sahel-2611-s3",
+        "role": {
+          "zh": "吉博—多里补给走廊临时避难站教师",
+          "en": "Djibo–Dori Corridor Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-unicef-sahel"
+    ]
+  },
+  {
+    "id": "evt-mli-gao-2611",
+    "regionName": {
+      "zh": "马里加奥—梅纳卡大区断网封锁带",
+      "en": "Gao–Ménaka Belt, Mali"
+    },
+    "theaterKey": "sahel",
+    "districtName": {
+      "zh": "加奥—梅纳卡尼日尔河岸",
+      "en": "Gao–Ménaka Niger Bank"
+    },
+    "country": {
+      "zh": "马里",
+      "en": "Mali"
+    },
+    "adm0Iso3": "MLI",
+    "adminRegionName": "Gao",
+    "lat": 16.266,
+    "lng": -0.044,
+    "type": "humanitarian_crisis",
+    "intensity": 8,
+    "date": "2026-11-14",
+    "casualties": {
+      "civilianVerifiedMin": 2380,
+      "civilianInjuredMin": 4050,
+      "childrenEstimated": 890,
+      "elderlyEstimated": 310,
+      "missingEstimated": 440,
+      "combatantVerifiedMin": 1320,
+      "displacedCount": 1150000
+    },
+    "estimatedDailyCostUSD": 3600000,
+    "credibility": "blackout_underestimate",
+    "sources": [
+      "OCHA Mali / Sahel"
+    ],
+    "sourceUrls": [
+      {
+        "label": "OCHA Mali / Sahel",
+        "url": "https://www.unocha.org/mali",
+        "reportRef": "Northern Mali Access & Comms Update"
+      }
+    ],
+    "nightLightDropPercent": 92,
+    "impactRadiusKm": 32,
+    "mediaAttentionScore": 9,
+    "essentialPrices": {
+      "waterMultiplier": 4.7,
+      "flourMultiplier": 5.9,
+      "medicineShortageDays": 47,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "通信铁塔被毁导致流离失所家庭无法接收移动转账买粮，水井与疫苗冷链严重紧缺。",
+      "en": "Destroyed telecom masts cut mobile cash transfers for food while clinic cold-chain capacity shrunk."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-mli-gao-2611-s1",
+        "role": {
+          "zh": "加奥—梅纳卡尼日尔河岸社区供水站值守协调员",
+          "en": "Gao–Ménaka Niger Bank Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-mli-gao-2611-s2",
+        "role": {
+          "zh": "加奥—梅纳卡尼日尔河岸基层产科与急诊护士",
+          "en": "Gao–Ménaka Niger Bank Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-mli-gao-2611-s3",
+        "role": {
+          "zh": "加奥—梅纳卡尼日尔河岸临时避难站教师",
+          "en": "Gao–Ménaka Niger Bank Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-unicef-sahel"
+    ]
+  },
+  {
+    "id": "evt-cod-nkivu-2611",
+    "regionName": {
+      "zh": "刚果（金）北基伍省（戈马—萨凯—鲁丘鲁）",
+      "en": "North Kivu (Goma–Sake), DR Congo"
+    },
+    "theaterKey": "drc",
+    "districtName": {
+      "zh": "戈马—萨凯高地营区",
+      "en": "Goma–Sake Camps"
+    },
+    "country": {
+      "zh": "刚果民主共和国",
+      "en": "DR Congo"
+    },
+    "adm0Iso3": "COD",
+    "adminRegionName": "North Kivu",
+    "lat": -1.646,
+    "lng": 29.155,
+    "type": "ground_battle",
+    "intensity": 9,
+    "date": "2026-11-27",
+    "casualties": {
+      "civilianVerifiedMin": 3450,
+      "civilianInjuredMin": 7900,
+      "childrenEstimated": 1180,
+      "elderlyEstimated": 460,
+      "missingEstimated": 740,
+      "combatantVerifiedMin": 2600,
+      "displacedCount": 4950000
+    },
+    "estimatedDailyCostUSD": 6200000,
+    "credibility": "multi_source_verified",
+    "sources": [
+      "UN OCHA DRC",
+      "MSF DRC Goma"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UN OCHA DRC",
+        "url": "https://www.unocha.org/democratic-republic-congo",
+        "reportRef": "North Kivu Emergency Flash Update"
+      },
+      {
+        "label": "MSF DRC Goma",
+        "url": "https://www.msf.org/democratic-republic-congo",
+        "reportRef": "Goma Camps Cholera & Trauma Dispatch"
+      }
+    ],
+    "nightLightDropPercent": 76,
+    "impactRadiusKm": 24,
+    "mediaAttentionScore": 16,
+    "essentialPrices": {
+      "waterMultiplier": 4.1,
+      "flourMultiplier": 4.9,
+      "medicineShortageDays": 25,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "炮火迫近戈马外围百万级难民营地，火山岩地形令建厕排水极难，霍乱隔离病房超负荷运转。",
+      "en": "Shelling near volcanic basalt camps around Goma pushed cholera treatment units beyond capacity."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-cod-nkivu-2611-s1",
+        "role": {
+          "zh": "戈马—萨凯高地营区社区供水站值守协调员",
+          "en": "Goma–Sake Camps Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-cod-nkivu-2611-s2",
+        "role": {
+          "zh": "戈马—萨凯高地营区基层产科与急诊护士",
+          "en": "Goma–Sake Camps Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-cod-nkivu-2611-s3",
+        "role": {
+          "zh": "戈马—萨凯高地营区临时避难站教师",
+          "en": "Goma–Sake Camps Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-msf-goma"
+    ]
+  },
+  {
+    "id": "evt-cod-skivu-2611",
+    "regionName": {
+      "zh": "刚果（金）南基伍省（米诺瓦—卡莱亥湖岸）",
+      "en": "South Kivu (Minova Shore), DR Congo"
+    },
+    "theaterKey": "drc",
+    "districtName": {
+      "zh": "米诺瓦基伍湖走廊",
+      "en": "Minova Lake Shore"
+    },
+    "country": {
+      "zh": "刚果民主共和国",
+      "en": "DR Congo"
+    },
+    "adm0Iso3": "COD",
+    "adminRegionName": "South Kivu",
+    "lat": -1.716,
+    "lng": 28.999,
+    "type": "humanitarian_crisis",
+    "intensity": 8,
+    "date": "2026-11-16",
+    "casualties": {
+      "civilianVerifiedMin": 1390,
+      "civilianInjuredMin": 3300,
+      "childrenEstimated": 450,
+      "elderlyEstimated": 180,
+      "missingEstimated": 290,
+      "combatantVerifiedMin": 940,
+      "displacedCount": 2250000
+    },
+    "estimatedDailyCostUSD": 3800000,
+    "credibility": "multi_source_verified",
+    "sources": [
+      "UNHCR DRC"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UNHCR DRC",
+        "url": "https://www.unhcr.org/emergencies/dr-congo-emergency",
+        "reportRef": "South Kivu Lake Corridor SitRep"
+      }
+    ],
+    "nightLightDropPercent": 78,
+    "impactRadiusKm": 20,
+    "mediaAttentionScore": 11,
+    "essentialPrices": {
+      "waterMultiplier": 3.6,
+      "flourMultiplier": 4.3,
+      "medicineShortageDays": 27,
+      "trend": "stable"
+    },
+    "summary": {
+      "zh": "陆路走廊被切断后平民依赖超载木船跨湖运粮求医，营地妇幼营养严重告急。",
+      "en": "Severed highways forced displaced families onto overcrowded lake boats for food and clinic access."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-cod-skivu-2611-s1",
+        "role": {
+          "zh": "米诺瓦基伍湖走廊社区供水站值守协调员",
+          "en": "Minova Lake Shore Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-cod-skivu-2611-s2",
+        "role": {
+          "zh": "米诺瓦基伍湖走廊基层产科与急诊护士",
+          "en": "Minova Lake Shore Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-cod-skivu-2611-s3",
+        "role": {
+          "zh": "米诺瓦基伍湖走廊临时避难站教师",
+          "en": "Minova Lake Shore Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-msf-goma"
+    ]
+  },
+  {
+    "id": "evt-yem-hudaydah-2610",
+    "regionName": {
+      "zh": "也门荷台达省红海港口与沿海平原",
+      "en": "Al Hudaydah Governorate, Yemen"
+    },
+    "theaterKey": "middle_east",
+    "districtName": {
+      "zh": "荷台达红海港口区",
+      "en": "Al Hudaydah Port Belt"
+    },
+    "country": {
+      "zh": "也门",
+      "en": "Yemen"
+    },
+    "adm0Iso3": "YEM",
+    "adminRegionName": "Al Hudaydah Governorate",
+    "lat": 14.7978,
+    "lng": 42.9545,
+    "type": "humanitarian_crisis",
+    "intensity": 8,
+    "date": "2026-11-12",
+    "casualties": {
+      "civilianVerifiedMin": 9800,
+      "civilianInjuredMin": 14200,
+      "childrenEstimated": 3200,
+      "elderlyEstimated": 1250,
+      "missingEstimated": 1450,
+      "combatantVerifiedMin": 4100,
+      "displacedCount": 2400000
+    },
+    "estimatedDailyCostUSD": 6400000,
+    "credibility": "satellite_confirmed",
+    "sources": [
+      "UN OCHA Yemen",
+      "WFP Yemen"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UN OCHA Yemen",
+        "url": "https://www.unocha.org/yemen",
+        "reportRef": "Yemen Humanitarian Needs Overview"
+      },
+      {
+        "label": "WFP Yemen",
+        "url": "https://www.wfp.org/emergencies/yemen-emergency",
+        "reportRef": "Port Grain & Food Security Update"
+      }
+    ],
+    "nightLightDropPercent": 72,
+    "impactRadiusKm": 22,
+    "mediaAttentionScore": 22,
+    "essentialPrices": {
+      "waterMultiplier": 3.5,
+      "flourMultiplier": 4.3,
+      "medicineShortageDays": 21,
+      "trend": "stable"
+    },
+    "summary": {
+      "zh": "港口机械受损与长期经济封锁叠加，导致沿海渔民与内陆高地家庭长期面临高粮价与儿童急性营养不良。",
+      "en": "Damaged port cranes and years of blockade keep staple wheat costly and fuel acute child malnutrition."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-yem-hudaydah-2610-s1",
+        "role": {
+          "zh": "荷台达红海港口区社区供水站值守协调员",
+          "en": "Al Hudaydah Port Belt Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-yem-hudaydah-2610-s2",
+        "role": {
+          "zh": "荷台达红海港口区基层产科与急诊护士",
+          "en": "Al Hudaydah Port Belt Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-yem-hudaydah-2610-s3",
+        "role": {
+          "zh": "荷台达红海港口区临时避难站教师",
+          "en": "Al Hudaydah Port Belt Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-wck-levant",
+      "aid-icrc-sudan"
+    ]
+  },
+  {
+    "id": "evt-yem-taiz-2609",
+    "regionName": {
+      "zh": "也门塔伊兹省高地封锁盆地",
+      "en": "Ta'izz Governorate, Yemen"
+    },
+    "theaterKey": "middle_east",
+    "districtName": {
+      "zh": "塔伊兹高地城区",
+      "en": "Ta'izz Highland Basin"
+    },
+    "country": {
+      "zh": "也门",
+      "en": "Yemen"
+    },
+    "adm0Iso3": "YEM",
+    "adminRegionName": "Ta'izz Governorate",
+    "lat": 13.5795,
+    "lng": 44.0178,
+    "type": "ground_battle",
+    "intensity": 7,
+    "date": "2026-10-19",
+    "casualties": {
+      "civilianVerifiedMin": 8700,
+      "civilianInjuredMin": 12900,
+      "childrenEstimated": 2650,
+      "elderlyEstimated": 980,
+      "missingEstimated": 920,
+      "combatantVerifiedMin": 3600,
+      "displacedCount": 2100000
+    },
+    "estimatedDailyCostUSD": 5100000,
+    "credibility": "multi_source_verified",
+    "sources": [
+      "OCHA Yemen Taiz"
+    ],
+    "sourceUrls": [
+      {
+        "label": "OCHA Yemen Taiz",
+        "url": "https://www.unocha.org/yemen",
+        "reportRef": "Taiz Water & Road Access Brief"
+      }
+    ],
+    "nightLightDropPercent": 69,
+    "impactRadiusKm": 18,
+    "mediaAttentionScore": 15,
+    "essentialPrices": {
+      "waterMultiplier": 3.9,
+      "flourMultiplier": 4.6,
+      "medicineShortageDays": 24,
+      "trend": "stable"
+    },
+    "summary": {
+      "zh": "山路封锁与水井干涸迫使高地居民为取水每天往返步行数小时，未爆地雷隐患严重。",
+      "en": "Mountain roadblocks and dry wells force families to walk hours for water amid heavy landmine contamination."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-yem-taiz-2609-s1",
+        "role": {
+          "zh": "塔伊兹高地城区社区供水站值守协调员",
+          "en": "Ta'izz Highland Basin Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-yem-taiz-2609-s2",
+        "role": {
+          "zh": "塔伊兹高地城区基层产科与急诊护士",
+          "en": "Ta'izz Highland Basin Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-yem-taiz-2609-s3",
+        "role": {
+          "zh": "塔伊兹高地城区临时避难站教师",
+          "en": "Ta'izz Highland Basin Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-icrc-sudan"
+    ]
+  },
+  {
+    "id": "evt-hti-ouest-2611",
+    "regionName": {
+      "zh": "海地西部省（太子港都市圈及港口）",
+      "en": "Ouest Department (Port-au-Prince), Haiti"
+    },
+    "theaterKey": "haiti",
+    "districtName": {
+      "zh": "太子港太阳城—港口线",
+      "en": "Cité Soleil–Port-au-Prince"
+    },
+    "country": {
+      "zh": "海地",
+      "en": "Haiti"
+    },
+    "adm0Iso3": "HTI",
+    "adminRegionName": "Département de l'Ouest",
+    "lat": 18.5392,
+    "lng": -72.335,
+    "type": "humanitarian_crisis",
+    "intensity": 8,
+    "date": "2026-11-28",
+    "casualties": {
+      "civilianVerifiedMin": 5420,
+      "civilianInjuredMin": 7950,
+      "childrenEstimated": 1120,
+      "elderlyEstimated": 480,
+      "missingEstimated": 690,
+      "combatantVerifiedMin": 1850,
+      "displacedCount": 710000
+    },
+    "estimatedDailyCostUSD": 4600000,
+    "credibility": "multi_source_verified",
+    "sources": [
+      "UN OCHA / BINUH Haiti",
+      "IOM Haiti DTM"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UN OCHA / BINUH Haiti",
+        "url": "https://www.unocha.org/haiti",
+        "reportRef": "Port-au-Prince Humanitarian Flash Update"
+      },
+      {
+        "label": "IOM Haiti DTM",
+        "url": "https://dtm.iom.int/haiti",
+        "reportRef": "Haiti Internal Displacement Overview"
+      }
+    ],
+    "nightLightDropPercent": 82,
+    "impactRadiusKm": 16,
+    "mediaAttentionScore": 20,
+    "essentialPrices": {
+      "waterMultiplier": 3.4,
+      "flourMultiplier": 3.8,
+      "medicineShortageDays": 31,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "武装封锁切断港口燃料与主干道医疗补给，多所公立医院关停，逾七十万平民栖身学校操场与社区院落。",
+      "en": "Armed roadblocks cut hospital diesel and port oxygen deliveries, displacing over 700,000 residents into schoolyard shelters."
+    },
+    "civilianStories": [
+      {
+        "id": "evt-hti-ouest-2611-s1",
+        "role": {
+          "zh": "太子港太阳城—港口线社区供水站值守协调员",
+          "en": "Cité Soleil–Port-au-Prince Water Point Coordinator"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "Age 30–39"
+        },
+        "quote": {
+          "zh": "每天天亮先核算储水罐余量，优先保证婴幼儿和术后病人的清洁饮水。",
+          "en": "Every dawn begins by checking bladder water levels, reserving clean liters for infants and post-op patients first."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-hti-ouest-2611-s2",
+        "role": {
+          "zh": "太子港太阳城—港口线基层产科与急诊护士",
+          "en": "Cité Soleil–Port-au-Prince Maternal & Trauma Nurse"
+        },
+        "ageGroup": {
+          "zh": "20–29 岁",
+          "en": "Age 20–29"
+        },
+        "quote": {
+          "zh": "停电时手机微光就是手术台照明，邻里互相接力送来的每一袋口服补液盐都在救命。",
+          "en": "During blackouts, pocket flashlights light the delivery table while neighbor-carried ORS packets save lives."
+        },
+        "isCompositeModel": true
+      },
+      {
+        "id": "evt-hti-ouest-2611-s3",
+        "role": {
+          "zh": "太子港太阳城—港口线临时避难站教师",
+          "en": "Cité Soleil–Port-au-Prince Shelter School Teacher"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "Age 40–49"
+        },
+        "quote": {
+          "zh": "只要孩子们能在安全角里安静写下名字，秩序与希望的微光就还没有熄灭。",
+          "en": "As long as children still practice writing their names inside safe corners, daily dignity endures."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-icrc-haiti"
+    ]
+  },
+  {
+    "id": "evt-syr-idleb-2611",
+    "regionName": {
+      "zh": "叙利亚西北部伊德利卜省",
+      "en": "Idlib Governorate, NW Syria"
+    },
+    "theaterKey": "middle_east",
+    "districtName": {
+      "zh": "伊德利卜市—阿特梅营地线",
+      "en": "Idlib City & Atmeh Displacement Corridor"
+    },
+    "country": {
+      "zh": "叙利亚",
+      "en": "Syria"
+    },
+    "adm0Iso3": "SYR",
+    "adminRegionName": "Idleb",
+    "lat": 35.9306,
+    "lng": 36.6339,
+    "type": "airstrike",
+    "intensity": 8,
+    "date": "2026-11-26",
+    "casualties": {
+      "civilianVerifiedMin": 1940,
+      "civilianInjuredMin": 4620,
+      "childrenEstimated": 540,
+      "elderlyEstimated": 280,
+      "missingEstimated": 310,
+      "combatantVerifiedMin": 2400,
+      "displacedCount": 1850000
+    },
+    "estimatedDailyCostUSD": 4800000,
+    "credibility": "multi_source_verified",
+    "sources": [
+      "UN OCHA NW Syria SitRep",
+      "SNHR / White Helmets Logs"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UN OCHA Syria Crisis",
+        "url": "https://www.unocha.org/syrian-arab-republic",
+        "reportRef": "OCHA NW Syria Humanitarian Update"
+      },
+      {
+        "label": "WHO Syria Health Cluster",
+        "url": "https://www.who.int/emergencies/situations/syria-crisis",
+        "reportRef": "WHO HeRAMS NW Syria"
+      }
+    ],
+    "nightLightDropPercent": 79,
+    "impactRadiusKm": 22,
+    "mediaAttentionScore": 28,
+    "essentialPrices": {
+      "waterMultiplier": 3.4,
+      "flourMultiplier": 3.8,
+      "medicineShortageDays": 19,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "伊德利卜南部城镇与边境帐篷定居点持续遭遇远程炮火及基础设施损毁，逾百万流离失所家庭面临过冬燃料与外科血浆短缺。",
+      "en": "Artillery and airstrikes along southern Idlib towns and crowded border camps strain winter fuel and trauma surgical blood reserves for displaced families."
+    },
+    "civilianStories": [
+      {
+        "id": "st-syr-idlib-1",
+        "role": {
+          "zh": "帐篷诊所妇产科护士",
+          "en": "Camp Clinic Midwife"
+        },
+        "ageGroup": {
+          "zh": "30–39 岁",
+          "en": "30–39 yrs"
+        },
+        "quote": {
+          "zh": "发电机柴油只能优先保证保温箱，寒夜里孕产妇靠毛毯守到天亮。",
+          "en": "Reserve diesel keeps infant incubators running while mothers wait out cold nights under blankets."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-msf-idlib-syria",
+      "aid-unicef-lebanon"
+    ]
+  },
+  {
+    "id": "evt-syr-aleppo-2611",
+    "regionName": {
+      "zh": "叙利亚阿勒颇东北部轴线",
+      "en": "Aleppo Governorate, Syria"
+    },
+    "theaterKey": "middle_east",
+    "districtName": {
+      "zh": "阿勒颇东郊—曼比季供水线",
+      "en": "Aleppo Metro & East Water Line"
+    },
+    "country": {
+      "zh": "叙利亚",
+      "en": "Syria"
+    },
+    "adm0Iso3": "SYR",
+    "adminRegionName": "Aleppo",
+    "lat": 36.2021,
+    "lng": 37.1343,
+    "type": "ground_battle",
+    "intensity": 8,
+    "date": "2026-11-24",
+    "casualties": {
+      "civilianVerifiedMin": 2350,
+      "civilianInjuredMin": 5180,
+      "childrenEstimated": 510,
+      "elderlyEstimated": 340,
+      "missingEstimated": 420,
+      "combatantVerifiedMin": 3100,
+      "displacedCount": 1420000
+    },
+    "estimatedDailyCostUSD": 5400000,
+    "credibility": "multi_source_verified",
+    "sources": [
+      "UNHCR Syria Operational Update",
+      "ICRC Aleppo Water Station Brief"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UNHCR Syria Emergency",
+        "url": "https://www.unhcr.org/emergencies/syria-emergency",
+        "reportRef": "UNHCR Northern Syria Displacement Brief"
+      }
+    ],
+    "nightLightDropPercent": 74,
+    "impactRadiusKm": 24,
+    "mediaAttentionScore": 31,
+    "essentialPrices": {
+      "waterMultiplier": 3.1,
+      "flourMultiplier": 3.5,
+      "medicineShortageDays": 16,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "阿勒颇城区交火波动与阿尔霍夫等水泵站间歇性停电叠加，迫使东郊数十万居民依靠槽车高价购水。",
+      "en": "Renewed perimeter clashes and power cuts at major pumping stations leave eastern Aleppo neighborhoods dependent on costly water trucking."
+    },
+    "civilianStories": [
+      {
+        "id": "st-syr-aleppo-1",
+        "role": {
+          "zh": "市政供水泵站技师",
+          "en": "Water Pump Technician"
+        },
+        "ageGroup": {
+          "zh": "40–49 岁",
+          "en": "40–49 yrs"
+        },
+        "quote": {
+          "zh": "电网一跳闸，全城高位水塔四小时内就会放空。",
+          "en": "Every substation trip drains our elevated municipal tanks within four hours."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-msf-idlib-syria",
+      "aid-icrc-kharkiv-dnipro"
+    ]
+  },
+  {
+    "id": "evt-yem-sanaa-2611",
+    "regionName": {
+      "zh": "也门萨那高地及周边省",
+      "en": "Sana'a Highlands Governorate, Yemen"
+    },
+    "theaterKey": "middle_east",
+    "districtName": {
+      "zh": "萨那南郊—扎马尔医疗辐射带",
+      "en": "Sana'a Peri-Urban & Relief Basin"
+    },
+    "country": {
+      "zh": "也门",
+      "en": "Yemen"
+    },
+    "adm0Iso3": "YEM",
+    "adminRegionName": "Sanʿaʾ Governorate",
+    "lat": 15.3694,
+    "lng": 44.191,
+    "type": "humanitarian_crisis",
+    "intensity": 7,
+    "date": "2026-11-18",
+    "casualties": {
+      "civilianVerifiedMin": 1480,
+      "civilianInjuredMin": 3390,
+      "childrenEstimated": 420,
+      "elderlyEstimated": 260,
+      "missingEstimated": 190,
+      "combatantVerifiedMin": 1700,
+      "displacedCount": 980000
+    },
+    "estimatedDailyCostUSD": 3200000,
+    "credibility": "multi_source_verified",
+    "sources": [
+      "UN OCHA Yemen Humanitarian Needs",
+      "UNICEF Yemen Nutrition Update"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UN OCHA Yemen",
+        "url": "https://www.unocha.org/yemen",
+        "reportRef": "Yemen Humanitarian Response Plan 2026"
+      }
+    ],
+    "nightLightDropPercent": 81,
+    "impactRadiusKm": 20,
+    "mediaAttentionScore": 18,
+    "essentialPrices": {
+      "waterMultiplier": 4.2,
+      "flourMultiplier": 4.7,
+      "medicineShortageDays": 28,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "空袭波及能源枢纽叠加长期经济封锁，萨那高地及周边儿童急性营养不良收治量居高不下，慢性病胰岛素缺口持续扩大。",
+      "en": "Airstrikes on energy hubs and prolonged economic strain keep child malnutrition admissions and insulin shortages critical across Sana'a highlands."
+    },
+    "civilianStories": [
+      {
+        "id": "st-yem-sanaa-1",
+        "role": {
+          "zh": "社区营养治疗点助理",
+          "en": "Nutrition Clinic Aide"
+        },
+        "ageGroup": {
+          "zh": "25–34 岁",
+          "en": "25–34 yrs"
+        },
+        "quote": {
+          "zh": "很多家庭徒步六小时才把发烧的孩子送到诊所。",
+          "en": "Families often walk six hours across mountain passes to bring dehydrated children to clinic."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-wck-levant",
+      "aid-unicef-lebanon"
+    ]
+  },
+  {
+    "id": "evt-eth-amhara-2611",
+    "regionName": {
+      "zh": "埃塞俄比亚阿姆哈拉州",
+      "en": "Amhara Region, Ethiopia"
+    },
+    "theaterKey": "sudan_east_africa",
+    "districtName": {
+      "zh": "巴赫达尔—贡德尔交通沿线",
+      "en": "Bahir Dar–Gondar Corridor"
+    },
+    "country": {
+      "zh": "埃塞俄比亚",
+      "en": "Ethiopia"
+    },
+    "adm0Iso3": "ETH",
+    "adminRegionName": "Amhara",
+    "lat": 11.5742,
+    "lng": 37.3614,
+    "type": "ground_battle",
+    "intensity": 8,
+    "date": "2026-11-21",
+    "casualties": {
+      "civilianVerifiedMin": 2960,
+      "civilianInjuredMin": 6420,
+      "childrenEstimated": 680,
+      "elderlyEstimated": 410,
+      "missingEstimated": 540,
+      "combatantVerifiedMin": 4500,
+      "displacedCount": 1340000
+    },
+    "estimatedDailyCostUSD": 4100000,
+    "credibility": "blackout_underestimate",
+    "sources": [
+      "OHCHR Ethiopia Situation Report",
+      "Georgia Tech IODA Regional Telemetry"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UN OCHA Ethiopia",
+        "url": "https://www.unocha.org/ethiopia",
+        "reportRef": "OCHA Ethiopia Northern Crisis Flash Update"
+      }
+    ],
+    "nightLightDropPercent": 69,
+    "impactRadiusKm": 28,
+    "mediaAttentionScore": 14,
+    "essentialPrices": {
+      "waterMultiplier": 2.6,
+      "flourMultiplier": 3.4,
+      "medicineShortageDays": 24,
+      "trend": "worsening"
+    },
+    "summary": {
+      "zh": "阿姆哈拉州多条公路阻断叠加间歇性移动断网，农村诊所急救药物断档，伤员转运至贡德尔转诊医院受阻。",
+      "en": "Road closures and recurring telecom shutdowns across Amhara block trauma referrals to Gondar and deplete primary clinic stocks."
+    },
+    "civilianStories": [
+      {
+        "id": "st-eth-amhara-1",
+        "role": {
+          "zh": "乡镇卫生员",
+          "en": "Rural Health Extension Worker"
+        },
+        "ageGroup": {
+          "zh": "28–35 岁",
+          "en": "28–35 yrs"
+        },
+        "quote": {
+          "zh": "断网期间连请求血浆调拨都要托驴车捎手写条子。",
+          "en": "During network shutdowns, blood supply requests travel on handwritten notes via cart couriers."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-unhcr-ethiopia-somalia",
+      "aid-icrc-sudan"
+    ]
+  },
+  {
+    "id": "evt-som-banadir-2611",
+    "regionName": {
+      "zh": "索马里巴纳迪尔/摩加迪沙带",
+      "en": "Banadir & Lower Shabelle, Somalia"
+    },
+    "theaterKey": "sudan_east_africa",
+    "districtName": {
+      "zh": "摩加迪沙市区—阿夫戈耶流离失所廊道",
+      "en": "Mogadishu–Afgooye IDP Belt"
+    },
+    "country": {
+      "zh": "索马里",
+      "en": "Somalia"
+    },
+    "adm0Iso3": "SOM",
+    "adminRegionName": "Banadir",
+    "lat": 2.0469,
+    "lng": 45.3182,
+    "type": "humanitarian_crisis",
+    "intensity": 7,
+    "date": "2026-11-23",
+    "casualties": {
+      "civilianVerifiedMin": 1620,
+      "civilianInjuredMin": 3890,
+      "childrenEstimated": 510,
+      "elderlyEstimated": 230,
+      "missingEstimated": 280,
+      "combatantVerifiedMin": 2100,
+      "displacedCount": 1680000
+    },
+    "estimatedDailyCostUSD": 2900000,
+    "credibility": "multi_source_verified",
+    "sources": [
+      "UNSOM Protection of Civilians",
+      "IOM DTM Somalia"
+    ],
+    "sourceUrls": [
+      {
+        "label": "UN OCHA Somalia",
+        "url": "https://www.unocha.org/somalia",
+        "reportRef": "OCHA Somalia Humanitarian Bulletin"
+      },
+      {
+        "label": "IOM DTM Somalia",
+        "url": "https://dtm.iom.int/somalia",
+        "reportRef": "IOM Afgooye Corridor IDP Count"
+      }
+    ],
+    "nightLightDropPercent": 58,
+    "impactRadiusKm": 16,
+    "mediaAttentionScore": 15,
+    "essentialPrices": {
+      "waterMultiplier": 3.5,
+      "flourMultiplier": 3.9,
+      "medicineShortageDays": 21,
+      "trend": "stable"
+    },
+    "summary": {
+      "zh": "武装冲突、IED 袭击与周期性洪涝在摩加迪沙—阿夫戈耶高速周边形成近百万棚户定居带，霍乱防控与创伤手术床位高度紧张。",
+      "en": "Conflict displacement and flooding concentrate hundreds of thousands in the Mogadishu–Afgooye corridor with acute trauma and cholera risks."
+    },
+    "civilianStories": [
+      {
+        "id": "st-som-banadir-1",
+        "role": {
+          "zh": "营地净水管理员",
+          "en": "IDP Water Point Steward"
+        },
+        "ageGroup": {
+          "zh": "35–44 岁",
+          "en": "35–44 yrs"
+        },
+        "quote": {
+          "zh": "每天凌晨四点就开始排队接氯水，不能让孩子喝未经消毒的积水。",
+          "en": "Water lines form at 4 a.m. daily so children avoid untreated surface runoff."
+        },
+        "isCompositeModel": true
+      }
+    ],
+    "matchedAidIds": [
+      "aid-unhcr-ethiopia-somalia",
+      "aid-msf-omdurman"
+    ]
+  }
+]

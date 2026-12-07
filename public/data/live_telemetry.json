@@ -1,0 +1,261 @@
+{
+  "updatedAt": "2026-12-06T14:39:45Z",
+  "iodaAlerts": [
+    {
+      "id": "ioda-bgp-LB-1796373900",
+      "countryIso2": "LB",
+      "entityCode": "LB",
+      "entityName": "Lebanon",
+      "level": "normal",
+      "datasource": "bgp",
+      "timeUtc": "2026-12-04T08:45:00Z",
+      "value": 2220,
+      "historyValue": 2220
+    },
+    {
+      "id": "ioda-bgp-LB-1796373000",
+      "countryIso2": "LB",
+      "entityCode": "LB",
+      "entityName": "Lebanon",
+      "level": "critical",
+      "datasource": "bgp",
+      "timeUtc": "2026-12-04T08:30:00Z",
+      "value": 2193,
+      "historyValue": 2220
+    }
+  ],
+  "hdxDatasets": [
+    {
+      "id": "972e6313-69f9-41c3-80c8-ff9a77386dc2",
+      "title": "HDX HAPI Data for Yemen",
+      "organization": "HDX Humanitarian API Data",
+      "modifiedAt": "2026-12-06T08:51:04",
+      "url": "https://data.humdata.org/dataset/hdx-hapi-yem"
+    },
+    {
+      "id": "8afc4aae-bac9-4725-88c5-362a587f0fd0",
+      "title": "HDX HAPI Data for Venezuela (Bolivarian Republic of)",
+      "organization": "HDX Humanitarian API Data",
+      "modifiedAt": "2026-12-06T08:50:39",
+      "url": "https://data.humdata.org/dataset/hdx-hapi-ven"
+    },
+    {
+      "id": "ade82dce-6aa2-4a07-aaef-051adb5fc389",
+      "title": "HDX HAPI Data for Zimbabwe",
+      "organization": "HDX Humanitarian API Data",
+      "modifiedAt": "2026-12-06T08:50:33",
+      "url": "https://data.humdata.org/dataset/hdx-hapi-zwe"
+    },
+    {
+      "id": "40967dfb-a109-497d-95a7-859d517a7a61",
+      "title": "HDX HAPI Data for Zambia",
+      "organization": "HDX Humanitarian API Data",
+      "modifiedAt": "2026-12-06T08:50:30",
+      "url": "https://data.humdata.org/dataset/hdx-hapi-zmb"
+    },
+    {
+      "id": "279cf561-64db-4bef-a9dd-077af3c5651a",
+      "title": "HDX HAPI Data for South Africa",
+      "organization": "HDX Humanitarian API Data",
+      "modifiedAt": "2026-12-06T08:50:28",
+      "url": "https://data.humdata.org/dataset/hdx-hapi-zaf"
+    },
+    {
+      "id": "02799cd1-f914-4854-a072-c6c02ab004b0",
+      "title": "HDX HAPI Data for Samoa",
+      "organization": "HDX Humanitarian API Data",
+      "modifiedAt": "2026-12-06T08:50:21",
+      "url": "https://data.humdata.org/dataset/hdx-hapi-wsm"
+    },
+    {
+      "id": "346f144c-619a-459b-9ff4-1da1e8b9ec0d",
+      "title": "HDX HAPI Data for Wallis and Futuna Islands",
+      "organization": "HDX Humanitarian API Data",
+      "modifiedAt": "2026-12-06T08:50:21",
+      "url": "https://data.humdata.org/dataset/hdx-hapi-wlf"
+    },
+    {
+      "id": "7e86ca0e-f129-4ae4-b462-6b25b7fe92b8",
+      "title": "HDX HAPI Data for Viet Nam",
+      "organization": "HDX Humanitarian API Data",
+      "modifiedAt": "2026-12-06T08:50:18",
+      "url": "https://data.humdata.org/dataset/hdx-hapi-vnm"
+    },
+    {
+      "id": "ec803389-6a21-4216-9814-04e46e0f7611",
+      "title": "HDX HAPI Data for Vanuatu",
+      "organization": "HDX Humanitarian API Data",
+      "modifiedAt": "2026-12-06T08:50:17",
+      "url": "https://data.humdata.org/dataset/hdx-hapi-vut"
+    },
+    {
+      "id": "30be10ae-9d03-4c4d-81ff-cee7a292b089",
+      "title": "HDX HAPI Data for Saint Vincent and the Grenadines",
+      "organization": "HDX Humanitarian API Data",
+      "modifiedAt": "2026-12-06T08:50:10",
+      "url": "https://data.humdata.org/dataset/hdx-hapi-vct"
+    }
+  ],
+  "humanitarianPlans": [
+    {
+      "planId": 1520,
+      "iso3": "YEM",
+      "planName": "Yemen Humanitarian Needs and Response Plan 2026",
+      "requirementsUsd": 2162563336,
+      "fundedUsd": 508081979,
+      "coveragePct": 23.5,
+      "flowCount": 554,
+      "urgentSuppliesZh": [
+        "重度儿童营养糊",
+        "白喉/麻疹冷链疫苗",
+        "净水过滤器"
+      ],
+      "urgentSuppliesEn": [
+        "Child Nutrition Paste",
+        "Cold-Chain Vaccines",
+        "Community Water Filters"
+      ],
+      "ftsUrl": "https://fts.unocha.org/plans/1520/summary"
+    },
+    {
+      "planId": 1518,
+      "iso3": "SYR",
+      "planName": "Syrian Arab Republic Humanitarian Needs and Response Plan 2026",
+      "requirementsUsd": 2922184830,
+      "fundedUsd": 1015804210,
+      "coveragePct": 34.8,
+      "flowCount": 878,
+      "urgentSuppliesZh": [
+        "冬季帐篷与煤油",
+        "胰岛素/慢性病急救药",
+        "泵站检修备件"
+      ],
+      "urgentSuppliesEn": [
+        "Winter Shelters & Fuel",
+        "Insulin & Chronic Meds",
+        "Water Pump Spare Parts"
+      ],
+      "ftsUrl": "https://fts.unocha.org/plans/1518/summary"
+    },
+    {
+      "planId": 1510,
+      "iso3": "PSE",
+      "planName": "Escalation of Hostilities in the OPT Flash Appeal 2026",
+      "requirementsUsd": 4064305808,
+      "fundedUsd": 1443945621,
+      "coveragePct": 35.5,
+      "flowCount": 1122,
+      "urgentSuppliesZh": [
+        "外科创伤血浆",
+        "净水氯片与淡化柴油",
+        "保温箱与早产急救包"
+      ],
+      "urgentSuppliesEn": [
+        "Trauma Blood Units",
+        "Desalination Diesel & Chlorine",
+        "Neonatal Incubator Kits"
+      ],
+      "ftsUrl": "https://fts.unocha.org/plans/1510/summary"
+    },
+    {
+      "planId": 1514,
+      "iso3": "SDN",
+      "planName": "Sudan Humanitarian Needs and Response Plan 2026",
+      "requirementsUsd": 2866228593,
+      "fundedUsd": 1469090117,
+      "coveragePct": 51.3,
+      "flowCount": 683,
+      "urgentSuppliesZh": [
+        "霍乱口服补液盐 (ORS)",
+        "妊娠急诊包",
+        "高热量谷物口粮"
+      ],
+      "urgentSuppliesEn": [
+        "Cholera ORS Packets",
+        "Emergency Obstetric Kits",
+        "High-Energy Grain Rations"
+      ],
+      "ftsUrl": "https://fts.unocha.org/plans/1514/summary"
+    },
+    {
+      "planId": 1505,
+      "iso3": "MMR",
+      "planName": "Myanmar Humanitarian Needs and Response Plan 2026",
+      "requirementsUsd": 889600798,
+      "fundedUsd": 466451329,
+      "coveragePct": 52.4,
+      "flowCount": 304,
+      "urgentSuppliesZh": [
+        "破伤风抗毒素",
+        "防蚊帐与净水剂",
+        "流动产科诊所套件"
+      ],
+      "urgentSuppliesEn": [
+        "Tetanus Antitoxin",
+        "Mosquito Nets & AquaTabs",
+        "Mobile Obstetric Kits"
+      ],
+      "ftsUrl": "https://fts.unocha.org/plans/1505/summary"
+    },
+    {
+      "planId": 1509,
+      "iso3": "COD",
+      "planName": "République Démocratique du Congo Besoins Humanitaires et Plan de Réponse 2026",
+      "requirementsUsd": 2132641156,
+      "fundedUsd": 1139370521,
+      "coveragePct": 53.4,
+      "flowCount": 531,
+      "urgentSuppliesZh": [
+        "疟疾快检与青蒿素",
+        "临时防水油布棚",
+        "儿童护送与营养包"
+      ],
+      "urgentSuppliesEn": [
+        "Malaria Rapid Kits",
+        "Waterproof Tarpaulins",
+        "Pediatric Nutrition Packs"
+      ],
+      "ftsUrl": "https://fts.unocha.org/plans/1509/summary"
+    },
+    {
+      "planId": 1568,
+      "iso3": "LBN",
+      "planName": "Lebanon Flash Appeal 2026",
+      "requirementsUsd": 639875890,
+      "fundedUsd": 369357086,
+      "coveragePct": 57.7,
+      "flowCount": 484,
+      "urgentSuppliesZh": [
+        "医院备用血浆",
+        "社区收容床垫毛毯",
+        "急诊创伤耗材"
+      ],
+      "urgentSuppliesEn": [
+        "Hospital Blood Reserves",
+        "Shelter Mattresses & Blankets",
+        "Emergency Trauma Supplies"
+      ],
+      "ftsUrl": "https://fts.unocha.org/plans/1568/summary"
+    },
+    {
+      "planId": 1515,
+      "iso3": "UKR",
+      "planName": "Ukraine Humanitarian Needs and Response Plan 2026",
+      "requirementsUsd": 2303961975,
+      "fundedUsd": 1787699254,
+      "coveragePct": 77.6,
+      "flowCount": 672,
+      "urgentSuppliesZh": [
+        "变电站应急变压器",
+        "过冬供暖柴油",
+        "战伤止血带与排雷装备"
+      ],
+      "urgentSuppliesEn": [
+        "Substation Transformers",
+        "Winter Heating Fuel",
+        "Tourniquets & Demining Gear"
+      ],
+      "ftsUrl": "https://fts.unocha.org/plans/1515/summary"
+    }
+  ]
+}

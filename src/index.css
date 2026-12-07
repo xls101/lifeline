@@ -1,0 +1,204 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    background-color: #07090e;
+    color: #f8fafc;
+    overflow-x: hidden;
+  }
+}
+
+/* 生命线 · Lifeline v5 统一视觉设计规范（严控光污染 + 统一连续圆角体系 24px / 16px / 12px） */
+:root {
+  --lf-radius-outer: 24px;
+  --lf-radius-inner: 16px;
+  --lf-radius-ctrl: 12px;
+  --lf-safe-top: 112px;
+  --lf-safe-bottom: 164px;
+}
+
+.lf-zen-mode {
+  --lf-safe-bottom: 16px;
+}
+
+.lf-conflict-drawer {
+  top: 0;
+  bottom: 0;
+}
+
+@media (min-width: 640px) {
+  .lf-conflict-drawer {
+    top: var(--lf-safe-top, 112px);
+    bottom: var(--lf-safe-bottom, 164px);
+  }
+}
+
+.lf-zen-mode {
+  --lf-ctrl-bottom: 16px;
+}
+
+.lf-panel-outer {
+  border-radius: var(--lf-radius-outer);
+  background: rgba(10, 14, 21, 0.88);
+  backdrop-filter: blur(12px) saturate(112%);
+  -webkit-backdrop-filter: blur(12px) saturate(112%);
+  border: 1px solid rgba(148, 163, 184, 0.13);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.62);
+}
+
+.lf-card-inner {
+  border-radius: var(--lf-radius-inner);
+  background: rgba(15, 22, 34, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.11);
+}
+
+.lf-ctrl {
+  border-radius: var(--lf-radius-ctrl);
+}
+
+/* 向后兼容别名（统一归入轻量磨砂与 24px 外圆角） */
+.glass-panel {
+  background: rgba(10, 14, 21, 0.89);
+  backdrop-filter: blur(12px) saturate(112%);
+  -webkit-backdrop-filter: blur(12px) saturate(112%);
+  border: 1px solid rgba(148, 163, 184, 0.13);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.62);
+}
+
+.dynamic-island {
+  background: rgba(9, 13, 20, 0.90);
+  backdrop-filter: blur(12px) saturate(112%);
+  -webkit-backdrop-filter: blur(12px) saturate(112%);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.64);
+}
+
+/* 地图高速拖动或缩放期间暂降合成滤镜与低功耗护栏，保持全帧率丝滑 */
+html.lf-map-moving .lf-panel-outer,
+html.lf-map-moving .glass-panel,
+html.lf-map-moving .dynamic-island,
+html.lf-low-power .lf-panel-outer,
+html.lf-low-power .glass-panel,
+html.lf-low-power .dynamic-island {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  background: rgba(9, 13, 20, 0.94);
+}
+
+.lf-zen-mode .maplibregl-ctrl-bottom-right,
+.lf-zen-mode .maplibregl-ctrl-bottom-left {
+  bottom: 16px !important;
+}
+
+/* 避免右下角缩放/罗盘控件及左下角控件被底部时间轴面板遮挡 */
+.maplibregl-ctrl-bottom-right,
+.maplibregl-ctrl-bottom-left {
+  bottom: var(--lf-safe-bottom, 164px) !important;
+  z-index: 15;
+  transition: bottom 180ms ease;
+}
+
+/* MapLibre GL JS 画布与克制弹窗 */
+.maplibregl-map {
+  background: #07090e !important;
+  font-family: inherit !important;
+}
+
+.maplibregl-canvas-container {
+  background: radial-gradient(circle at 50% 42%, #0e1626 0%, #07090e 75%);
+}
+
+.maplibregl-ctrl-attrib {
+  background: rgba(7, 9, 14, 0.68) !important;
+  color: rgba(148, 163, 184, 0.78) !important;
+  font-size: 10px !important;
+  border-top-left-radius: 12px;
+  backdrop-filter: blur(10px);
+}
+
+.maplibregl-ctrl-attrib a {
+  color: rgba(148, 163, 184, 0.92) !important;
+}
+
+.maplibregl-ctrl-group {
+  background: rgba(12, 17, 26, 0.86) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  backdrop-filter: blur(10px);
+  border-radius: 16px !important;
+  overflow: hidden;
+}
+
+.maplibregl-ctrl-group button {
+  filter: invert(0.88) hue-rotate(180deg);
+}
+
+.maplibregl-popup-content {
+  background: rgba(11, 16, 25, 0.94) !important;
+  color: #f8fafc !important;
+  border: 1px solid rgba(148, 163, 184, 0.18) !important;
+  border-radius: 16px !important;
+  padding: 12px 14px !important;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.66) !important;
+}
+
+.maplibregl-popup-anchor-top .maplibregl-popup-tip {
+  border-bottom-color: rgba(11, 16, 25, 0.92) !important;
+}
+.maplibregl-popup-anchor-bottom .maplibregl-popup-tip {
+  border-top-color: rgba(11, 16, 25, 0.92) !important;
+}
+.maplibregl-popup-anchor-left .maplibregl-popup-tip {
+  border-right-color: rgba(11, 16, 25, 0.92) !important;
+}
+.maplibregl-popup-anchor-right .maplibregl-popup-tip {
+  border-left-color: rgba(11, 16, 25, 0.92) !important;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(7, 9, 14, 0.55);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.85);
+    opacity: 0.72;
+  }
+  70% {
+    transform: scale(1.65);
+    opacity: 0.14;
+  }
+  100% {
+    transform: scale(1.9);
+    opacity: 0;
+  }
+}
+
+.sp-pulse-ring {
+  animation: pulseRing 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sp-pulse-ring {
+    animation: none;
+  }
+}

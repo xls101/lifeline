@@ -1,0 +1,2557 @@
+[
+  {
+    "date": "2025-12-07",
+    "killedDaily": 17,
+    "injuredDaily": 34,
+    "killedCumulative": 17,
+    "displacedCumulative": 20896688
+  },
+  {
+    "date": "2025-12-08",
+    "killedDaily": 39,
+    "injuredDaily": 103,
+    "killedCumulative": 56,
+    "displacedCumulative": 20911768
+  },
+  {
+    "date": "2025-12-09",
+    "killedDaily": 53,
+    "injuredDaily": 144,
+    "killedCumulative": 109,
+    "displacedCumulative": 20930264
+  },
+  {
+    "date": "2025-12-10",
+    "killedDaily": 57,
+    "injuredDaily": 155,
+    "killedCumulative": 166,
+    "displacedCumulative": 20948947
+  },
+  {
+    "date": "2025-12-11",
+    "killedDaily": 70,
+    "injuredDaily": 184,
+    "killedCumulative": 236,
+    "displacedCumulative": 20970862
+  },
+  {
+    "date": "2025-12-12",
+    "killedDaily": 86,
+    "injuredDaily": 200,
+    "killedCumulative": 322,
+    "displacedCumulative": 20996744
+  },
+  {
+    "date": "2025-12-13",
+    "killedDaily": 71,
+    "injuredDaily": 219,
+    "killedCumulative": 393,
+    "displacedCumulative": 21017479
+  },
+  {
+    "date": "2025-12-14",
+    "killedDaily": 86,
+    "injuredDaily": 247,
+    "killedCumulative": 479,
+    "displacedCumulative": 21042003
+  },
+  {
+    "date": "2025-12-15",
+    "killedDaily": 80,
+    "injuredDaily": 228,
+    "killedCumulative": 559,
+    "displacedCumulative": 21064342
+  },
+  {
+    "date": "2025-12-16",
+    "killedDaily": 105,
+    "injuredDaily": 279,
+    "killedCumulative": 664,
+    "displacedCumulative": 21093092
+  },
+  {
+    "date": "2025-12-17",
+    "killedDaily": 81,
+    "injuredDaily": 257,
+    "killedCumulative": 745,
+    "displacedCumulative": 21114895
+  },
+  {
+    "date": "2025-12-18",
+    "killedDaily": 111,
+    "injuredDaily": 281,
+    "killedCumulative": 856,
+    "displacedCumulative": 21144319
+  },
+  {
+    "date": "2025-12-19",
+    "killedDaily": 121,
+    "injuredDaily": 241,
+    "killedCumulative": 977,
+    "displacedCumulative": 21175877
+  },
+  {
+    "date": "2025-12-20",
+    "killedDaily": 120,
+    "injuredDaily": 253,
+    "killedCumulative": 1097,
+    "displacedCumulative": 21206713
+  },
+  {
+    "date": "2025-12-21",
+    "killedDaily": 110,
+    "injuredDaily": 290,
+    "killedCumulative": 1207,
+    "displacedCumulative": 21234624
+  },
+  {
+    "date": "2025-12-22",
+    "killedDaily": 106,
+    "injuredDaily": 280,
+    "killedCumulative": 1313,
+    "displacedCumulative": 21261232
+  },
+  {
+    "date": "2025-12-23",
+    "killedDaily": 136,
+    "injuredDaily": 299,
+    "killedCumulative": 1449,
+    "displacedCumulative": 21294998
+  },
+  {
+    "date": "2025-12-24",
+    "killedDaily": 125,
+    "injuredDaily": 311,
+    "killedCumulative": 1574,
+    "displacedCumulative": 21325698
+  },
+  {
+    "date": "2025-12-25",
+    "killedDaily": 139,
+    "injuredDaily": 317,
+    "killedCumulative": 1713,
+    "displacedCumulative": 21359495
+  },
+  {
+    "date": "2025-12-26",
+    "killedDaily": 140,
+    "injuredDaily": 305,
+    "killedCumulative": 1853,
+    "displacedCumulative": 21393204
+  },
+  {
+    "date": "2025-12-27",
+    "killedDaily": 120,
+    "injuredDaily": 340,
+    "killedCumulative": 1973,
+    "displacedCumulative": 21421853
+  },
+  {
+    "date": "2025-12-28",
+    "killedDaily": 150,
+    "injuredDaily": 339,
+    "killedCumulative": 2123,
+    "displacedCumulative": 21457374
+  },
+  {
+    "date": "2025-12-29",
+    "killedDaily": 102,
+    "injuredDaily": 350,
+    "killedCumulative": 2225,
+    "displacedCumulative": 21481356
+  },
+  {
+    "date": "2025-12-30",
+    "killedDaily": 137,
+    "injuredDaily": 314,
+    "killedCumulative": 2362,
+    "displacedCumulative": 21513360
+  },
+  {
+    "date": "2025-12-31",
+    "killedDaily": 117,
+    "injuredDaily": 338,
+    "killedCumulative": 2479,
+    "displacedCumulative": 21540515
+  },
+  {
+    "date": "2026-01-01",
+    "killedDaily": 137,
+    "injuredDaily": 393,
+    "killedCumulative": 2616,
+    "displacedCumulative": 21572119
+  },
+  {
+    "date": "2026-01-02",
+    "killedDaily": 146,
+    "injuredDaily": 323,
+    "killedCumulative": 2762,
+    "displacedCumulative": 21605580
+  },
+  {
+    "date": "2026-01-03",
+    "killedDaily": 136,
+    "injuredDaily": 359,
+    "killedCumulative": 2898,
+    "displacedCumulative": 21636559
+  },
+  {
+    "date": "2026-01-04",
+    "killedDaily": 125,
+    "injuredDaily": 335,
+    "killedCumulative": 3023,
+    "displacedCumulative": 21664879
+  },
+  {
+    "date": "2026-01-05",
+    "killedDaily": 150,
+    "injuredDaily": 371,
+    "killedCumulative": 3173,
+    "displacedCumulative": 21698678
+  },
+  {
+    "date": "2026-01-06",
+    "killedDaily": 138,
+    "injuredDaily": 370,
+    "killedCumulative": 3311,
+    "displacedCumulative": 21729604
+  },
+  {
+    "date": "2026-01-07",
+    "killedDaily": 143,
+    "injuredDaily": 366,
+    "killedCumulative": 3454,
+    "displacedCumulative": 21761488
+  },
+  {
+    "date": "2026-01-08",
+    "killedDaily": 163,
+    "injuredDaily": 384,
+    "killedCumulative": 3617,
+    "displacedCumulative": 21797639
+  },
+  {
+    "date": "2026-01-09",
+    "killedDaily": 142,
+    "injuredDaily": 377,
+    "killedCumulative": 3759,
+    "displacedCumulative": 21828973
+  },
+  {
+    "date": "2026-01-10",
+    "killedDaily": 149,
+    "injuredDaily": 404,
+    "killedCumulative": 3908,
+    "displacedCumulative": 21861699
+  },
+  {
+    "date": "2026-01-11",
+    "killedDaily": 166,
+    "injuredDaily": 366,
+    "killedCumulative": 4074,
+    "displacedCumulative": 21897983
+  },
+  {
+    "date": "2026-01-12",
+    "killedDaily": 187,
+    "injuredDaily": 433,
+    "killedCumulative": 4261,
+    "displacedCumulative": 21938646
+  },
+  {
+    "date": "2026-01-13",
+    "killedDaily": 144,
+    "injuredDaily": 393,
+    "killedCumulative": 4405,
+    "displacedCumulative": 21969813
+  },
+  {
+    "date": "2026-01-14",
+    "killedDaily": 177,
+    "injuredDaily": 387,
+    "killedCumulative": 4582,
+    "displacedCumulative": 22007955
+  },
+  {
+    "date": "2026-01-15",
+    "killedDaily": 157,
+    "injuredDaily": 399,
+    "killedCumulative": 4739,
+    "displacedCumulative": 22041639
+  },
+  {
+    "date": "2026-01-16",
+    "killedDaily": 182,
+    "injuredDaily": 390,
+    "killedCumulative": 4921,
+    "displacedCumulative": 22080520
+  },
+  {
+    "date": "2026-01-17",
+    "killedDaily": 171,
+    "injuredDaily": 431,
+    "killedCumulative": 5092,
+    "displacedCumulative": 22116895
+  },
+  {
+    "date": "2026-01-18",
+    "killedDaily": 168,
+    "injuredDaily": 406,
+    "killedCumulative": 5260,
+    "displacedCumulative": 22152488
+  },
+  {
+    "date": "2026-01-19",
+    "killedDaily": 163,
+    "injuredDaily": 467,
+    "killedCumulative": 5423,
+    "displacedCumulative": 22186892
+  },
+  {
+    "date": "2026-01-20",
+    "killedDaily": 172,
+    "injuredDaily": 399,
+    "killedCumulative": 5595,
+    "displacedCumulative": 22223061
+  },
+  {
+    "date": "2026-01-21",
+    "killedDaily": 187,
+    "injuredDaily": 438,
+    "killedCumulative": 5782,
+    "displacedCumulative": 22262234
+  },
+  {
+    "date": "2026-01-22",
+    "killedDaily": 195,
+    "injuredDaily": 420,
+    "killedCumulative": 5977,
+    "displacedCumulative": 22302921
+  },
+  {
+    "date": "2026-01-23",
+    "killedDaily": 175,
+    "injuredDaily": 433,
+    "killedCumulative": 6152,
+    "displacedCumulative": 22339299
+  },
+  {
+    "date": "2026-01-24",
+    "killedDaily": 186,
+    "injuredDaily": 455,
+    "killedCumulative": 6338,
+    "displacedCumulative": 22377828
+  },
+  {
+    "date": "2026-01-25",
+    "killedDaily": 171,
+    "injuredDaily": 422,
+    "killedCumulative": 6509,
+    "displacedCumulative": 22413131
+  },
+  {
+    "date": "2026-01-26",
+    "killedDaily": 190,
+    "injuredDaily": 436,
+    "killedCumulative": 6699,
+    "displacedCumulative": 22452225
+  },
+  {
+    "date": "2026-01-27",
+    "killedDaily": 167,
+    "injuredDaily": 472,
+    "killedCumulative": 6866,
+    "displacedCumulative": 22486477
+  },
+  {
+    "date": "2026-01-28",
+    "killedDaily": 174,
+    "injuredDaily": 470,
+    "killedCumulative": 7040,
+    "displacedCumulative": 22522059
+  },
+  {
+    "date": "2026-01-29",
+    "killedDaily": 195,
+    "injuredDaily": 423,
+    "killedCumulative": 7235,
+    "displacedCumulative": 22561810
+  },
+  {
+    "date": "2026-01-30",
+    "killedDaily": 201,
+    "injuredDaily": 456,
+    "killedCumulative": 7436,
+    "displacedCumulative": 22602650
+  },
+  {
+    "date": "2026-01-31",
+    "killedDaily": 194,
+    "injuredDaily": 489,
+    "killedCumulative": 7630,
+    "displacedCumulative": 22641942
+  },
+  {
+    "date": "2026-02-01",
+    "killedDaily": 174,
+    "injuredDaily": 489,
+    "killedCumulative": 7804,
+    "displacedCumulative": 22677082
+  },
+  {
+    "date": "2026-02-02",
+    "killedDaily": 208,
+    "injuredDaily": 468,
+    "killedCumulative": 8012,
+    "displacedCumulative": 22718964
+  },
+  {
+    "date": "2026-02-03",
+    "killedDaily": 204,
+    "injuredDaily": 494,
+    "killedCumulative": 8216,
+    "displacedCumulative": 22759915
+  },
+  {
+    "date": "2026-02-04",
+    "killedDaily": 193,
+    "injuredDaily": 465,
+    "killedCumulative": 8409,
+    "displacedCumulative": 22798545
+  },
+  {
+    "date": "2026-02-05",
+    "killedDaily": 197,
+    "injuredDaily": 444,
+    "killedCumulative": 8606,
+    "displacedCumulative": 22837867
+  },
+  {
+    "date": "2026-02-06",
+    "killedDaily": 209,
+    "injuredDaily": 478,
+    "killedCumulative": 8815,
+    "displacedCumulative": 22879466
+  },
+  {
+    "date": "2026-02-07",
+    "killedDaily": 197,
+    "injuredDaily": 483,
+    "killedCumulative": 9012,
+    "displacedCumulative": 22918568
+  },
+  {
+    "date": "2026-02-08",
+    "killedDaily": 191,
+    "injuredDaily": 496,
+    "killedCumulative": 9203,
+    "displacedCumulative": 22956381
+  },
+  {
+    "date": "2026-02-09",
+    "killedDaily": 205,
+    "injuredDaily": 460,
+    "killedCumulative": 9408,
+    "displacedCumulative": 22996861
+  },
+  {
+    "date": "2026-02-10",
+    "killedDaily": 196,
+    "injuredDaily": 497,
+    "killedCumulative": 9604,
+    "displacedCumulative": 23035466
+  },
+  {
+    "date": "2026-02-11",
+    "killedDaily": 204,
+    "injuredDaily": 470,
+    "killedCumulative": 9808,
+    "displacedCumulative": 23075545
+  },
+  {
+    "date": "2026-02-12",
+    "killedDaily": 202,
+    "injuredDaily": 470,
+    "killedCumulative": 10010,
+    "displacedCumulative": 23115134
+  },
+  {
+    "date": "2026-02-13",
+    "killedDaily": 202,
+    "injuredDaily": 520,
+    "killedCumulative": 10212,
+    "displacedCumulative": 23154626
+  },
+  {
+    "date": "2026-02-14",
+    "killedDaily": 218,
+    "injuredDaily": 474,
+    "killedCumulative": 10430,
+    "displacedCumulative": 23197142
+  },
+  {
+    "date": "2026-02-15",
+    "killedDaily": 229,
+    "injuredDaily": 502,
+    "killedCumulative": 10659,
+    "displacedCumulative": 23241688
+  },
+  {
+    "date": "2026-02-16",
+    "killedDaily": 214,
+    "injuredDaily": 471,
+    "killedCumulative": 10873,
+    "displacedCumulative": 23283213
+  },
+  {
+    "date": "2026-02-17",
+    "killedDaily": 198,
+    "injuredDaily": 456,
+    "killedCumulative": 11071,
+    "displacedCumulative": 23321545
+  },
+  {
+    "date": "2026-02-18",
+    "killedDaily": 216,
+    "injuredDaily": 524,
+    "killedCumulative": 11287,
+    "displacedCumulative": 23363269
+  },
+  {
+    "date": "2026-02-19",
+    "killedDaily": 214,
+    "injuredDaily": 509,
+    "killedCumulative": 11501,
+    "displacedCumulative": 23404512
+  },
+  {
+    "date": "2026-02-20",
+    "killedDaily": 205,
+    "injuredDaily": 500,
+    "killedCumulative": 11706,
+    "displacedCumulative": 23443935
+  },
+  {
+    "date": "2026-02-21",
+    "killedDaily": 189,
+    "injuredDaily": 488,
+    "killedCumulative": 11895,
+    "displacedCumulative": 23480207
+  },
+  {
+    "date": "2026-02-22",
+    "killedDaily": 207,
+    "injuredDaily": 494,
+    "killedCumulative": 12102,
+    "displacedCumulative": 23519854
+  },
+  {
+    "date": "2026-02-23",
+    "killedDaily": 209,
+    "injuredDaily": 472,
+    "killedCumulative": 12311,
+    "displacedCumulative": 23559802
+  },
+  {
+    "date": "2026-02-24",
+    "killedDaily": 210,
+    "injuredDaily": 554,
+    "killedCumulative": 12521,
+    "displacedCumulative": 23599859
+  },
+  {
+    "date": "2026-02-25",
+    "killedDaily": 236,
+    "injuredDaily": 531,
+    "killedCumulative": 12757,
+    "displacedCumulative": 23644780
+  },
+  {
+    "date": "2026-02-26",
+    "killedDaily": 231,
+    "injuredDaily": 528,
+    "killedCumulative": 12988,
+    "displacedCumulative": 23688652
+  },
+  {
+    "date": "2026-02-27",
+    "killedDaily": 211,
+    "injuredDaily": 546,
+    "killedCumulative": 13199,
+    "displacedCumulative": 23728644
+  },
+  {
+    "date": "2026-02-28",
+    "killedDaily": 235,
+    "injuredDaily": 550,
+    "killedCumulative": 13434,
+    "displacedCumulative": 23773095
+  },
+  {
+    "date": "2026-03-01",
+    "killedDaily": 244,
+    "injuredDaily": 538,
+    "killedCumulative": 13678,
+    "displacedCumulative": 23819150
+  },
+  {
+    "date": "2026-03-02",
+    "killedDaily": 233,
+    "injuredDaily": 526,
+    "killedCumulative": 13911,
+    "displacedCumulative": 23863036
+  },
+  {
+    "date": "2026-03-03",
+    "killedDaily": 267,
+    "injuredDaily": 580,
+    "killedCumulative": 14178,
+    "displacedCumulative": 23913218
+  },
+  {
+    "date": "2026-03-04",
+    "killedDaily": 200,
+    "injuredDaily": 488,
+    "killedCumulative": 14378,
+    "displacedCumulative": 23950733
+  },
+  {
+    "date": "2026-03-05",
+    "killedDaily": 228,
+    "injuredDaily": 487,
+    "killedCumulative": 14606,
+    "displacedCumulative": 23993425
+  },
+  {
+    "date": "2026-03-06",
+    "killedDaily": 258,
+    "injuredDaily": 494,
+    "killedCumulative": 14864,
+    "displacedCumulative": 24041637
+  },
+  {
+    "date": "2026-03-07",
+    "killedDaily": 218,
+    "injuredDaily": 521,
+    "killedCumulative": 15082,
+    "displacedCumulative": 24082296
+  },
+  {
+    "date": "2026-03-08",
+    "killedDaily": 252,
+    "injuredDaily": 519,
+    "killedCumulative": 15334,
+    "displacedCumulative": 24129209
+  },
+  {
+    "date": "2026-03-09",
+    "killedDaily": 234,
+    "injuredDaily": 545,
+    "killedCumulative": 15568,
+    "displacedCumulative": 24172688
+  },
+  {
+    "date": "2026-03-10",
+    "killedDaily": 204,
+    "injuredDaily": 544,
+    "killedCumulative": 15772,
+    "displacedCumulative": 24210528
+  },
+  {
+    "date": "2026-03-11",
+    "killedDaily": 252,
+    "injuredDaily": 539,
+    "killedCumulative": 16024,
+    "displacedCumulative": 24257192
+  },
+  {
+    "date": "2026-03-12",
+    "killedDaily": 245,
+    "injuredDaily": 526,
+    "killedCumulative": 16269,
+    "displacedCumulative": 24302475
+  },
+  {
+    "date": "2026-03-13",
+    "killedDaily": 244,
+    "injuredDaily": 528,
+    "killedCumulative": 16513,
+    "displacedCumulative": 24347492
+  },
+  {
+    "date": "2026-03-14",
+    "killedDaily": 257,
+    "injuredDaily": 557,
+    "killedCumulative": 16770,
+    "displacedCumulative": 24394821
+  },
+  {
+    "date": "2026-03-15",
+    "killedDaily": 224,
+    "injuredDaily": 547,
+    "killedCumulative": 16994,
+    "displacedCumulative": 24436002
+  },
+  {
+    "date": "2026-03-16",
+    "killedDaily": 223,
+    "injuredDaily": 521,
+    "killedCumulative": 17217,
+    "displacedCumulative": 24476934
+  },
+  {
+    "date": "2026-03-17",
+    "killedDaily": 226,
+    "injuredDaily": 599,
+    "killedCumulative": 17443,
+    "displacedCumulative": 24518352
+  },
+  {
+    "date": "2026-03-18",
+    "killedDaily": 236,
+    "injuredDaily": 552,
+    "killedCumulative": 17679,
+    "displacedCumulative": 24561535
+  },
+  {
+    "date": "2026-03-19",
+    "killedDaily": 259,
+    "injuredDaily": 572,
+    "killedCumulative": 17938,
+    "displacedCumulative": 24608846
+  },
+  {
+    "date": "2026-03-20",
+    "killedDaily": 239,
+    "injuredDaily": 540,
+    "killedCumulative": 18177,
+    "displacedCumulative": 24652431
+  },
+  {
+    "date": "2026-03-21",
+    "killedDaily": 243,
+    "injuredDaily": 543,
+    "killedCumulative": 18420,
+    "displacedCumulative": 24696675
+  },
+  {
+    "date": "2026-03-22",
+    "killedDaily": 228,
+    "injuredDaily": 533,
+    "killedCumulative": 18648,
+    "displacedCumulative": 24738124
+  },
+  {
+    "date": "2026-03-23",
+    "killedDaily": 223,
+    "injuredDaily": 603,
+    "killedCumulative": 18871,
+    "displacedCumulative": 24778605
+  },
+  {
+    "date": "2026-03-24",
+    "killedDaily": 257,
+    "injuredDaily": 509,
+    "killedCumulative": 19128,
+    "displacedCumulative": 24825188
+  },
+  {
+    "date": "2026-03-25",
+    "killedDaily": 232,
+    "injuredDaily": 584,
+    "killedCumulative": 19360,
+    "displacedCumulative": 24867175
+  },
+  {
+    "date": "2026-03-26",
+    "killedDaily": 263,
+    "injuredDaily": 603,
+    "killedCumulative": 19623,
+    "displacedCumulative": 24914698
+  },
+  {
+    "date": "2026-03-27",
+    "killedDaily": 257,
+    "injuredDaily": 552,
+    "killedCumulative": 19880,
+    "displacedCumulative": 24961064
+  },
+  {
+    "date": "2026-03-28",
+    "killedDaily": 235,
+    "injuredDaily": 576,
+    "killedCumulative": 20115,
+    "displacedCumulative": 25003398
+  },
+  {
+    "date": "2026-03-29",
+    "killedDaily": 232,
+    "injuredDaily": 544,
+    "killedCumulative": 20347,
+    "displacedCumulative": 25045134
+  },
+  {
+    "date": "2026-03-30",
+    "killedDaily": 300,
+    "injuredDaily": 627,
+    "killedCumulative": 20647,
+    "displacedCumulative": 25099017
+  },
+  {
+    "date": "2026-03-31",
+    "killedDaily": 262,
+    "injuredDaily": 536,
+    "killedCumulative": 20909,
+    "displacedCumulative": 25145999
+  },
+  {
+    "date": "2026-04-01",
+    "killedDaily": 251,
+    "injuredDaily": 615,
+    "killedCumulative": 21160,
+    "displacedCumulative": 25190942
+  },
+  {
+    "date": "2026-04-02",
+    "killedDaily": 255,
+    "injuredDaily": 561,
+    "killedCumulative": 21415,
+    "displacedCumulative": 25236535
+  },
+  {
+    "date": "2026-04-03",
+    "killedDaily": 257,
+    "injuredDaily": 559,
+    "killedCumulative": 21672,
+    "displacedCumulative": 25282421
+  },
+  {
+    "date": "2026-04-04",
+    "killedDaily": 264,
+    "injuredDaily": 606,
+    "killedCumulative": 21936,
+    "displacedCumulative": 25329488
+  },
+  {
+    "date": "2026-04-05",
+    "killedDaily": 249,
+    "injuredDaily": 588,
+    "killedCumulative": 22185,
+    "displacedCumulative": 25373818
+  },
+  {
+    "date": "2026-04-06",
+    "killedDaily": 264,
+    "injuredDaily": 593,
+    "killedCumulative": 22449,
+    "displacedCumulative": 25420754
+  },
+  {
+    "date": "2026-04-07",
+    "killedDaily": 266,
+    "injuredDaily": 587,
+    "killedCumulative": 22715,
+    "displacedCumulative": 25467979
+  },
+  {
+    "date": "2026-04-08",
+    "killedDaily": 274,
+    "injuredDaily": 625,
+    "killedCumulative": 22989,
+    "displacedCumulative": 25516555
+  },
+  {
+    "date": "2026-04-09",
+    "killedDaily": 268,
+    "injuredDaily": 591,
+    "killedCumulative": 23257,
+    "displacedCumulative": 25563999
+  },
+  {
+    "date": "2026-04-10",
+    "killedDaily": 262,
+    "injuredDaily": 528,
+    "killedCumulative": 23519,
+    "displacedCumulative": 25610318
+  },
+  {
+    "date": "2026-04-11",
+    "killedDaily": 280,
+    "injuredDaily": 634,
+    "killedCumulative": 23799,
+    "displacedCumulative": 25659751
+  },
+  {
+    "date": "2026-04-12",
+    "killedDaily": 251,
+    "injuredDaily": 589,
+    "killedCumulative": 24050,
+    "displacedCumulative": 25704005
+  },
+  {
+    "date": "2026-04-13",
+    "killedDaily": 257,
+    "injuredDaily": 563,
+    "killedCumulative": 24307,
+    "displacedCumulative": 25749259
+  },
+  {
+    "date": "2026-04-14",
+    "killedDaily": 295,
+    "injuredDaily": 586,
+    "killedCumulative": 24602,
+    "displacedCumulative": 25801134
+  },
+  {
+    "date": "2026-04-15",
+    "killedDaily": 280,
+    "injuredDaily": 553,
+    "killedCumulative": 24882,
+    "displacedCumulative": 25850303
+  },
+  {
+    "date": "2026-04-16",
+    "killedDaily": 247,
+    "injuredDaily": 602,
+    "killedCumulative": 25129,
+    "displacedCumulative": 25893621
+  },
+  {
+    "date": "2026-04-17",
+    "killedDaily": 252,
+    "injuredDaily": 581,
+    "killedCumulative": 25381,
+    "displacedCumulative": 25937763
+  },
+  {
+    "date": "2026-04-18",
+    "killedDaily": 262,
+    "injuredDaily": 612,
+    "killedCumulative": 25643,
+    "displacedCumulative": 25983602
+  },
+  {
+    "date": "2026-04-19",
+    "killedDaily": 276,
+    "injuredDaily": 590,
+    "killedCumulative": 25919,
+    "displacedCumulative": 26031829
+  },
+  {
+    "date": "2026-04-20",
+    "killedDaily": 240,
+    "injuredDaily": 602,
+    "killedCumulative": 26159,
+    "displacedCumulative": 26073715
+  },
+  {
+    "date": "2026-04-21",
+    "killedDaily": 256,
+    "injuredDaily": 614,
+    "killedCumulative": 26415,
+    "displacedCumulative": 26118344
+  },
+  {
+    "date": "2026-04-22",
+    "killedDaily": 261,
+    "injuredDaily": 632,
+    "killedCumulative": 26676,
+    "displacedCumulative": 26163790
+  },
+  {
+    "date": "2026-04-23",
+    "killedDaily": 286,
+    "injuredDaily": 611,
+    "killedCumulative": 26962,
+    "displacedCumulative": 26213528
+  },
+  {
+    "date": "2026-04-24",
+    "killedDaily": 264,
+    "injuredDaily": 639,
+    "killedCumulative": 27226,
+    "displacedCumulative": 26259384
+  },
+  {
+    "date": "2026-04-25",
+    "killedDaily": 278,
+    "injuredDaily": 633,
+    "killedCumulative": 27504,
+    "displacedCumulative": 26307615
+  },
+  {
+    "date": "2026-04-26",
+    "killedDaily": 239,
+    "injuredDaily": 607,
+    "killedCumulative": 27743,
+    "displacedCumulative": 26349032
+  },
+  {
+    "date": "2026-04-27",
+    "killedDaily": 298,
+    "injuredDaily": 601,
+    "killedCumulative": 28041,
+    "displacedCumulative": 26400614
+  },
+  {
+    "date": "2026-04-28",
+    "killedDaily": 270,
+    "injuredDaily": 602,
+    "killedCumulative": 28311,
+    "displacedCumulative": 26447292
+  },
+  {
+    "date": "2026-04-29",
+    "killedDaily": 254,
+    "injuredDaily": 614,
+    "killedCumulative": 28565,
+    "displacedCumulative": 26491156
+  },
+  {
+    "date": "2026-04-30",
+    "killedDaily": 299,
+    "injuredDaily": 591,
+    "killedCumulative": 28864,
+    "displacedCumulative": 26542731
+  },
+  {
+    "date": "2026-05-01",
+    "killedDaily": 285,
+    "injuredDaily": 604,
+    "killedCumulative": 29149,
+    "displacedCumulative": 26591831
+  },
+  {
+    "date": "2026-05-02",
+    "killedDaily": 301,
+    "injuredDaily": 638,
+    "killedCumulative": 29450,
+    "displacedCumulative": 26643625
+  },
+  {
+    "date": "2026-05-03",
+    "killedDaily": 300,
+    "injuredDaily": 621,
+    "killedCumulative": 29750,
+    "displacedCumulative": 26695184
+  },
+  {
+    "date": "2026-05-04",
+    "killedDaily": 295,
+    "injuredDaily": 658,
+    "killedCumulative": 30045,
+    "displacedCumulative": 26745823
+  },
+  {
+    "date": "2026-05-05",
+    "killedDaily": 314,
+    "injuredDaily": 631,
+    "killedCumulative": 30359,
+    "displacedCumulative": 26799658
+  },
+  {
+    "date": "2026-05-06",
+    "killedDaily": 273,
+    "injuredDaily": 608,
+    "killedCumulative": 30632,
+    "displacedCumulative": 26846409
+  },
+  {
+    "date": "2026-05-07",
+    "killedDaily": 298,
+    "injuredDaily": 654,
+    "killedCumulative": 30930,
+    "displacedCumulative": 26897384
+  },
+  {
+    "date": "2026-05-08",
+    "killedDaily": 259,
+    "injuredDaily": 645,
+    "killedCumulative": 31189,
+    "displacedCumulative": 26941641
+  },
+  {
+    "date": "2026-05-09",
+    "killedDaily": 239,
+    "injuredDaily": 624,
+    "killedCumulative": 31428,
+    "displacedCumulative": 26982440
+  },
+  {
+    "date": "2026-05-10",
+    "killedDaily": 283,
+    "injuredDaily": 620,
+    "killedCumulative": 31711,
+    "displacedCumulative": 27030703
+  },
+  {
+    "date": "2026-05-11",
+    "killedDaily": 260,
+    "injuredDaily": 644,
+    "killedCumulative": 31971,
+    "displacedCumulative": 27074998
+  },
+  {
+    "date": "2026-05-12",
+    "killedDaily": 297,
+    "injuredDaily": 659,
+    "killedCumulative": 32268,
+    "displacedCumulative": 27125543
+  },
+  {
+    "date": "2026-05-13",
+    "killedDaily": 289,
+    "injuredDaily": 646,
+    "killedCumulative": 32557,
+    "displacedCumulative": 27174674
+  },
+  {
+    "date": "2026-05-14",
+    "killedDaily": 273,
+    "injuredDaily": 602,
+    "killedCumulative": 32830,
+    "displacedCumulative": 27221036
+  },
+  {
+    "date": "2026-05-15",
+    "killedDaily": 268,
+    "injuredDaily": 667,
+    "killedCumulative": 33098,
+    "displacedCumulative": 27266504
+  },
+  {
+    "date": "2026-05-16",
+    "killedDaily": 315,
+    "injuredDaily": 654,
+    "killedCumulative": 33413,
+    "displacedCumulative": 27319890
+  },
+  {
+    "date": "2026-05-17",
+    "killedDaily": 248,
+    "injuredDaily": 635,
+    "killedCumulative": 33661,
+    "displacedCumulative": 27361878
+  },
+  {
+    "date": "2026-05-18",
+    "killedDaily": 317,
+    "injuredDaily": 644,
+    "killedCumulative": 33978,
+    "displacedCumulative": 27415495
+  },
+  {
+    "date": "2026-05-19",
+    "killedDaily": 274,
+    "injuredDaily": 653,
+    "killedCumulative": 34252,
+    "displacedCumulative": 27461790
+  },
+  {
+    "date": "2026-05-20",
+    "killedDaily": 297,
+    "injuredDaily": 688,
+    "killedCumulative": 34549,
+    "displacedCumulative": 27511921
+  },
+  {
+    "date": "2026-05-21",
+    "killedDaily": 303,
+    "injuredDaily": 638,
+    "killedCumulative": 34852,
+    "displacedCumulative": 27563011
+  },
+  {
+    "date": "2026-05-22",
+    "killedDaily": 294,
+    "injuredDaily": 654,
+    "killedCumulative": 35146,
+    "displacedCumulative": 27612533
+  },
+  {
+    "date": "2026-05-23",
+    "killedDaily": 306,
+    "injuredDaily": 613,
+    "killedCumulative": 35452,
+    "displacedCumulative": 27664024
+  },
+  {
+    "date": "2026-05-24",
+    "killedDaily": 259,
+    "injuredDaily": 643,
+    "killedCumulative": 35711,
+    "displacedCumulative": 27707564
+  },
+  {
+    "date": "2026-05-25",
+    "killedDaily": 291,
+    "injuredDaily": 651,
+    "killedCumulative": 36002,
+    "displacedCumulative": 27756439
+  },
+  {
+    "date": "2026-05-26",
+    "killedDaily": 326,
+    "injuredDaily": 642,
+    "killedCumulative": 36328,
+    "displacedCumulative": 27811136
+  },
+  {
+    "date": "2026-05-27",
+    "killedDaily": 332,
+    "injuredDaily": 693,
+    "killedCumulative": 36660,
+    "displacedCumulative": 27866779
+  },
+  {
+    "date": "2026-05-28",
+    "killedDaily": 299,
+    "injuredDaily": 690,
+    "killedCumulative": 36959,
+    "displacedCumulative": 27916839
+  },
+  {
+    "date": "2026-05-29",
+    "killedDaily": 282,
+    "injuredDaily": 660,
+    "killedCumulative": 37241,
+    "displacedCumulative": 27964008
+  },
+  {
+    "date": "2026-05-30",
+    "killedDaily": 320,
+    "injuredDaily": 656,
+    "killedCumulative": 37561,
+    "displacedCumulative": 28017482
+  },
+  {
+    "date": "2026-05-31",
+    "killedDaily": 276,
+    "injuredDaily": 662,
+    "killedCumulative": 37837,
+    "displacedCumulative": 28063560
+  },
+  {
+    "date": "2026-06-01",
+    "killedDaily": 315,
+    "injuredDaily": 670,
+    "killedCumulative": 38152,
+    "displacedCumulative": 28116099
+  },
+  {
+    "date": "2026-06-02",
+    "killedDaily": 286,
+    "injuredDaily": 686,
+    "killedCumulative": 38438,
+    "displacedCumulative": 28163756
+  },
+  {
+    "date": "2026-06-03",
+    "killedDaily": 294,
+    "injuredDaily": 690,
+    "killedCumulative": 38732,
+    "displacedCumulative": 28212702
+  },
+  {
+    "date": "2026-06-04",
+    "killedDaily": 307,
+    "injuredDaily": 647,
+    "killedCumulative": 39039,
+    "displacedCumulative": 28263764
+  },
+  {
+    "date": "2026-06-05",
+    "killedDaily": 296,
+    "injuredDaily": 681,
+    "killedCumulative": 39335,
+    "displacedCumulative": 28312951
+  },
+  {
+    "date": "2026-06-06",
+    "killedDaily": 318,
+    "injuredDaily": 677,
+    "killedCumulative": 39653,
+    "displacedCumulative": 28365745
+  },
+  {
+    "date": "2026-06-07",
+    "killedDaily": 292,
+    "injuredDaily": 670,
+    "killedCumulative": 39945,
+    "displacedCumulative": 28414177
+  },
+  {
+    "date": "2026-06-08",
+    "killedDaily": 299,
+    "injuredDaily": 659,
+    "killedCumulative": 40244,
+    "displacedCumulative": 28463727
+  },
+  {
+    "date": "2026-06-09",
+    "killedDaily": 297,
+    "injuredDaily": 618,
+    "killedCumulative": 40541,
+    "displacedCumulative": 28512901
+  },
+  {
+    "date": "2026-06-10",
+    "killedDaily": 287,
+    "injuredDaily": 673,
+    "killedCumulative": 40828,
+    "displacedCumulative": 28560379
+  },
+  {
+    "date": "2026-06-11",
+    "killedDaily": 297,
+    "injuredDaily": 658,
+    "killedCumulative": 41125,
+    "displacedCumulative": 28609469
+  },
+  {
+    "date": "2026-06-12",
+    "killedDaily": 322,
+    "injuredDaily": 708,
+    "killedCumulative": 41447,
+    "displacedCumulative": 28662642
+  },
+  {
+    "date": "2026-06-13",
+    "killedDaily": 319,
+    "injuredDaily": 685,
+    "killedCumulative": 41766,
+    "displacedCumulative": 28715272
+  },
+  {
+    "date": "2026-06-14",
+    "killedDaily": 298,
+    "injuredDaily": 700,
+    "killedCumulative": 42064,
+    "displacedCumulative": 28764393
+  },
+  {
+    "date": "2026-06-15",
+    "killedDaily": 310,
+    "injuredDaily": 672,
+    "killedCumulative": 42374,
+    "displacedCumulative": 28815448
+  },
+  {
+    "date": "2026-06-16",
+    "killedDaily": 295,
+    "injuredDaily": 694,
+    "killedCumulative": 42669,
+    "displacedCumulative": 28863991
+  },
+  {
+    "date": "2026-06-17",
+    "killedDaily": 301,
+    "injuredDaily": 711,
+    "killedCumulative": 42970,
+    "displacedCumulative": 28913480
+  },
+  {
+    "date": "2026-06-18",
+    "killedDaily": 319,
+    "injuredDaily": 641,
+    "killedCumulative": 43289,
+    "displacedCumulative": 28965883
+  },
+  {
+    "date": "2026-06-19",
+    "killedDaily": 357,
+    "injuredDaily": 706,
+    "killedCumulative": 43646,
+    "displacedCumulative": 29024473
+  },
+  {
+    "date": "2026-06-20",
+    "killedDaily": 313,
+    "injuredDaily": 682,
+    "killedCumulative": 43959,
+    "displacedCumulative": 29075795
+  },
+  {
+    "date": "2026-06-21",
+    "killedDaily": 294,
+    "injuredDaily": 691,
+    "killedCumulative": 44253,
+    "displacedCumulative": 29123962
+  },
+  {
+    "date": "2026-06-22",
+    "killedDaily": 283,
+    "injuredDaily": 662,
+    "killedCumulative": 44536,
+    "displacedCumulative": 29170290
+  },
+  {
+    "date": "2026-06-23",
+    "killedDaily": 314,
+    "injuredDaily": 681,
+    "killedCumulative": 44850,
+    "displacedCumulative": 29221652
+  },
+  {
+    "date": "2026-06-24",
+    "killedDaily": 303,
+    "injuredDaily": 685,
+    "killedCumulative": 45153,
+    "displacedCumulative": 29271173
+  },
+  {
+    "date": "2026-06-25",
+    "killedDaily": 343,
+    "injuredDaily": 714,
+    "killedCumulative": 45496,
+    "displacedCumulative": 29327184
+  },
+  {
+    "date": "2026-06-26",
+    "killedDaily": 312,
+    "injuredDaily": 692,
+    "killedCumulative": 45808,
+    "displacedCumulative": 29378089
+  },
+  {
+    "date": "2026-06-27",
+    "killedDaily": 341,
+    "injuredDaily": 702,
+    "killedCumulative": 46149,
+    "displacedCumulative": 29433677
+  },
+  {
+    "date": "2026-06-28",
+    "killedDaily": 296,
+    "injuredDaily": 718,
+    "killedCumulative": 46445,
+    "displacedCumulative": 29481890
+  },
+  {
+    "date": "2026-06-29",
+    "killedDaily": 317,
+    "injuredDaily": 688,
+    "killedCumulative": 46762,
+    "displacedCumulative": 29533483
+  },
+  {
+    "date": "2026-06-30",
+    "killedDaily": 293,
+    "injuredDaily": 729,
+    "killedCumulative": 47055,
+    "displacedCumulative": 29581132
+  },
+  {
+    "date": "2026-07-01",
+    "killedDaily": 329,
+    "injuredDaily": 742,
+    "killedCumulative": 47384,
+    "displacedCumulative": 29634593
+  },
+  {
+    "date": "2026-07-02",
+    "killedDaily": 304,
+    "injuredDaily": 719,
+    "killedCumulative": 47688,
+    "displacedCumulative": 29683953
+  },
+  {
+    "date": "2026-07-03",
+    "killedDaily": 304,
+    "injuredDaily": 681,
+    "killedCumulative": 47992,
+    "displacedCumulative": 29733274
+  },
+  {
+    "date": "2026-07-04",
+    "killedDaily": 311,
+    "injuredDaily": 688,
+    "killedCumulative": 48303,
+    "displacedCumulative": 29783693
+  },
+  {
+    "date": "2026-07-05",
+    "killedDaily": 363,
+    "injuredDaily": 728,
+    "killedCumulative": 48666,
+    "displacedCumulative": 29842492
+  },
+  {
+    "date": "2026-07-06",
+    "killedDaily": 315,
+    "injuredDaily": 730,
+    "killedCumulative": 48981,
+    "displacedCumulative": 29893473
+  },
+  {
+    "date": "2026-07-07",
+    "killedDaily": 341,
+    "injuredDaily": 689,
+    "killedCumulative": 49322,
+    "displacedCumulative": 29948619
+  },
+  {
+    "date": "2026-07-08",
+    "killedDaily": 323,
+    "injuredDaily": 709,
+    "killedCumulative": 49645,
+    "displacedCumulative": 30000811
+  },
+  {
+    "date": "2026-07-09",
+    "killedDaily": 338,
+    "injuredDaily": 707,
+    "killedCumulative": 49983,
+    "displacedCumulative": 30055383
+  },
+  {
+    "date": "2026-07-10",
+    "killedDaily": 325,
+    "injuredDaily": 684,
+    "killedCumulative": 50308,
+    "displacedCumulative": 30107815
+  },
+  {
+    "date": "2026-07-11",
+    "killedDaily": 313,
+    "injuredDaily": 751,
+    "killedCumulative": 50621,
+    "displacedCumulative": 30158272
+  },
+  {
+    "date": "2026-07-12",
+    "killedDaily": 338,
+    "injuredDaily": 726,
+    "killedCumulative": 50959,
+    "displacedCumulative": 30212718
+  },
+  {
+    "date": "2026-07-13",
+    "killedDaily": 324,
+    "injuredDaily": 694,
+    "killedCumulative": 51283,
+    "displacedCumulative": 30264867
+  },
+  {
+    "date": "2026-07-14",
+    "killedDaily": 341,
+    "injuredDaily": 709,
+    "killedCumulative": 51624,
+    "displacedCumulative": 30319710
+  },
+  {
+    "date": "2026-07-15",
+    "killedDaily": 356,
+    "injuredDaily": 752,
+    "killedCumulative": 51980,
+    "displacedCumulative": 30376920
+  },
+  {
+    "date": "2026-07-16",
+    "killedDaily": 338,
+    "injuredDaily": 685,
+    "killedCumulative": 52318,
+    "displacedCumulative": 30431193
+  },
+  {
+    "date": "2026-07-17",
+    "killedDaily": 341,
+    "injuredDaily": 737,
+    "killedCumulative": 52659,
+    "displacedCumulative": 30485905
+  },
+  {
+    "date": "2026-07-18",
+    "killedDaily": 319,
+    "injuredDaily": 691,
+    "killedCumulative": 52978,
+    "displacedCumulative": 30537049
+  },
+  {
+    "date": "2026-07-19",
+    "killedDaily": 381,
+    "injuredDaily": 691,
+    "killedCumulative": 53359,
+    "displacedCumulative": 30598085
+  },
+  {
+    "date": "2026-07-20",
+    "killedDaily": 358,
+    "injuredDaily": 730,
+    "killedCumulative": 53717,
+    "displacedCumulative": 30655388
+  },
+  {
+    "date": "2026-07-21",
+    "killedDaily": 321,
+    "injuredDaily": 711,
+    "killedCumulative": 54038,
+    "displacedCumulative": 30706731
+  },
+  {
+    "date": "2026-07-22",
+    "killedDaily": 307,
+    "injuredDaily": 754,
+    "killedCumulative": 54345,
+    "displacedCumulative": 30755799
+  },
+  {
+    "date": "2026-07-23",
+    "killedDaily": 373,
+    "injuredDaily": 742,
+    "killedCumulative": 54718,
+    "displacedCumulative": 30815372
+  },
+  {
+    "date": "2026-07-24",
+    "killedDaily": 339,
+    "injuredDaily": 751,
+    "killedCumulative": 55057,
+    "displacedCumulative": 30869473
+  },
+  {
+    "date": "2026-07-25",
+    "killedDaily": 374,
+    "injuredDaily": 716,
+    "killedCumulative": 55431,
+    "displacedCumulative": 30929112
+  },
+  {
+    "date": "2026-07-26",
+    "killedDaily": 331,
+    "injuredDaily": 742,
+    "killedCumulative": 55762,
+    "displacedCumulative": 30981855
+  },
+  {
+    "date": "2026-07-27",
+    "killedDaily": 315,
+    "injuredDaily": 697,
+    "killedCumulative": 56077,
+    "displacedCumulative": 31032013
+  },
+  {
+    "date": "2026-07-28",
+    "killedDaily": 373,
+    "injuredDaily": 708,
+    "killedCumulative": 56450,
+    "displacedCumulative": 31091363
+  },
+  {
+    "date": "2026-07-29",
+    "killedDaily": 332,
+    "injuredDaily": 714,
+    "killedCumulative": 56782,
+    "displacedCumulative": 31144149
+  },
+  {
+    "date": "2026-07-30",
+    "killedDaily": 379,
+    "injuredDaily": 716,
+    "killedCumulative": 57161,
+    "displacedCumulative": 31204363
+  },
+  {
+    "date": "2026-07-31",
+    "killedDaily": 369,
+    "injuredDaily": 693,
+    "killedCumulative": 57530,
+    "displacedCumulative": 31262943
+  },
+  {
+    "date": "2026-08-01",
+    "killedDaily": 346,
+    "injuredDaily": 740,
+    "killedCumulative": 57876,
+    "displacedCumulative": 31317830
+  },
+  {
+    "date": "2026-08-02",
+    "killedDaily": 327,
+    "injuredDaily": 734,
+    "killedCumulative": 58203,
+    "displacedCumulative": 31369667
+  },
+  {
+    "date": "2026-08-03",
+    "killedDaily": 361,
+    "injuredDaily": 750,
+    "killedCumulative": 58564,
+    "displacedCumulative": 31426853
+  },
+  {
+    "date": "2026-08-04",
+    "killedDaily": 326,
+    "injuredDaily": 734,
+    "killedCumulative": 58890,
+    "displacedCumulative": 31478458
+  },
+  {
+    "date": "2026-08-05",
+    "killedDaily": 380,
+    "injuredDaily": 751,
+    "killedCumulative": 59270,
+    "displacedCumulative": 31538569
+  },
+  {
+    "date": "2026-08-06",
+    "killedDaily": 342,
+    "injuredDaily": 716,
+    "killedCumulative": 59612,
+    "displacedCumulative": 31592628
+  },
+  {
+    "date": "2026-08-07",
+    "killedDaily": 329,
+    "injuredDaily": 743,
+    "killedCumulative": 59941,
+    "displacedCumulative": 31644598
+  },
+  {
+    "date": "2026-08-08",
+    "killedDaily": 353,
+    "injuredDaily": 761,
+    "killedCumulative": 60294,
+    "displacedCumulative": 31700321
+  },
+  {
+    "date": "2026-08-09",
+    "killedDaily": 334,
+    "injuredDaily": 703,
+    "killedCumulative": 60628,
+    "displacedCumulative": 31753008
+  },
+  {
+    "date": "2026-08-10",
+    "killedDaily": 322,
+    "injuredDaily": 723,
+    "killedCumulative": 60950,
+    "displacedCumulative": 31803770
+  },
+  {
+    "date": "2026-08-11",
+    "killedDaily": 351,
+    "injuredDaily": 732,
+    "killedCumulative": 61301,
+    "displacedCumulative": 31859066
+  },
+  {
+    "date": "2026-08-12",
+    "killedDaily": 356,
+    "injuredDaily": 748,
+    "killedCumulative": 61657,
+    "displacedCumulative": 31915112
+  },
+  {
+    "date": "2026-08-13",
+    "killedDaily": 372,
+    "injuredDaily": 735,
+    "killedCumulative": 62029,
+    "displacedCumulative": 31973635
+  },
+  {
+    "date": "2026-08-14",
+    "killedDaily": 372,
+    "injuredDaily": 786,
+    "killedCumulative": 62401,
+    "displacedCumulative": 32032116
+  },
+  {
+    "date": "2026-08-15",
+    "killedDaily": 333,
+    "injuredDaily": 731,
+    "killedCumulative": 62734,
+    "displacedCumulative": 32084430
+  },
+  {
+    "date": "2026-08-16",
+    "killedDaily": 340,
+    "injuredDaily": 729,
+    "killedCumulative": 63074,
+    "displacedCumulative": 32137810
+  },
+  {
+    "date": "2026-08-17",
+    "killedDaily": 336,
+    "injuredDaily": 766,
+    "killedCumulative": 63410,
+    "displacedCumulative": 32190527
+  },
+  {
+    "date": "2026-08-18",
+    "killedDaily": 364,
+    "injuredDaily": 765,
+    "killedCumulative": 63774,
+    "displacedCumulative": 32247600
+  },
+  {
+    "date": "2026-08-19",
+    "killedDaily": 344,
+    "injuredDaily": 758,
+    "killedCumulative": 64118,
+    "displacedCumulative": 32301502
+  },
+  {
+    "date": "2026-08-20",
+    "killedDaily": 378,
+    "injuredDaily": 766,
+    "killedCumulative": 64496,
+    "displacedCumulative": 32360690
+  },
+  {
+    "date": "2026-08-21",
+    "killedDaily": 352,
+    "injuredDaily": 700,
+    "killedCumulative": 64848,
+    "displacedCumulative": 32415770
+  },
+  {
+    "date": "2026-08-22",
+    "killedDaily": 344,
+    "injuredDaily": 750,
+    "killedCumulative": 65192,
+    "displacedCumulative": 32469564
+  },
+  {
+    "date": "2026-08-23",
+    "killedDaily": 327,
+    "injuredDaily": 709,
+    "killedCumulative": 65519,
+    "displacedCumulative": 32520668
+  },
+  {
+    "date": "2026-08-24",
+    "killedDaily": 374,
+    "injuredDaily": 782,
+    "killedCumulative": 65893,
+    "displacedCumulative": 32579079
+  },
+  {
+    "date": "2026-08-25",
+    "killedDaily": 367,
+    "injuredDaily": 743,
+    "killedCumulative": 66260,
+    "displacedCumulative": 32636358
+  },
+  {
+    "date": "2026-08-26",
+    "killedDaily": 329,
+    "injuredDaily": 716,
+    "killedCumulative": 66589,
+    "displacedCumulative": 32687675
+  },
+  {
+    "date": "2026-08-27",
+    "killedDaily": 356,
+    "injuredDaily": 758,
+    "killedCumulative": 66945,
+    "displacedCumulative": 32743168
+  },
+  {
+    "date": "2026-08-28",
+    "killedDaily": 355,
+    "injuredDaily": 770,
+    "killedCumulative": 67300,
+    "displacedCumulative": 32798470
+  },
+  {
+    "date": "2026-08-29",
+    "killedDaily": 333,
+    "injuredDaily": 794,
+    "killedCumulative": 67633,
+    "displacedCumulative": 32850313
+  },
+  {
+    "date": "2026-08-30",
+    "killedDaily": 338,
+    "injuredDaily": 748,
+    "killedCumulative": 67971,
+    "displacedCumulative": 32902904
+  },
+  {
+    "date": "2026-08-31",
+    "killedDaily": 314,
+    "injuredDaily": 771,
+    "killedCumulative": 68285,
+    "displacedCumulative": 32951731
+  },
+  {
+    "date": "2026-09-01",
+    "killedDaily": 333,
+    "injuredDaily": 717,
+    "killedCumulative": 68618,
+    "displacedCumulative": 33003485
+  },
+  {
+    "date": "2026-09-02",
+    "killedDaily": 350,
+    "injuredDaily": 796,
+    "killedCumulative": 68968,
+    "displacedCumulative": 33057847
+  },
+  {
+    "date": "2026-09-03",
+    "killedDaily": 330,
+    "injuredDaily": 831,
+    "killedCumulative": 69298,
+    "displacedCumulative": 33109073
+  },
+  {
+    "date": "2026-09-04",
+    "killedDaily": 323,
+    "injuredDaily": 779,
+    "killedCumulative": 69621,
+    "displacedCumulative": 33159184
+  },
+  {
+    "date": "2026-09-05",
+    "killedDaily": 378,
+    "injuredDaily": 754,
+    "killedCumulative": 69999,
+    "displacedCumulative": 33217792
+  },
+  {
+    "date": "2026-09-06",
+    "killedDaily": 348,
+    "injuredDaily": 741,
+    "killedCumulative": 70347,
+    "displacedCumulative": 33271716
+  },
+  {
+    "date": "2026-09-07",
+    "killedDaily": 352,
+    "injuredDaily": 767,
+    "killedCumulative": 70699,
+    "displacedCumulative": 33326226
+  },
+  {
+    "date": "2026-09-08",
+    "killedDaily": 355,
+    "injuredDaily": 808,
+    "killedCumulative": 71054,
+    "displacedCumulative": 33381169
+  },
+  {
+    "date": "2026-09-09",
+    "killedDaily": 369,
+    "injuredDaily": 772,
+    "killedCumulative": 71423,
+    "displacedCumulative": 33438243
+  },
+  {
+    "date": "2026-09-10",
+    "killedDaily": 321,
+    "injuredDaily": 789,
+    "killedCumulative": 71744,
+    "displacedCumulative": 33487864
+  },
+  {
+    "date": "2026-09-11",
+    "killedDaily": 382,
+    "injuredDaily": 756,
+    "killedCumulative": 72126,
+    "displacedCumulative": 33546879
+  },
+  {
+    "date": "2026-09-12",
+    "killedDaily": 352,
+    "injuredDaily": 768,
+    "killedCumulative": 72478,
+    "displacedCumulative": 33601227
+  },
+  {
+    "date": "2026-09-13",
+    "killedDaily": 354,
+    "injuredDaily": 770,
+    "killedCumulative": 72832,
+    "displacedCumulative": 33655852
+  },
+  {
+    "date": "2026-09-14",
+    "killedDaily": 358,
+    "injuredDaily": 747,
+    "killedCumulative": 73190,
+    "displacedCumulative": 33711062
+  },
+  {
+    "date": "2026-09-15",
+    "killedDaily": 375,
+    "injuredDaily": 796,
+    "killedCumulative": 73565,
+    "displacedCumulative": 33768858
+  },
+  {
+    "date": "2026-09-16",
+    "killedDaily": 362,
+    "injuredDaily": 775,
+    "killedCumulative": 73927,
+    "displacedCumulative": 33824618
+  },
+  {
+    "date": "2026-09-17",
+    "killedDaily": 384,
+    "injuredDaily": 823,
+    "killedCumulative": 74311,
+    "displacedCumulative": 33883730
+  },
+  {
+    "date": "2026-09-18",
+    "killedDaily": 381,
+    "injuredDaily": 804,
+    "killedCumulative": 74692,
+    "displacedCumulative": 33942344
+  },
+  {
+    "date": "2026-09-19",
+    "killedDaily": 375,
+    "injuredDaily": 762,
+    "killedCumulative": 75067,
+    "displacedCumulative": 34000000
+  },
+  {
+    "date": "2026-09-20",
+    "killedDaily": 442,
+    "injuredDaily": 919,
+    "killedCumulative": 75509,
+    "displacedCumulative": 34067913
+  },
+  {
+    "date": "2026-09-21",
+    "killedDaily": 427,
+    "injuredDaily": 843,
+    "killedCumulative": 75936,
+    "displacedCumulative": 34133476
+  },
+  {
+    "date": "2026-09-22",
+    "killedDaily": 439,
+    "injuredDaily": 910,
+    "killedCumulative": 76375,
+    "displacedCumulative": 34200836
+  },
+  {
+    "date": "2026-09-23",
+    "killedDaily": 403,
+    "injuredDaily": 943,
+    "killedCumulative": 76778,
+    "displacedCumulative": 34262630
+  },
+  {
+    "date": "2026-09-24",
+    "killedDaily": 483,
+    "injuredDaily": 939,
+    "killedCumulative": 77261,
+    "displacedCumulative": 34336641
+  },
+  {
+    "date": "2026-09-25",
+    "killedDaily": 456,
+    "injuredDaily": 863,
+    "killedCumulative": 77717,
+    "displacedCumulative": 34406463
+  },
+  {
+    "date": "2026-09-26",
+    "killedDaily": 471,
+    "injuredDaily": 889,
+    "killedCumulative": 78188,
+    "displacedCumulative": 34478531
+  },
+  {
+    "date": "2026-09-27",
+    "killedDaily": 455,
+    "injuredDaily": 920,
+    "killedCumulative": 78643,
+    "displacedCumulative": 34548101
+  },
+  {
+    "date": "2026-09-28",
+    "killedDaily": 472,
+    "injuredDaily": 918,
+    "killedCumulative": 79115,
+    "displacedCumulative": 34620219
+  },
+  {
+    "date": "2026-09-29",
+    "killedDaily": 455,
+    "injuredDaily": 900,
+    "killedCumulative": 79570,
+    "displacedCumulative": 34689691
+  },
+  {
+    "date": "2026-09-30",
+    "killedDaily": 433,
+    "injuredDaily": 937,
+    "killedCumulative": 80003,
+    "displacedCumulative": 34755759
+  },
+  {
+    "date": "2026-10-01",
+    "killedDaily": 472,
+    "injuredDaily": 938,
+    "killedCumulative": 80475,
+    "displacedCumulative": 34827729
+  },
+  {
+    "date": "2026-10-02",
+    "killedDaily": 438,
+    "injuredDaily": 903,
+    "killedCumulative": 80913,
+    "displacedCumulative": 34894470
+  },
+  {
+    "date": "2026-10-03",
+    "killedDaily": 508,
+    "injuredDaily": 915,
+    "killedCumulative": 81421,
+    "displacedCumulative": 34971823
+  },
+  {
+    "date": "2026-10-04",
+    "killedDaily": 438,
+    "injuredDaily": 970,
+    "killedCumulative": 81859,
+    "displacedCumulative": 35038471
+  },
+  {
+    "date": "2026-10-05",
+    "killedDaily": 482,
+    "injuredDaily": 883,
+    "killedCumulative": 82341,
+    "displacedCumulative": 35111764
+  },
+  {
+    "date": "2026-10-06",
+    "killedDaily": 456,
+    "injuredDaily": 962,
+    "killedCumulative": 82797,
+    "displacedCumulative": 35181056
+  },
+  {
+    "date": "2026-10-07",
+    "killedDaily": 467,
+    "injuredDaily": 959,
+    "killedCumulative": 83264,
+    "displacedCumulative": 35251972
+  },
+  {
+    "date": "2026-10-08",
+    "killedDaily": 480,
+    "injuredDaily": 972,
+    "killedCumulative": 83744,
+    "displacedCumulative": 35324813
+  },
+  {
+    "date": "2026-10-09",
+    "killedDaily": 522,
+    "injuredDaily": 956,
+    "killedCumulative": 84266,
+    "displacedCumulative": 35403971
+  },
+  {
+    "date": "2026-10-10",
+    "killedDaily": 443,
+    "injuredDaily": 959,
+    "killedCumulative": 84709,
+    "displacedCumulative": 35471102
+  },
+  {
+    "date": "2026-10-11",
+    "killedDaily": 502,
+    "injuredDaily": 958,
+    "killedCumulative": 85211,
+    "displacedCumulative": 35547124
+  },
+  {
+    "date": "2026-10-12",
+    "killedDaily": 484,
+    "injuredDaily": 964,
+    "killedCumulative": 85695,
+    "displacedCumulative": 35620368
+  },
+  {
+    "date": "2026-10-13",
+    "killedDaily": 486,
+    "injuredDaily": 1022,
+    "killedCumulative": 86181,
+    "displacedCumulative": 35693866
+  },
+  {
+    "date": "2026-10-14",
+    "killedDaily": 668,
+    "injuredDaily": 1121,
+    "killedCumulative": 86849,
+    "displacedCumulative": 35794806
+  },
+  {
+    "date": "2026-10-15",
+    "killedDaily": 643,
+    "injuredDaily": 1172,
+    "killedCumulative": 87492,
+    "displacedCumulative": 35891880
+  },
+  {
+    "date": "2026-10-16",
+    "killedDaily": 642,
+    "injuredDaily": 1246,
+    "killedCumulative": 88134,
+    "displacedCumulative": 35988718
+  },
+  {
+    "date": "2026-10-17",
+    "killedDaily": 626,
+    "injuredDaily": 1161,
+    "killedCumulative": 88760,
+    "displacedCumulative": 36083061
+  },
+  {
+    "date": "2026-10-18",
+    "killedDaily": 633,
+    "injuredDaily": 1190,
+    "killedCumulative": 89393,
+    "displacedCumulative": 36178378
+  },
+  {
+    "date": "2026-10-19",
+    "killedDaily": 620,
+    "injuredDaily": 1219,
+    "killedCumulative": 90013,
+    "displacedCumulative": 36271659
+  },
+  {
+    "date": "2026-10-20",
+    "killedDaily": 616,
+    "injuredDaily": 1114,
+    "killedCumulative": 90629,
+    "displacedCumulative": 36364262
+  },
+  {
+    "date": "2026-10-21",
+    "killedDaily": 587,
+    "injuredDaily": 1243,
+    "killedCumulative": 91216,
+    "displacedCumulative": 36452435
+  },
+  {
+    "date": "2026-10-22",
+    "killedDaily": 615,
+    "injuredDaily": 1200,
+    "killedCumulative": 91831,
+    "displacedCumulative": 36544741
+  },
+  {
+    "date": "2026-10-23",
+    "killedDaily": 713,
+    "injuredDaily": 1383,
+    "killedCumulative": 92544,
+    "displacedCumulative": 36651663
+  },
+  {
+    "date": "2026-10-24",
+    "killedDaily": 661,
+    "injuredDaily": 1381,
+    "killedCumulative": 93205,
+    "displacedCumulative": 36750699
+  },
+  {
+    "date": "2026-10-25",
+    "killedDaily": 781,
+    "injuredDaily": 1492,
+    "killedCumulative": 93986,
+    "displacedCumulative": 36867605
+  },
+  {
+    "date": "2026-10-26",
+    "killedDaily": 805,
+    "injuredDaily": 1620,
+    "killedCumulative": 94791,
+    "displacedCumulative": 36987982
+  },
+  {
+    "date": "2026-10-27",
+    "killedDaily": 820,
+    "injuredDaily": 1591,
+    "killedCumulative": 95611,
+    "displacedCumulative": 37110476
+  },
+  {
+    "date": "2026-10-28",
+    "killedDaily": 804,
+    "injuredDaily": 1655,
+    "killedCumulative": 96415,
+    "displacedCumulative": 37230458
+  },
+  {
+    "date": "2026-10-29",
+    "killedDaily": 923,
+    "injuredDaily": 1851,
+    "killedCumulative": 97338,
+    "displacedCumulative": 37368050
+  },
+  {
+    "date": "2026-10-30",
+    "killedDaily": 1061,
+    "injuredDaily": 2173,
+    "killedCumulative": 98399,
+    "displacedCumulative": 37526021
+  },
+  {
+    "date": "2026-10-31",
+    "killedDaily": 1561,
+    "injuredDaily": 3032,
+    "killedCumulative": 99960,
+    "displacedCumulative": 37758065
+  },
+  {
+    "date": "2026-11-01",
+    "killedDaily": 1515,
+    "injuredDaily": 3157,
+    "killedCumulative": 101475,
+    "displacedCumulative": 37982856
+  },
+  {
+    "date": "2026-11-02",
+    "killedDaily": 1536,
+    "injuredDaily": 3061,
+    "killedCumulative": 103011,
+    "displacedCumulative": 38210352
+  },
+  {
+    "date": "2026-11-03",
+    "killedDaily": 1527,
+    "injuredDaily": 3108,
+    "killedCumulative": 104538,
+    "displacedCumulative": 38436111
+  },
+  {
+    "date": "2026-11-04",
+    "killedDaily": 1527,
+    "injuredDaily": 3103,
+    "killedCumulative": 106065,
+    "displacedCumulative": 38661476
+  },
+  {
+    "date": "2026-11-05",
+    "killedDaily": 1570,
+    "injuredDaily": 3173,
+    "killedCumulative": 107635,
+    "displacedCumulative": 38892781
+  },
+  {
+    "date": "2026-11-06",
+    "killedDaily": 1510,
+    "injuredDaily": 3035,
+    "killedCumulative": 109145,
+    "displacedCumulative": 39114864
+  },
+  {
+    "date": "2026-11-07",
+    "killedDaily": 1529,
+    "injuredDaily": 3206,
+    "killedCumulative": 110674,
+    "displacedCumulative": 39339367
+  },
+  {
+    "date": "2026-11-08",
+    "killedDaily": 1530,
+    "injuredDaily": 3026,
+    "killedCumulative": 112204,
+    "displacedCumulative": 39563645
+  },
+  {
+    "date": "2026-11-09",
+    "killedDaily": 1548,
+    "injuredDaily": 3016,
+    "killedCumulative": 113752,
+    "displacedCumulative": 39790187
+  },
+  {
+    "date": "2026-11-10",
+    "killedDaily": 1534,
+    "injuredDaily": 2977,
+    "killedCumulative": 115286,
+    "displacedCumulative": 40014316
+  },
+  {
+    "date": "2026-11-11",
+    "killedDaily": 1478,
+    "injuredDaily": 3085,
+    "killedCumulative": 116764,
+    "displacedCumulative": 40229925
+  },
+  {
+    "date": "2026-11-12",
+    "killedDaily": 1422,
+    "injuredDaily": 2917,
+    "killedCumulative": 118186,
+    "displacedCumulative": 40437056
+  },
+  {
+    "date": "2026-11-13",
+    "killedDaily": 1263,
+    "injuredDaily": 2725,
+    "killedCumulative": 119449,
+    "displacedCumulative": 40620776
+  },
+  {
+    "date": "2026-11-14",
+    "killedDaily": 1350,
+    "injuredDaily": 2815,
+    "killedCumulative": 120799,
+    "displacedCumulative": 40816893
+  },
+  {
+    "date": "2026-11-15",
+    "killedDaily": 1340,
+    "injuredDaily": 2770,
+    "killedCumulative": 122139,
+    "displacedCumulative": 41011298
+  },
+  {
+    "date": "2026-11-16",
+    "killedDaily": 1308,
+    "injuredDaily": 2654,
+    "killedCumulative": 123447,
+    "displacedCumulative": 41200814
+  },
+  {
+    "date": "2026-11-17",
+    "killedDaily": 1300,
+    "injuredDaily": 2729,
+    "killedCumulative": 124747,
+    "displacedCumulative": 41388932
+  },
+  {
+    "date": "2026-11-18",
+    "killedDaily": 1288,
+    "injuredDaily": 2718,
+    "killedCumulative": 126035,
+    "displacedCumulative": 41575081
+  },
+  {
+    "date": "2026-11-19",
+    "killedDaily": 1262,
+    "injuredDaily": 2532,
+    "killedCumulative": 127297,
+    "displacedCumulative": 41757252
+  },
+  {
+    "date": "2026-11-20",
+    "killedDaily": 1228,
+    "injuredDaily": 2522,
+    "killedCumulative": 128525,
+    "displacedCumulative": 41934307
+  },
+  {
+    "date": "2026-11-21",
+    "killedDaily": 1206,
+    "injuredDaily": 2484,
+    "killedCumulative": 129731,
+    "displacedCumulative": 42107992
+  },
+  {
+    "date": "2026-11-22",
+    "killedDaily": 1094,
+    "injuredDaily": 2257,
+    "killedCumulative": 130825,
+    "displacedCumulative": 42265380
+  },
+  {
+    "date": "2026-11-23",
+    "killedDaily": 1122,
+    "injuredDaily": 2294,
+    "killedCumulative": 131947,
+    "displacedCumulative": 42426632
+  },
+  {
+    "date": "2026-11-24",
+    "killedDaily": 1050,
+    "injuredDaily": 2151,
+    "killedCumulative": 132997,
+    "displacedCumulative": 42577387
+  },
+  {
+    "date": "2026-11-25",
+    "killedDaily": 1005,
+    "injuredDaily": 2096,
+    "killedCumulative": 134002,
+    "displacedCumulative": 42721548
+  },
+  {
+    "date": "2026-11-26",
+    "killedDaily": 1015,
+    "injuredDaily": 1982,
+    "killedCumulative": 135017,
+    "displacedCumulative": 42867011
+  },
+  {
+    "date": "2026-11-27",
+    "killedDaily": 962,
+    "injuredDaily": 1814,
+    "killedCumulative": 135979,
+    "displacedCumulative": 43004758
+  },
+  {
+    "date": "2026-11-28",
+    "killedDaily": 776,
+    "injuredDaily": 1610,
+    "killedCumulative": 136755,
+    "displacedCumulative": 43115786
+  },
+  {
+    "date": "2026-11-29",
+    "killedDaily": 505,
+    "injuredDaily": 1056,
+    "killedCumulative": 137260,
+    "displacedCumulative": 43188000
+  },
+  {
+    "date": "2026-11-30",
+    "killedDaily": 0,
+    "injuredDaily": 0,
+    "killedCumulative": 137260,
+    "displacedCumulative": 43188000
+  },
+  {
+    "date": "2026-12-01",
+    "killedDaily": 0,
+    "injuredDaily": 0,
+    "killedCumulative": 137260,
+    "displacedCumulative": 43188000
+  },
+  {
+    "date": "2026-12-02",
+    "killedDaily": 0,
+    "injuredDaily": 0,
+    "killedCumulative": 137260,
+    "displacedCumulative": 43188000
+  },
+  {
+    "date": "2026-12-03",
+    "killedDaily": 0,
+    "injuredDaily": 0,
+    "killedCumulative": 137260,
+    "displacedCumulative": 43188000
+  },
+  {
+    "date": "2026-12-04",
+    "killedDaily": 0,
+    "injuredDaily": 0,
+    "killedCumulative": 137260,
+    "displacedCumulative": 43188000
+  },
+  {
+    "date": "2026-12-05",
+    "killedDaily": 0,
+    "injuredDaily": 0,
+    "killedCumulative": 137260,
+    "displacedCumulative": 43188000
+  },
+  {
+    "date": "2026-12-06",
+    "killedDaily": 0,
+    "injuredDaily": 0,
+    "killedCumulative": 137260,
+    "displacedCumulative": 43188000
+  }
+]

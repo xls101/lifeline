@@ -1,0 +1,128 @@
+[
+  {
+    "id": "blk-darfur",
+    "regionName": {
+      "zh": "达尔富尔西部及法希尔通信黑洞区",
+      "en": "Western Darfur & El Fasher Comm Blackout"
+    },
+    "lat": 13.63,
+    "lng": 25.35,
+    "radiusKm": 320,
+    "severity": "total_blackout",
+    "startedAt": "2026-08-14",
+    "affectedPopulationEst": 3400000,
+    "note": {
+      "zh": "骨干光纤与基站连续断电及破坏，全境互联网连通率降至 4% 以下；伤亡与饥荒数字存在极严重低估风险。",
+      "en": "Backbone fiber and cellular towers remain offline (<4% connectivity). Civilian casualties face severe underreporting."
+    },
+    "sourceUrl": "https://ioda.inetintel.cc.gatech.edu/country/SD"
+  },
+  {
+    "id": "blk-sagaing",
+    "regionName": {
+      "zh": "缅甸实皆省及钦邦移动网络封锁区",
+      "en": "Sagaing & Chin State Telecom Shutdown Zone"
+    },
+    "lat": 22.38,
+    "lng": 95.32,
+    "radiusKm": 250,
+    "severity": "total_blackout",
+    "startedAt": "2026-05-03",
+    "affectedPopulationEst": 2150000,
+    "note": {
+      "zh": "40 余个镇区长期断网断电，医院求救信号与空袭预警无法及时传递。",
+      "en": "Over 40 townships face prolonged mobile data blackouts, cutting off medical alerts and early warnings."
+    },
+    "sourceUrl": "https://ioda.inetintel.cc.gatech.edu/country/MM"
+  },
+  {
+    "id": "blk-north-gaza",
+    "regionName": {
+      "zh": "加沙北部及拉法基站瘫痪带",
+      "en": "Northern Gaza & Rafah Cellular Dead Zone"
+    },
+    "lat": 31.49,
+    "lng": 34.44,
+    "radiusKm": 26,
+    "severity": "severe_throttling",
+    "startedAt": "2026-10-08",
+    "affectedPopulationEst": 820000,
+    "note": {
+      "zh": "燃料耗尽导致通信基站大面积离线，救护车调度被迫依赖徒步传信与短波无线电。",
+      "en": "Fuel depletion forced cellular towers offline; ambulance dispatch relies on foot runners and VHF radio."
+    },
+    "sourceUrl": "https://ioda.inetintel.cc.gatech.edu/country/PS"
+  },
+  {
+    "id": "blk-menaka-sahel",
+    "regionName": {
+      "zh": "马里梅纳卡—吉博三角断网带",
+      "en": "Ménaka–Djibo Tri-Border Comms Dead Zone"
+    },
+    "lat": 14.95,
+    "lng": 0.45,
+    "radiusKm": 230,
+    "severity": "intermittent_cut",
+    "startedAt": "2026-07-19",
+    "affectedPopulationEst": 610000,
+    "note": {
+      "zh": "边境通信铁塔屡遭摧毁，流离失所家庭无法使用移动汇款购买粮食。",
+      "en": "Destroyed border masts prevent displaced families from accessing mobile cash transfers for food."
+    },
+    "sourceUrl": "https://ioda.inetintel.cc.gatech.edu/country/ML"
+  },
+  {
+    "id": "blk-kivu-north",
+    "regionName": {
+      "zh": "北基伍萨凯—马西西山谷通信盲区",
+      "en": "North Kivu Sake–Masisi Valley Dead Zone"
+    },
+    "lat": -1.55,
+    "lng": 28.98,
+    "radiusKm": 65,
+    "severity": "severe_throttling",
+    "startedAt": "2026-11-15",
+    "affectedPopulationEst": 480000,
+    "note": {
+      "zh": "供电铁塔受损叠加山谷地形遮挡，营地外伤求救无法拨通戈马医疗总台。",
+      "en": "Damaged relay towers leave hilltop displacement camps unable to reach Goma ambulance dispatch."
+    },
+    "sourceUrl": "https://ioda.inetintel.cc.gatech.edu/country/CD"
+  },
+  {
+    "id": "blk-amhara-eth",
+    "regionName": {
+      "zh": "埃塞俄比亚阿姆哈拉移动断网带",
+      "en": "Amhara Region Mobile Blackout Band"
+    },
+    "lat": 11.75,
+    "lng": 37.55,
+    "radiusKm": 210,
+    "severity": "total_blackout",
+    "startedAt": "2026-08-04",
+    "affectedPopulationEst": 3800000,
+    "note": {
+      "zh": "州内大部分县域长期切断移动数据通信，基层卫生所无法上报伤情。",
+      "en": "Prolonged regional mobile data cuts prevent rural clinic casualty reporting."
+    },
+    "sourceUrl": "https://ioda.inetintel.cc.gatech.edu/country/ET"
+  },
+  {
+    "id": "blk-idlib-syr",
+    "regionName": {
+      "zh": "叙利亚西北伊德利卜供电与通信中断区",
+      "en": "Idlib Infrastructure & Cellular Blackout"
+    },
+    "lat": 35.91,
+    "lng": 36.64,
+    "radiusKm": 75,
+    "severity": "severe_throttling",
+    "startedAt": "2026-09-20",
+    "affectedPopulationEst": 1650000,
+    "note": {
+      "zh": "骨干基站多次因轰炸与燃料短缺停机，难民营依赖跨境应急链路。",
+      "en": "Tower fuel depletion and shell damage disrupt emergency ambulance dispatch."
+    },
+    "sourceUrl": "https://ioda.inetintel.cc.gatech.edu/country/SY"
+  }
+]

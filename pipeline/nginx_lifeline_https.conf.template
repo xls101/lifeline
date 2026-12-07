@@ -1,0 +1,132 @@
+# 生命线 · Lifeline 独立域名 + HTTPS Nginx 配置模板
+# 使用方式: 绑定简洁域名（例如 lifeline.org / lifeline.app）至服务器 IP 后，运行 pipeline/enable_https_domain.sh
+
+server {
+    listen 80;
+    listen [::]:80;
+    server_name LIFELINE_DOMAIN www.LIFELINE_DOMAIN;
+
+    location ^~ /.well-known/acme-challenge/ {
+        root /var/www/certbot;
+        allow all;
+    }
+
+    location / {
+        return 301 https://$host$request_uri;
+    }
+}
+
+server {
+    listen 8080;
+    listen [::]:8080;
+    server_name LIFELINE_DOMAIN;
+    return 301 https://$host$request_uri;
+}
+
+server {
+    listen 443 ssl http2;
+    listen [::]:443 ssl http2;
+    server_name LIFELINE_DOMAIN www.LIFELINE_DOMAIN;
+
+    ssl_certificate /etc/letsencrypt/live/LIFELINE_DOMAIN/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/LIFELINE_DOMAIN/privkey.pem;
+    ssl_session_timeout 1d;
+    ssl_protocols TLSv1.2 TLSv1.3;
+
+    root /opt/silent-pulse/web/dist;
+    index index.html;
+
+    # 严格隐私承诺：绝不向磁盘记录访客 IP 或经纬度查询 URL
+    access_log off;
+
+    gzip on;
+    gzip_static on;
+    gzip_vary on;
+    gzip_min_length 1024;
+    gzip_types text/plain text/css application/json application/javascript text/xml application/xml text/vtt image/svg+xml application/manifest+json application/octet-stream;
+
+    add_header Strict-Transport-Security "max-age=31536000; includeSubDomains" always;
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header X-Frame-Options "SAMEORIGIN" always;
+    add_header Referrer-Policy "no-referrer" always;
+    # HTTPS 环境全面解锁本机高精度 GPS 与设备定位
+    add_header Permissions-Policy "geolocation=(self), microphone=(), camera=()" always;
+
+    location ^~ /ofm-tiles/ {
+        proxy_pass https://tiles.openfreemap.org/;
+        proxy_ssl_server_name on;
+        proxy_set_header Host tiles.openfreemap.org;
+        proxy_cache lifeline_ofm;
+        proxy_cache_valid 200 7d;
+        proxy_cache_valid 404 1m;
+        proxy_ignore_headers Set-Cookie;
+        add_header Access-Control-Allow-Origin "*" always;
+        add_header Cache-Control "public, max-age=604800" always;
+    }
+
+    location = /api/v1/route/safe {
+        limit_req zone=lifeline_heavy_solve burst=12 nodelay;
+        proxy_pass http://127.0.0.1:8090;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_connect_timeout 5s;
+        proxy_read_timeout 24s;
+    }
+
+    location /_internal_video/ {
+        internal;
+        alias /opt/silent-pulse/data/video_cache/;
+        sendfile on;
+        tcp_nopush on;
+        types { video/mp4 mp4; }
+        default_type video/mp4;
+        add_header Accept-Ranges "bytes" always;
+        add_header Cache-Control "public, max-age=604800" always;
+    }
+
+    location ^~ /api/v1/media/video/ {
+        limit_req zone=lifeline_api_burst burst=24 nodelay;
+        proxy_pass http://127.0.0.1:8090;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Accel-Ready "1";
+    }
+
+    location ^~ /api/v1/ {
+        limit_req zone=lifeline_api_burst burst=40 nodelay;
+        proxy_pass http://127.0.0.1:8090;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_connect_timeout 5s;
+        proxy_read_timeout 28s;
+    }
+
+    location = /data/meta.json {
+        add_header Cache-Control "no-cache, must-revalidate" always;
+        try_files $uri =404;
+    }
+
+    location ^~ /data/ {
+        add_header Cache-Control "public, max-age=300, stale-while-revalidate=3600" always;
+        try_files $uri =404;
+    }
+
+    location ^~ /assets/ {
+        add_header Cache-Control "public, max-age=31536000, immutable" always;
+        try_files $uri =404;
+    }
+
+    location = /sw.js {
+        expires -1;
+        add_header Cache-Control "no-store, no-cache, must-revalidate" always;
+    }
+
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}

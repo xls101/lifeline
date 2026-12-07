@@ -1,0 +1,496 @@
+[
+  {
+    "id": "aid-msf-ukraine",
+    "name": {
+      "zh": "MSF 哈尔科夫—第聂伯罗移动创伤与心理支援站",
+      "en": "MSF Kharkiv–Dnipro Mobile Trauma & Mental Health Hub"
+    },
+    "orgType": "MSF",
+    "theaterKey": "eastern_europe",
+    "region": {
+      "zh": "乌克兰东北部（哈尔科夫—第聂伯罗走廊）",
+      "en": "Northeastern Ukraine (Kharkiv–Dnipro Corridor)"
+    },
+    "lat": 49.45,
+    "lng": 35.62,
+    "coverageRadiusKm": 190,
+    "verifiedStatus": "verified_active",
+    "supplies": [
+      {
+        "zh": "医疗救护列车与急诊创伤包",
+        "en": "Medical evacuation train & trauma kits"
+      },
+      {
+        "zh": "冬季慢性病维持药品（含胰岛素）",
+        "en": "Winter chronic-care medicines (incl. insulin)"
+      },
+      {
+        "zh": "战后心理创伤（PTSD）基层辅导",
+        "en": "Primary psychological & trauma counseling"
+      }
+    ],
+    "transparencyNote": {
+      "zh": "无国界医生（MSF）坚持医疗中立原则，95% 以上资金源自个人小额公开捐赠，年度审计报告公开可查。",
+      "en": "Médecins Sans Frontières (MSF) operates under strict medical neutrality; >95% privately funded with audited annual financial reports."
+    },
+    "officialUrl": "https://www.msf.org/ukraine",
+    "activeCorridorStatus": "open"
+  },
+  {
+    "id": "aid-icrc-kharkiv-dnipro",
+    "name": {
+      "zh": "ICRC 第聂伯罗供暖与净水部件应急仓",
+      "en": "ICRC Dnipro Heating & Water Repair Depot"
+    },
+    "orgType": "ICRC",
+    "theaterKey": "eastern_europe",
+    "region": {
+      "zh": "乌克兰第聂伯罗左岸城区",
+      "en": "Dnipro Left-Bank Metro, Ukraine"
+    },
+    "lat": 48.46,
+    "lng": 35.09,
+    "coverageRadiusKm": 120,
+    "verifiedStatus": "verified_active",
+    "supplies": [
+      {
+        "zh": "医院应急柴油发电机与取暖锅炉配件",
+        "en": "Hospital backup generators & boiler spare parts"
+      },
+      {
+        "zh": "地下避难所保温毯与蓄水罐",
+        "en": "Subway shelter thermal blankets & water bladders"
+      }
+    ],
+    "transparencyNote": {
+      "zh": "红十字国际委员会联合乌克兰红十字会向受损电网下的社区医院提供供暖保底物资。",
+      "en": "ICRC & Ukrainian Red Cross deliver winter heating and water repair equipment directly to damaged municipal grids."
+    },
+    "officialUrl": "https://www.icrc.org/en/where-we-work/europe-central-asia/ukraine",
+    "activeCorridorStatus": "open"
+  },
+  {
+    "id": "aid-wck-levant",
+    "name": {
+      "zh": "WCK 加沙中南部野战热食与净水厨房",
+      "en": "WCK Central-South Gaza Field Kitchen & Water Hub"
+    },
+    "orgType": "WCK",
+    "theaterKey": "middle_east",
+    "region": {
+      "zh": "加沙代尔巴拉赫—汗尤尼斯缓冲线",
+      "en": "Deir al-Balah–Khan Younis Buffer, Gaza"
+    },
+    "lat": 31.41,
+    "lng": 34.36,
+    "coverageRadiusKm": 40,
+    "verifiedStatus": "restricted_access",
+    "supplies": [
+      {
+        "zh": "每日热食餐盒与高营养谷物包",
+        "en": "Daily hot meals & fortified grain rations"
+      },
+      {
+        "zh": "太阳能便携净水与氯片分发",
+        "en": "Solar water desalination & purification tablets"
+      },
+      {
+        "zh": "婴幼儿紧急营养糊剂",
+        "en": "Emergency infant nutritional paste"
+      }
+    ],
+    "transparencyNote": {
+      "zh": "世界中央厨房（WCK）公开每一批车队餐食份数与支出明细，在间歇通行窗口下由当地社区厨师协作派发。",
+      "en": "World Central Kitchen publishes meal-count & logistics ledgers; local community kitchens operate under intermittent clearance."
+    },
+    "officialUrl": "https://wck.org/relief/middle-east",
+    "activeCorridorStatus": "intermittent"
+  },
+  {
+    "id": "aid-msf-gaza-south",
+    "name": {
+      "zh": "MSF 拉法—汗尤尼斯野战创伤与产科急救站",
+      "en": "MSF Rafah–Khan Younis Field Trauma & Maternity Unit"
+    },
+    "orgType": "MSF",
+    "theaterKey": "middle_east",
+    "region": {
+      "zh": "加沙南部沿岸",
+      "en": "Southern Gaza Coast"
+    },
+    "lat": 31.32,
+    "lng": 34.27,
+    "coverageRadiusKm": 35,
+    "verifiedStatus": "restricted_access",
+    "supplies": [
+      {
+        "zh": "战地外科手术帐篷与抗生素",
+        "en": "Field surgical tents & trauma antibiotics"
+      },
+      {
+        "zh": "海水淡化急救水站与产科包",
+        "en": "Emergency desalination & clean-delivery kits"
+      }
+    ],
+    "transparencyNote": {
+      "zh": "在极度拥挤的沿海避难带持续维持外伤清创和产科急诊服务。",
+      "en": "Sustains urgent trauma debridement and obstetric emergencies inside overcrowded coastal displacement zones."
+    },
+    "officialUrl": "https://www.msf.org/palestine",
+    "activeCorridorStatus": "intermittent"
+  },
+  {
+    "id": "aid-unicef-lebanon",
+    "name": {
+      "zh": "UNICEF 赛义达—泰尔儿童安全屋与净水点",
+      "en": "UNICEF Saida–Tyre Child Shelter & Water Post"
+    },
+    "orgType": "UNICEF",
+    "theaterKey": "middle_east",
+    "region": {
+      "zh": "黎巴嫩南部沿岸避难走廊",
+      "en": "Southern Lebanon Coastal Evacuation Belt"
+    },
+    "lat": 33.42,
+    "lng": 35.35,
+    "coverageRadiusKm": 75,
+    "verifiedStatus": "verified_active",
+    "supplies": [
+      {
+        "zh": "校舍避难所净水储罐与卫生包",
+        "en": "School-shelter water bladders & hygiene kits"
+      },
+      {
+        "zh": "儿童创伤心理支持与毛毯",
+        "en": "Child psychosocial support & winter blankets"
+      }
+    ],
+    "transparencyNote": {
+      "zh": "为离开南部农业村落的数万名儿童和母亲提供临时栖身水电与基础保健。",
+      "en": "Provides safe water and pediatric clinics inside school shelters hosting families evacuated from southern villages."
+    },
+    "officialUrl": "https://www.unicef.org/lebanon",
+    "activeCorridorStatus": "open"
+  },
+  {
+    "id": "aid-icrc-sudan",
+    "name": {
+      "zh": "ICRC 阿德雷—达尔富尔人道与寻亲枢纽",
+      "en": "ICRC Adré–Darfur Humanitarian & Family Links Hub"
+    },
+    "orgType": "ICRC",
+    "theaterKey": "sudan_east_africa",
+    "region": {
+      "zh": "苏丹达尔富尔 / 乍得阿德雷跨境医疗补给线",
+      "en": "Darfur / Adré Cross-Border Medical Line"
+    },
+    "lat": 13.48,
+    "lng": 22.25,
+    "coverageRadiusKm": 320,
+    "verifiedStatus": "restricted_access",
+    "supplies": [
+      {
+        "zh": "手术敷料、抗生素与霍乱应急补液",
+        "en": "Surgical dressings, antibiotics & cholera ORS"
+      },
+      {
+        "zh": "恢复家庭联系（RFL）卫星寻亲登记",
+        "en": "Restoring Family Links (RFL) satellite tracing"
+      },
+      {
+        "zh": "被毁供水泵站紧急修复部件",
+        "en": "Emergency spare parts for damaged water pumps"
+      }
+    ],
+    "transparencyNote": {
+      "zh": "红十字国际委员会（ICRC）依日内瓦公约承担战地平民保护、失散寻亲与中立医疗通道协调。",
+      "en": "ICRC operates under the Geneva Conventions mandate for civilian protection, family tracing, and neutral medical mediation."
+    },
+    "officialUrl": "https://www.icrc.org/en/where-we-work/africa/sudan",
+    "activeCorridorStatus": "intermittent"
+  },
+  {
+    "id": "aid-msf-omdurman",
+    "name": {
+      "zh": "MSF 恩图曼 Al-Nao 急诊与社区响应支援点",
+      "en": "MSF Omdurman Al-Nao Trauma & ERR Support Hub"
+    },
+    "orgType": "MSF",
+    "theaterKey": "sudan_east_africa",
+    "region": {
+      "zh": "苏丹喀土穆—恩图曼三镇",
+      "en": "Khartoum–Omdurman Tri-City"
+    },
+    "lat": 15.65,
+    "lng": 32.47,
+    "coverageRadiusKm": 90,
+    "verifiedStatus": "restricted_access",
+    "supplies": [
+      {
+        "zh": "炮击伤员手术室耗材与血袋",
+        "en": "Blast-trauma surgical consumables & blood bags"
+      },
+      {
+        "zh": "霍乱静脉补液与基层厨房谷物补贴",
+        "en": "Cholera IV fluids & neighborhood kitchen grain grants"
+      }
+    ],
+    "transparencyNote": {
+      "zh": "在喀土穆大都会持续交火区坚持联合本地青年“应急响应室”运转少数尚存急诊手术室。",
+      "en": "Co-operates one of the last functioning trauma rooms in Greater Khartoum alongside grassroots Emergency Response Rooms."
+    },
+    "officialUrl": "https://www.msf.org/sudan",
+    "activeCorridorStatus": "intermittent"
+  },
+  {
+    "id": "aid-unhcr-myanmar",
+    "name": {
+      "zh": "UNHCR 泰缅边境及实皆流离失所庇护点",
+      "en": "UNHCR Myanmar Border & Sagaing Shelter Network"
+    },
+    "orgType": "UNHCR",
+    "theaterKey": "myanmar",
+    "region": {
+      "zh": "泰国湄索—缅甸克伦及实皆外围走廊",
+      "en": "Mae Sot–Karen & Sagaing Perimeter Corridor"
+    },
+    "lat": 18.62,
+    "lng": 97.95,
+    "coverageRadiusKm": 310,
+    "verifiedStatus": "corridor_pending",
+    "supplies": [
+      {
+        "zh": "防水防风临时帐篷与蚊帐",
+        "en": "Waterproof tarpaulins & treated mosquito nets"
+      },
+      {
+        "zh": "新生儿及孕妇基础产科急救包",
+        "en": "Maternal & newborn clean-delivery kits"
+      },
+      {
+        "zh": "跨境儿童临时身份登记与保护",
+        "en": "Displaced child registration & protection"
+      }
+    ],
+    "transparencyNote": {
+      "zh": "联合国难民署联合地方社区卫生站开展隐蔽林地流动医疗，因通信封锁采用离线同步台账核验物资去向。",
+      "en": "UNHCR coordinates with community clinics along border forests, using offline-synced ledgers due to widespread telecom blackouts."
+    },
+    "officialUrl": "https://www.unhcr.org/emergencies/myanmar-emergency",
+    "activeCorridorStatus": "intermittent"
+  },
+  {
+    "id": "aid-msf-rakhine",
+    "name": {
+      "zh": "MSF 若开—孟加拉边境科克斯巴扎尔医疗总站",
+      "en": "MSF Rakhine–Cox's Bazar Border Relief Hub"
+    },
+    "orgType": "MSF",
+    "theaterKey": "myanmar",
+    "region": {
+      "zh": "纳夫河沿岸及实兑外围",
+      "en": "Naf River & Sittwe Perimeter"
+    },
+    "lat": 21.18,
+    "lng": 92.18,
+    "coverageRadiusKm": 160,
+    "verifiedStatus": "verified_active",
+    "supplies": [
+      {
+        "zh": "急性水样腹泻与白喉隔离救治",
+        "en": "Acute watery diarrhea & diphtheria treatment"
+      },
+      {
+        "zh": "产科急诊转诊与净水氯片",
+        "en": "Obstetric emergency referral & chlorine tablets"
+      }
+    ],
+    "transparencyNote": {
+      "zh": "在跨境封锁期间维持河岸难民聚居点基本传染病防控与母婴诊所。",
+      "en": "Maintains infectious disease wards and maternal clinics serving displaced coastal families along the Naf River."
+    },
+    "officialUrl": "https://www.msf.org/myanmar",
+    "activeCorridorStatus": "intermittent"
+  },
+  {
+    "id": "aid-unicef-sahel",
+    "name": {
+      "zh": "UNICEF 萨赫勒儿童营养与净水急救站",
+      "en": "UNICEF Sahel Child Nutrition & Safe Water Post"
+    },
+    "orgType": "UNICEF",
+    "theaterKey": "sahel",
+    "region": {
+      "zh": "马里莫普提—布基纳法索北部避难带",
+      "en": "Mopti–Northern Burkina Faso Displacement Belt"
+    },
+    "lat": 14.35,
+    "lng": -2.42,
+    "coverageRadiusKm": 320,
+    "verifiedStatus": "verified_active",
+    "supplies": [
+      {
+        "zh": "即食治疗性营养食品（RUTF）",
+        "en": "Ready-to-Use Therapeutic Food (RUTF)"
+      },
+      {
+        "zh": "脊灰与麻疹冷链应急疫苗接种",
+        "en": "Cold-chain polio & measles emergency vaccines"
+      },
+      {
+        "zh": "移动帐篷学校与安全学习空间",
+        "en": "Mobile tent classrooms & child-friendly spaces"
+      }
+    ],
+    "transparencyNote": {
+      "zh": "联合国儿童基金会全额由自愿捐款支持，萨赫勒行动资金缺口长期超过 60%，属典型的“静默危机”低关注通道。",
+      "en": "UNICEF Sahel appeals remain >60% underfunded despite acute child malnutrition, making it a critical Forgotten Crisis priority."
+    },
+    "officialUrl": "https://www.unicef.org/emergencies/central-sahel-crisis",
+    "activeCorridorStatus": "open"
+  },
+  {
+    "id": "aid-msf-goma",
+    "name": {
+      "zh": "MSF 北基伍戈马难民营霍乱与妇幼站",
+      "en": "MSF North Kivu Goma Cholera & Maternal Clinic"
+    },
+    "orgType": "MSF",
+    "theaterKey": "drc",
+    "region": {
+      "zh": "刚果（金）戈马周边流离失所者营地",
+      "en": "Goma IDP Camps, Eastern DRC"
+    },
+    "lat": -1.65,
+    "lng": 29.18,
+    "coverageRadiusKm": 120,
+    "verifiedStatus": "verified_active",
+    "supplies": [
+      {
+        "zh": "每天 18 万升紧急氯化安全饮水",
+        "en": "180,000L daily chlorinated drinking water"
+      },
+      {
+        "zh": "霍乱隔离治疗病房与口服补液盐",
+        "en": "Cholera treatment units & oral rehydration"
+      },
+      {
+        "zh": "针对暴力幸存者的全天候医疗关怀",
+        "en": "24/7 clinical & mental care for survivors"
+      }
+    ],
+    "transparencyNote": {
+      "zh": "在戈马周边人满为患的火山岩营地中，MSF 医疗团队为超过 65 万名流离失所平民提供免费基础医疗。",
+      "en": "MSF teams deliver free primary healthcare and clean water across overcrowded camps sheltering over 650,000 displaced civilians near Goma."
+    },
+    "officialUrl": "https://www.msf.org/democratic-republic-congo",
+    "activeCorridorStatus": "open"
+  },
+  {
+    "id": "aid-icrc-haiti",
+    "name": {
+      "zh": "ICRC & MSF 太子港社区急救与安全产科网络",
+      "en": "ICRC & MSF Port-au-Prince Trauma & Safe Birth Network"
+    },
+    "orgType": "ICRC",
+    "theaterKey": "haiti",
+    "region": {
+      "zh": "海地太子港城区及南部疏散走廊",
+      "en": "Port-au-Prince Metro & Southern Evacuation Route"
+    },
+    "lat": 18.54,
+    "lng": -72.34,
+    "coverageRadiusKm": 80,
+    "verifiedStatus": "restricted_access",
+    "supplies": [
+      {
+        "zh": "急救血库冷链发电机柴油保障",
+        "en": "Blood-bank cold-chain generator fuel"
+      },
+      {
+        "zh": "高风险街区产科转运与创伤护理",
+        "en": "Safe obstetric transport & trauma stabilization"
+      },
+      {
+        "zh": "社区供水点定时安全派发",
+        "en": "Scheduled clean-water tanker distribution"
+      }
+    ],
+    "transparencyNote": {
+      "zh": "在港口封锁与燃料短缺下，人道团队通过海上小型驳船绕行运送抗生素与手术耗材。",
+      "en": "Amid port blockades and fuel shortages, humanitarian teams route antibiotics and surgical consumables via coastal relief vessels."
+    },
+    "officialUrl": "https://www.icrc.org/en/where-we-work/americas/haiti",
+    "activeCorridorStatus": "intermittent"
+  },
+  {
+    "id": "aid-msf-idlib-syria",
+    "name": {
+      "zh": "MSF 伊德利卜—阿特梅创伤外科与烧伤救护中心",
+      "en": "MSF Idlib–Atmeh Trauma & Burns Center"
+    },
+    "orgType": "MSF",
+    "theaterKey": "middle_east",
+    "region": {
+      "zh": "叙利亚西北阿特梅—伊德利卜走廊",
+      "en": "Atmeh–Idlib Corridor, NW Syria"
+    },
+    "lat": 36.224,
+    "lng": 36.689,
+    "coverageRadiusKm": 85,
+    "verifiedStatus": "restricted_access",
+    "supplies": [
+      {
+        "zh": "战伤骨科与重度烧伤无菌敷料",
+        "en": "Trauma orthopedics & burn care"
+      },
+      {
+        "zh": "防寒帐篷毛毯与孕产急救包",
+        "en": "Winter blankets & emergency obstetrics"
+      },
+      {
+        "zh": "移动净水氯化消杀装置",
+        "en": "Mobile water chlorination units"
+      }
+    ],
+    "transparencyNote": {
+      "zh": "无国界医生直管或重点支持叙西北独立急诊病房，确保跨境救援物资仅由医疗团队分配。",
+      "en": "MSF supports independent emergency wards in NW Syria under strict cross-border medical accountability."
+    },
+    "officialUrl": "https://www.msf.org/syria",
+    "activeCorridorStatus": "intermittent"
+  },
+  {
+    "id": "aid-unhcr-ethiopia-somalia",
+    "name": {
+      "zh": "UNHCR 东非之角跨区庇护所与应急口粮调度站",
+      "en": "UNHCR Horn of Africa Shelter & Relief Dispatch"
+    },
+    "orgType": "UNHCR",
+    "theaterKey": "sudan_east_africa",
+    "region": {
+      "zh": "埃塞俄比亚—索马里人道枢纽（亚的斯/摩加迪沙联动）",
+      "en": "Ethiopia–Somalia Humanitarian Corridor"
+    },
+    "lat": 9.019,
+    "lng": 38.752,
+    "coverageRadiusKm": 420,
+    "verifiedStatus": "verified_active",
+    "supplies": [
+      {
+        "zh": "防水庇护帆布与太阳能照明灯",
+        "en": "Waterproof shelter kits & solar lanterns"
+      },
+      {
+        "zh": "跨境家庭团聚与霍乱口腔补液盐",
+        "en": "Cholera ORS kits & family reunification tracing"
+      }
+    ],
+    "transparencyNote": {
+      "zh": "联合国难民署与当地红新月会协同向东非多国流离失所社群发放可追溯的透明救助物资。",
+      "en": "UNHCR coordinates audited shelter and health relief across Ethiopia and Somalia displacement belts."
+    },
+    "officialUrl": "https://www.unhcr.org/emergencies/ethiopia-emergency",
+    "activeCorridorStatus": "intermittent"
+  }
+]

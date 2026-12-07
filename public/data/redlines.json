@@ -1,0 +1,486 @@
+[
+  {
+    "id": "red-khk-hosp",
+    "facilityType": "hospital",
+    "name": {
+      "zh": "哈尔科夫州立临床医院（真实坐标）",
+      "en": "Kharkiv Regional Clinical Hospital"
+    },
+    "region": {
+      "zh": "乌克兰哈尔科夫",
+      "en": "Kharkiv, Ukraine"
+    },
+    "lat": 50.0114,
+    "lng": 36.2286,
+    "date": "2026-11-28",
+    "status": "damaged",
+    "source": "WHO SSA / OCHA Ukraine",
+    "sourceUrl": "https://extranet.who.int/ssa/Index.aspx",
+    "note": {
+      "zh": "周边区域多次受冲击波影响，依赖应急发电维持ICU与创伤手术。依日内瓦第四公约第 18 条受绝对保护。",
+      "en": "Blast impacts damaged exterior wards; ICU runs on emergency generators. Protected under Geneva Convention IV Art. 18."
+    }
+  },
+  {
+    "id": "red-dni-hosp",
+    "facilityType": "hospital",
+    "name": {
+      "zh": "第聂伯罗梅契尼科夫区域急救医院（真实坐标）",
+      "en": "Dnipro Mechnikov Regional Hospital"
+    },
+    "region": {
+      "zh": "乌克兰第聂伯罗",
+      "en": "Dnipro, Ukraine"
+    },
+    "lat": 48.4567,
+    "lng": 35.0682,
+    "date": "2026-11-26",
+    "status": "open_guarded",
+    "source": "WHO / OCHA Ukraine",
+    "sourceUrl": "https://www.unocha.org/ukraine",
+    "note": {
+      "zh": "承担东线重伤平民接诊枢纽，冬季轮流停电期间优先保障血库与手术室供电。",
+      "en": "Primary eastern trauma referral hub prioritizing cold-chain blood banks during grid outages."
+    }
+  },
+  {
+    "id": "red-gaza-shifa",
+    "facilityType": "hospital",
+    "name": {
+      "zh": "加沙城阿尔希法医疗中心（真实坐标）",
+      "en": "Al-Shifa Medical Complex, Gaza City"
+    },
+    "region": {
+      "zh": "加沙城",
+      "en": "Gaza City"
+    },
+    "lat": 31.5236,
+    "lng": 34.4426,
+    "date": "2026-11-25",
+    "status": "destroyed",
+    "source": "WHO Health Cluster",
+    "sourceUrl": "https://www.emro.who.int/opt/information-resources/emergency-situation-reports.html",
+    "note": {
+      "zh": "加沙最大转诊医院遭严重损毁，仅存部分帐篷急诊分诊能力，极度缺乏燃料与麻醉药。",
+      "en": "Gaza's largest referral hospital severely damaged; limited to makeshift tent triage amid oxygen shortages."
+    }
+  },
+  {
+    "id": "red-gaza-nasser",
+    "facilityType": "hospital",
+    "name": {
+      "zh": "汗尤尼斯纳赛尔医疗中心（真实坐标）",
+      "en": "Nasser Medical Complex, Khan Younis"
+    },
+    "region": {
+      "zh": "加沙南部",
+      "en": "Khan Younis, Gaza"
+    },
+    "lat": 31.3471,
+    "lng": 34.2913,
+    "date": "2026-11-27",
+    "status": "damaged",
+    "source": "WHO / MSF Palestine",
+    "sourceUrl": "https://www.msf.org/palestine",
+    "note": {
+      "zh": "超负荷接收南部沙丘营地外伤与产科急诊，淡化水与发电机柴油濒临告罄。",
+      "en": "Overcrowded referral unit serving coastal camps; desalination and generator diesel critically low."
+    }
+  },
+  {
+    "id": "red-gaza-water",
+    "facilityType": "water_plant",
+    "name": {
+      "zh": "代尔巴拉赫沿海海水淡化厂（真实坐标）",
+      "en": "Deir al-Balah Coastal Desalination Plant"
+    },
+    "region": {
+      "zh": "加沙中部",
+      "en": "Deir al-Balah, Gaza"
+    },
+    "lat": 31.4254,
+    "lng": 34.3315,
+    "date": "2026-11-26",
+    "status": "non_functional",
+    "source": "UN OCHA WASH Cluster",
+    "sourceUrl": "https://www.ochaopt.org/",
+    "note": {
+      "zh": "电力切断与燃料受限导致产水率跌破 15%，直接影响中部数十万流离失所者饮水。",
+      "en": "Power cut and fuel blockade reduced output below 15% for hundreds of thousands of displaced civilians."
+    }
+  },
+  {
+    "id": "red-lbn-tyre",
+    "facilityType": "hospital",
+    "name": {
+      "zh": "黎巴嫩泰尔政府医院（真实坐标）",
+      "en": "Tyre Governmental Hospital"
+    },
+    "region": {
+      "zh": "黎巴嫩南部",
+      "en": "Tyre, Lebanon"
+    },
+    "lat": 33.2712,
+    "lng": 35.2185,
+    "date": "2026-11-18",
+    "status": "damaged",
+    "source": "OCHA Lebanon",
+    "sourceUrl": "https://www.unocha.org/lebanon",
+    "note": {
+      "zh": "周边道路炸毁影响救护车转运，依赖人道协调放行药品车队。",
+      "en": "Damaged approach roads delay ambulance transfers; relies on coordinated medicine convoys."
+    }
+  },
+  {
+    "id": "red-sdn-elfasher",
+    "facilityType": "hospital",
+    "name": {
+      "zh": "法希尔沙特妇产医院（真实坐标）",
+      "en": "El Fasher Saudi Maternity Hospital"
+    },
+    "region": {
+      "zh": "苏丹北达尔富尔",
+      "en": "El Fasher, Sudan"
+    },
+    "lat": 13.6214,
+    "lng": 25.3444,
+    "date": "2026-11-27",
+    "status": "damaged",
+    "source": "MSF Sudan",
+    "sourceUrl": "https://www.msf.org/sudan",
+    "note": {
+      "zh": "北达尔富尔全境仅存的一间尚能开展剖宫产与外伤手术的医院，屡次遭炮火波及。",
+      "en": "Last remaining facility capable of C-sections and war trauma surgery across North Darfur."
+    }
+  },
+  {
+    "id": "red-sdn-alnao",
+    "facilityType": "hospital",
+    "name": {
+      "zh": "恩图曼 Al-Nao 急诊创伤医院（真实坐标）",
+      "en": "Al-Nao Trauma Hospital, Omdurman"
+    },
+    "region": {
+      "zh": "苏丹喀土穆州",
+      "en": "Omdurman, Sudan"
+    },
+    "lat": 15.6542,
+    "lng": 32.4789,
+    "date": "2026-11-28",
+    "status": "open_guarded",
+    "source": "MSF / Sudan ERR",
+    "sourceUrl": "https://www.msf.org/sudan",
+    "note": {
+      "zh": "在喀土穆都市圈持续炮火下维持免费急诊，每日接诊大量弹片伤员。",
+      "en": "Keeps emergency trauma wards running amid urban artillery in Greater Khartoum."
+    }
+  },
+  {
+    "id": "red-sdn-adre",
+    "facilityType": "corridor",
+    "name": {
+      "zh": "阿德雷—西达尔富尔跨境绿色走廊（真实坐标）",
+      "en": "Adré–West Darfur Cross-Border Corridor"
+    },
+    "region": {
+      "zh": "乍得—苏丹边境",
+      "en": "Adré Border"
+    },
+    "lat": 13.4622,
+    "lng": 22.1912,
+    "date": "2026-11-29",
+    "status": "open_guarded",
+    "source": "WFP / UNHCR",
+    "sourceUrl": "https://www.unhcr.org/emergencies/sudan-emergency",
+    "note": {
+      "zh": "达尔富尔仅存的重型粮药补给通道，通行仍受汛期路况与安检延误约束。",
+      "en": "Primary cross-border heavy relief lifeline into Darfur."
+    }
+  },
+  {
+    "id": "red-mmr-monywa",
+    "facilityType": "hospital",
+    "name": {
+      "zh": "实皆省蒙育瓦总医院周缘分诊带（真实坐标）",
+      "en": "Monywa General Hospital Perimeter"
+    },
+    "region": {
+      "zh": "缅甸实皆省",
+      "en": "Sagaing, Myanmar"
+    },
+    "lat": 22.1086,
+    "lng": 95.1419,
+    "date": "2026-11-14",
+    "status": "non_functional",
+    "source": "UN OCHA Myanmar",
+    "sourceUrl": "https://www.unocha.org/myanmar",
+    "note": {
+      "zh": "主院区医疗资源严重短缺，农村产科与疟疾救治被迫转入隐蔽流动诊所。",
+      "en": "Severe supply shortages forced rural obstetric care into mobile forest clinics."
+    }
+  },
+  {
+    "id": "red-mmr-sittwe",
+    "facilityType": "water_plant",
+    "name": {
+      "zh": "若开邦实兑淡水蓄水与净水枢纽（真实坐标）",
+      "en": "Sittwe Municipal Water Reservoir"
+    },
+    "region": {
+      "zh": "缅甸若开邦",
+      "en": "Rakhine, Myanmar"
+    },
+    "lat": 20.1462,
+    "lng": 92.8984,
+    "date": "2026-11-19",
+    "status": "damaged",
+    "source": "UNHCR Myanmar",
+    "sourceUrl": "https://www.unhcr.org/emergencies/myanmar-emergency",
+    "note": {
+      "zh": "封锁下泵站缺乏柴油与净水氯片，沿岸营地饮水卫生恶化。",
+      "en": "Pump stations lack diesel and chlorination tablets under coastal blockade."
+    }
+  },
+  {
+    "id": "red-cod-healafrica",
+    "facilityType": "hospital",
+    "name": {
+      "zh": "戈马 HEAL Africa 骨科与妇幼医院（真实坐标）",
+      "en": "HEAL Africa Hospital, Goma"
+    },
+    "region": {
+      "zh": "刚果（金）北基伍",
+      "en": "Goma, DR Congo"
+    },
+    "lat": -1.6746,
+    "lng": 29.2284,
+    "date": "2026-11-24",
+    "status": "open_guarded",
+    "source": "OCHA DRC / MSF",
+    "sourceUrl": "https://www.unocha.org/democratic-republic-congo",
+    "note": {
+      "zh": "每日收治萨凯前线转入的炮伤平民与营地重症孕产妇。",
+      "en": "Receives civilian blast trauma from Sake and high-risk maternity cases from IDP camps."
+    }
+  },
+  {
+    "id": "red-cod-sake",
+    "facilityType": "corridor",
+    "name": {
+      "zh": "戈马—萨凯 N2 人道疏散公路（真实坐标）",
+      "en": "Goma–Sake N2 Humanitarian Corridor"
+    },
+    "region": {
+      "zh": "刚果（金）北基伍",
+      "en": "North Kivu, DRC"
+    },
+    "lat": -1.5742,
+    "lng": 29.0441,
+    "date": "2026-11-24",
+    "status": "suspended",
+    "source": "OCHA DRC",
+    "sourceUrl": "https://www.unocha.org/democratic-republic-congo",
+    "note": {
+      "zh": "沿线炮击屡次中断运粮与氯水车队，造成营地供应链紧张。",
+      "en": "Artillery along the N2 highway periodically halts grain and water trucks."
+    }
+  },
+  {
+    "id": "red-yem-hudaydah",
+    "facilityType": "water_plant",
+    "name": {
+      "zh": "荷台达港口谷物码头与净水站（真实坐标）",
+      "en": "Al Hudaydah Port Silos & Water Works"
+    },
+    "region": {
+      "zh": "也门荷台达",
+      "en": "Al Hudaydah, Yemen"
+    },
+    "lat": 14.8321,
+    "lng": 42.9412,
+    "date": "2026-11-12",
+    "status": "damaged",
+    "source": "WFP / OCHA Yemen",
+    "sourceUrl": "https://www.unocha.org/yemen",
+    "note": {
+      "zh": "岸桥与储油罐受损拖慢粮食卸载并推高全国面粉成本。",
+      "en": "Damaged wharf cranes slow grain imports and raise inland flour costs."
+    }
+  },
+  {
+    "id": "red-bfa-djibo",
+    "facilityType": "school",
+    "name": {
+      "zh": "吉博城镇避难校舍与供水点（真实坐标）",
+      "en": "Djibo Municipal Shelter School & Borehole"
+    },
+    "region": {
+      "zh": "布基纳法索萨赫勒",
+      "en": "Djibo, Burkina Faso"
+    },
+    "lat": 14.1018,
+    "lng": -1.6282,
+    "date": "2026-11-20",
+    "status": "damaged",
+    "source": "UNICEF Sahel",
+    "sourceUrl": "https://www.unicef.org/emergencies/central-sahel-crisis",
+    "note": {
+      "zh": "长期围困下校舍转型为流离失所儿童营养站与临时安全屋。",
+      "en": "Converted into an emergency child nutrition and shelter hub under prolonged siege."
+    }
+  },
+  {
+    "id": "red-hti-hueh",
+    "facilityType": "hospital",
+    "name": {
+      "zh": "太子港海地国立大学总医院 HUEH（真实坐标）",
+      "en": "State University Hospital of Haiti (HUEH)"
+    },
+    "region": {
+      "zh": "海地太子港",
+      "en": "Port-au-Prince, Haiti"
+    },
+    "lat": 18.5432,
+    "lng": -72.3389,
+    "date": "2026-11-28",
+    "status": "non_functional",
+    "source": "MSF / OCHA Haiti",
+    "sourceUrl": "https://www.unocha.org/haiti",
+    "note": {
+      "zh": "全国最大公立教学医院因周边街区封锁与燃料断供长期被迫停诊。",
+      "en": "Haiti's largest public hospital forced offline by barricades and diesel cutoff."
+    }
+  },
+  {
+    "id": "red-syr-idlib-hosp",
+    "facilityType": "hospital",
+    "name": {
+      "zh": "伊德利卜 Maarrat Misrin 外科诊所",
+      "en": "Maarrat Misrin Surgical Clinic, Idlib"
+    },
+    "region": {
+      "zh": "叙利亚伊德利卜省",
+      "en": "Idlib, Syria"
+    },
+    "lat": 36.012,
+    "lng": 36.671,
+    "date": "2026-11-25",
+    "status": "damaged",
+    "source": "WHO SSA",
+    "sourceUrl": "https://extranet.who.int/ssa/Index.aspx",
+    "note": {
+      "zh": "急诊接诊楼受邻近炮击冲击破损，部分转入地下掩体手术。",
+      "en": "Emergency wing damaged by nearby shelling; surgical capacity shifted underground."
+    }
+  },
+  {
+    "id": "red-syr-aleppo-water",
+    "facilityType": "water_plant",
+    "name": {
+      "zh": "阿勒颇 Al-Khafsah 供水枢纽泵站",
+      "en": "Al-Khafsah Water Treatment Plant, Aleppo"
+    },
+    "region": {
+      "zh": "叙利亚阿勒颇省",
+      "en": "Aleppo, Syria"
+    },
+    "lat": 36.197,
+    "lng": 38.037,
+    "date": "2026-11-22",
+    "status": "non_functional",
+    "source": "UN OCHA Syria",
+    "sourceUrl": "https://www.unocha.org/syrian-arab-republic",
+    "note": {
+      "zh": "输电线路故障致使阿勒颇东线主供水中断，影响百万级居民。",
+      "en": "Power feed interruptions halted primary municipal pumping for eastern Aleppo."
+    }
+  },
+  {
+    "id": "red-yem-sanaa-thawra",
+    "facilityType": "hospital",
+    "name": {
+      "zh": "萨那 Al-Thawra 综合转诊医院",
+      "en": "Al-Thawra Modern General Hospital, Sana'a"
+    },
+    "region": {
+      "zh": "也门萨那",
+      "en": "Sana'a, Yemen"
+    },
+    "lat": 15.349,
+    "lng": 44.198,
+    "date": "2026-11-17",
+    "status": "damaged",
+    "source": "WHO Yemen",
+    "sourceUrl": "https://www.emro.who.int/countries/yem/index.html",
+    "note": {
+      "zh": "电力配额锐减叠加血透析耗材告急，外科非急诊被迫推迟。",
+      "en": "Severe generator fuel ration and dialysis supply shortfall."
+    }
+  },
+  {
+    "id": "red-eth-gondar-hosp",
+    "facilityType": "hospital",
+    "name": {
+      "zh": "贡德尔大学转诊教学医院",
+      "en": "University of Gondar Referral Hospital"
+    },
+    "region": {
+      "zh": "埃塞俄比亚阿姆哈拉州",
+      "en": "Amhara, Ethiopia"
+    },
+    "lat": 12.613,
+    "lng": 37.468,
+    "date": "2026-11-19",
+    "status": "non_functional",
+    "source": "UN OCHA Ethiopia",
+    "sourceUrl": "https://www.unocha.org/ethiopia",
+    "note": {
+      "zh": "干线运输受阻导致急救包与糖尿病药品严重积压缺口。",
+      "en": "Road blockades interrupted insulin and emergency surgical resupply."
+    }
+  },
+  {
+    "id": "red-som-medina-hosp",
+    "facilityType": "hospital",
+    "name": {
+      "zh": "摩加迪沙 Medina 外伤与急诊医院",
+      "en": "Medina Trauma Hospital, Mogadishu"
+    },
+    "region": {
+      "zh": "索马里巴纳迪尔州",
+      "en": "Banadir, Somalia"
+    },
+    "lat": 2.025,
+    "lng": 45.302,
+    "date": "2026-11-22",
+    "status": "open_guarded",
+    "source": "ICRC Somalia",
+    "sourceUrl": "https://www.icrc.org/en/where-we-work/africa/somalia",
+    "note": {
+      "zh": "ICRC 持续支援的重症创伤病房，多次接诊爆炸伤大批平民。",
+      "en": "ICRC-supported surgical hub operating at surge capacity for mass-casualty blasts."
+    }
+  },
+  {
+    "id": "red-som-banadir-maternity",
+    "facilityType": "hospital",
+    "name": {
+      "zh": "摩加迪沙 Banadir 妇产与儿童医院",
+      "en": "Banadir Maternity & Pediatric Hospital"
+    },
+    "region": {
+      "zh": "索马里巴纳迪尔州",
+      "en": "Banadir, Somalia"
+    },
+    "lat": 2.031,
+    "lng": 45.311,
+    "date": "2026-11-23",
+    "status": "damaged",
+    "source": "WHO Somalia",
+    "sourceUrl": "https://www.unocha.org/somalia",
+    "note": {
+      "zh": "霍乱与儿童营养不良收治量超负荷 180%。",
+      "en": "Pediatric cholera & severe malnutrition wards running at 180% capacity."
+    }
+  }
+]

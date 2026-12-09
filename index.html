@@ -1,19 +1,65 @@
 <!doctype html>
-<html lang="zh-CN" class="dark">
+<html lang="en" class="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#07090E" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://xls101.github.io/lifeline/" />
+
+    <title>Lifeline · 生命线 — 1:1 WebGL2 Humanitarian Observatory &amp; Offline Safe Routing</title>
     <meta
       name="description"
-      content="生命线 · Lifeline — 全球战争平民见证与离线生命线：过去到现在的真实街道实证档案与零上报战区避险通道。"
+      content="Interactive 3D MapLibre GL & WebGL2 global civilian humanitarian observatory: building-weighted 1:1 casualty point cloud (12B/vertex), 3D urban relief, bilingual field media, and zero-upload local A* evacuation routing."
     />
+    <meta
+      name="keywords"
+      content="MapLibre GL, WebGL2, point cloud, humanitarian map, OSINT, OpenStreetMap, geospatial visualization, A* routing, offline PWA, Lifeline"
+    />
+
+    <!-- Open Graph / 社交分享卡片 -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://xls101.github.io/lifeline/" />
+    <meta property="og:site_name" content="Lifeline · 生命线" />
+    <meta property="og:title" content="Lifeline — 1:1 WebGL2 Humanitarian Observatory &amp; 3D Safe Routing" />
+    <meta
+      property="og:description"
+      content="Explore 1:1 building-weighted WebGL2 casualty point clouds, 3D urban relief, IODA blackout telemetry, and local-first civilian aid routes directly in your browser."
+    />
+    <meta property="og:image" content="https://xls101.github.io/lifeline/social-preview.png" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="640" />
+
+    <!-- Twitter / X Large Summary Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Lifeline — 1:1 WebGL2 Humanitarian Observatory" />
+    <meta
+      name="twitter:description"
+      content="Interactive 3D MapLibre GL & WebGL2 humanitarian globe with 12B/vertex point clouds and local-first shelter routing."
+    />
+    <meta name="twitter:image" content="https://xls101.github.io/lifeline/social-preview.png" />
+
+    <!-- Schema.org 结构化数据：帮助搜索引擎关联在线演示与 GitHub 开源仓库 -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Lifeline · 生命线",
+        "url": "https://xls101.github.io/lifeline/",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web",
+        "browserRequirements": "Requires WebGL2",
+        "license": "https://opensource.org/licenses/MIT",
+        "description": "Global civilian humanitarian observatory with 1:1 building-weighted WebGL2 casualty point clouds, MapLibre 3D urban relief, and zero-upload offline evacuation routing.",
+        "sameAs": ["https://github.com/xls101/lifeline"]
+      }
+    </script>
+
     <link rel="icon" type="image/svg+xml" href="./icon.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
     <link rel="manifest" href="./manifest.json" />
     <link rel="preload" href="./data/meta.json" as="fetch" crossorigin="anonymous" />
-    <title>生命线 · Lifeline | 全球战争平民见证与离线避险生命线</title>
   </head>
   <body class="bg-[#07090E] text-slate-100 antialiased selection:bg-emerald-500/30 selection:text-emerald-100">
     <div id="root"></div>

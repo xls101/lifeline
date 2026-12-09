@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xls101.github.io/lifeline/sitemap.xml

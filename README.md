@@ -12,6 +12,14 @@
 🌐 **[Launch Live Demo (Static Zero-Backend Edition)](https://xls101.github.io/lifeline/)** · [Engineering Highlights](#-core-engineering-highlights) · [Quick Start](#-quick-start) · [简体中文说明](#-中文简介)
 
 <div align="center">
+  <img src="./docs/screenshots/lifeline-demo.gif" alt="Lifeline 3D Globe to Gaza 3D Relief & Apple Daylight Live Demo" width="840" />
+  <br />
+  <sub>Real-time WebGL2 transition: 3D planetary globe → building-weighted 1:1 casualty point cloud → Apple Daylight relief &amp; offline safe routing.</sub>
+</div>
+
+<br />
+
+<div align="center">
   <img src="./docs/screenshots/hero-globe.png" alt="Lifeline 3D Planetary Humanitarian Observatory" width="900" />
   <br />
   <sub>Interactive 3D Globe overview with synchronized WebGL2 humanitarian clusters, timeline evolution, and live blackout telemetry.</sub>
